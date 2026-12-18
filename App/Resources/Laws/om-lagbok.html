@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<title>Om Lagbok</title>
+<link rel="stylesheet" href="lagbok.css">
+<style>
+  body { margin: 0; background: var(--paper); color: var(--ink); }
+  article.om { max-width: 36em; margin: 0 auto; padding: 2.2rem 2rem 3rem; line-height: 1.5; }
+  .om header { text-align: center; margin-bottom: 1.8rem; }
+  .om h1 { font-family: var(--rubrik-font); font-weight: normal; font-size: 2rem; margin: 0 0 .2rem; }
+  .om .sigill { font-size: 2.4rem; color: var(--accent); line-height: 1; margin-bottom: .4rem; }
+  .om header p { text-align: center; text-indent: 0; }
+  .om .undertitel { font-style: italic; color: var(--muted); margin: 0; }
+  .om .version { font-style: italic; color: var(--muted); font-size: .85em; margin: .3rem 0 0; }
+  .om .linje { width: 28px; border-top: 0.5px solid var(--rule-strong); margin: 1rem auto 0; }
+  .om h2 { font-family: var(--rubrik-font); font-weight: normal; font-variant: small-caps; letter-spacing: .04em;
+           text-align: center; font-size: 1.15rem; margin: 2rem 0 .6rem; }
+  .om p { margin: 0 0 .7rem; text-align: justify; hyphens: auto; }
+  .om ul { margin: 0 0 .8rem; padding-left: 1.3em; }
+  .om li { margin-bottom: .3rem; }
+  .om kbd { font-family: inherit; font-size: .9em; border: 0.5px solid var(--rule); border-radius: 3px; padding: 0 .3em; }
+  .om .not { font-size: .9em; color: var(--muted); font-style: italic; }
+</style>
+</head>
+<body>
+<article class="om">
+
+<header>
+  <div class="sigill">§</div>
+  <h1>Lagbok</h1>
+  <p class="undertitel">Svenska lagar och rättsfall för straff- och processrätt</p>
+  <p class="version" id="version"></p>
+  <div class="linje"></div>
+</header>
+
+<p>Lagbok är en lagsamling för den som arbetar med brottmål. Den samlar de lagar som oftast behövs
+inom straffrätt och processrätt, tillsammans med Högsta domstolens avgöranden på området, och visar
+dem som en klassisk tryckt lagbok. Allt finns i appen och fungerar utan internet.</p>
+
+<h2>Innehåll</h2>
+<ul>
+  <li><b>41 lagar</b>, ordnade i grupperna balkar och grundlag, straffrätt, unga och påföljder,
+    process och tvångsmedel samt internationellt och migration. Bland dem finns brottsbalken,
+    rättegångsbalken, regeringsformen, narkotikastrafflagen, skadeståndslagen och Europakonventionen.</li>
+  <li><b>Rättsfall:</b> Högsta domstolens straffrättsliga avgöranden i Nytt juridiskt arkiv (NJA)
+    från 2011 och framåt, drygt 550 stycken.</li>
+</ul>
+
+<h2>Att läsa lagtexten</h2>
+<ul>
+  <li>Välj en lag i den vänstra kolumnen och ett kapitel eller en paragraf i mittkolumnen.</li>
+  <li>Hänvisningar i lagtexten är länkar, både inom lagen och till andra lagar.
+    <kbd>⌘[</kbd> går tillbaka.</li>
+  <li>Lagen visas i den lydelse som gäller i dag. Ändringar som träder i kraft eller upphör
+    vid ett visst datum ligger i inramade rutor, och appen byter själv lydelse när datumet passeras.</li>
+  <li>I marginalen står brottets namn, till exempel <i>Mord</i> eller <i>Grov stöld</i>, där lagen
+    anger ett sådant.</li>
+  <li>Klockan i verktygsfältet visar en lags senaste ändringar.</li>
+  <li><kbd>⌘F</kbd> söker i den lag som visas. <kbd>⌘+</kbd> och <kbd>⌘−</kbd> ändrar textstorleken,
+    och under Innehåll → Färgschema finns tre utseenden: Klassisk, Oxblod och Koppar.</li>
+</ul>
+
+<h2>Rättsfallen</h2>
+<ul>
+  <li>Knappen <b>Rättsfall</b> överst i vänsterkolumnen visar alla avgöranden, nyast först.
+    Listan går att söka i (namn, NJA-nummer, sökord, lagrum) och att begränsa till en viss lag.</li>
+  <li>Under en paragraf står de avgöranden som tillämpar den: <i>Rättsfall: NJA 2019 s. 1041 · …</i>.
+    Ett klick öppnar avgörandet.</li>
+  <li><b>Urvalet:</b> referat i NJA från 2011 och framåt som är brottmål eller hänvisar till appens
+    straff- och processlagar eller till rättegångsbalkens kapitel om brottmål. Avgöranden som ännu
+    inte publicerats i NJA ingår inte, och inte heller hovrättsavgöranden.</li>
+</ul>
+
+<h2>Källor och uppdatering</h2>
+<p>Lagtexten kommer från Riksdagens öppna data och rättsfallen från Domstolsverkets söktjänst för
+rättspraxis. Knappen <b>Uppdatera lagar och rättsfall</b> längst ned i vänsterkolumnen hämtar ändrade
+lagar och nya avgöranden. Den hämtar bara det som har ändrats, och högst en gång per halvtimme, för att
+inte belasta tjänsterna i onödan. Om en lag upphävs markeras den med † i listan.</p>
+<p>Lagtext och domstolsavgöranden är fria att använda enligt 1 kap. 9 § upphovsrättslagen.</p>
+
+<h2>Att tänka på</h2>
+<p>Lagbok är inte en officiell utgåva. Texten tolkas automatiskt ur källornas format, och även om
+den kontrolleras noga kan fel förekomma. I tveksamma fall gäller lagtexten i Svensk
+författningssamling och domstolarnas egna avgöranden. Marginalnoterna och kopplingen mellan
+paragrafer och rättsfall tas fram automatiskt och är tänkta som en hjälp, inte som en fullständig
+förteckning.</p>
+
+<h2>Hur appen är byggd</h2>
+<p>Lagbok är skriven i Swift för macOS. Lagtexten tolkas ur Riksdagens textformat och delas upp
+i avdelningar, kapitel, paragrafer och lydelser, och visas sedan som vanliga webbsidor i appen.
+Tolkningen görs av appen själv vid en uppdatering, så det behövs ingen egen server. Källkoden
+finns öppet på GitHub.</p>
+
+</article>
+</body>
+</html>

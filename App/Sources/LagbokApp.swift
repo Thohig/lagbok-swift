@@ -63,13 +63,24 @@ struct LagbokApp: App {
             SettingsView()
                 .environment(model)
         }
+
+        Window("Om Lagbok", id: "om") {
+            OmLagbokView()
+                .environment(model)
+        }
+        .windowResizability(.contentMinSize)
+        .defaultSize(width: 620, height: 720)
     }
 }
 
 struct LagbokCommands: Commands {
     let model: AppModel
+    @Environment(\.openWindow) private var openWindow
 
     var body: some Commands {
+        CommandGroup(replacing: .appInfo) {
+            Button("Om Lagbok") { openWindow(id: "om") }
+        }
         CommandGroup(after: .appInfo) {
             Button("Uppdatera lagar och rättsfall…") { model.updateLaws() }
                 .disabled(model.isUpdating)
