@@ -102,6 +102,21 @@ open build/DerivedData/Build/Products/Debug/Lagbok.app
 Kortkommandon: ⌘F sök i lagen, ⌘G / ⇧⌘G nästa/föregående träff, ⌘+ / ⌘− / ⌘0 textstorlek,
 ⌘[ tillbaka, ⌥⌘1–9 de nio första lagarna.
 
+### Skivavbild för utdelning
+
+```bash
+tools/dmg.sh
+```
+
+bygger en universell releaseversion (Apple Silicon och Intel) och gör `dist/Lagbok.dmg`: ett
+fönster där man drar Lagbok till Program, med en bakgrund i appens stil
+([tools/dmg-bakgrund.swift](tools/dmg-bakgrund.swift)) och appikonen som skivikon. Med
+`--ingen-bygg` används den releaseversion som redan finns. Fönstrets utseende sätts av Finder via
+AppleScript, så första gången frågar macOS om Terminalen får styra Finder.
+
+Appen är bara ad hoc-signerad. Mottagaren godkänner den första gången under
+Systeminställningar → Integritet och säkerhet → Öppna ändå.
+
 ## Gällande lydelse och uppdatering
 
 Vilken lydelse som gäller avgörs när en lag visas, utifrån dagens datum. HTML-filerna
