@@ -57,7 +57,10 @@ det som söksidan själv använder, så det kan ändras.
     python tools/rattsfall.py --refresh   # hämta om och bygg
 
 - Rådatan sparas i `data/raw/rattsfall/nja.json`.
-- Varje årgång blir `nja-ÅÅÅÅ.html` och visas sist i lagkolumnen (`rattsfall.json`).
+- Varje årgång blir `nja-ÅÅÅÅ.html`. Knappen **Rättsfall** överst i lagkolumnen visar alla
+  avgöranden per årgång i mittkolumnen, med sökning (namn, NJA-nummer, målnummer, sökord,
+  lagrum, sammanfattning) och filter på lag. "Om urvalet" förklarar urvalet ovan.
+  `rattsfall.json` har söktexten och lagarna för varje avgörande.
 - `rattsfall.js` säger vilka avgöranden som hör till vilken paragraf; `lagbok.js` lägger in
   noterna ("Rättsfall: NJA 2019 s. 1041 · …") under paragraferna när lagen visas. Ett lagrum
   med ett SFS-nummer som inte finns i appen (t.ex. den upphävda vapenlagen 1996:67) kopplas inte.

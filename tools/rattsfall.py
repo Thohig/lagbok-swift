@@ -368,16 +368,30 @@ def år_html(år: int, fall: list[dict], lagar: dict[str, set[str]], finns: set[
 # ---------------------------------------------------------------------------
 
 
-def år_post(år: int, fall: list[dict]) -> dict:
+def söktext(p: dict) -> str:
+    """Det som sökfältet i rättsfallslistan söker i: NJA-nummer, namn, målnummer,
+    sökord, lagrum och sammanfattning."""
+    år, sida = nja_nummer(p)
+    delar = [f"NJA {år} s. {sida}", p.get("benamning") or ""]
+    delar += p.get("malNummerLista") or []
+    delar += p.get("nyckelordLista") or []
+    delar += [l.get("referens") or "" for l in p.get("lagrumLista") or []]
+    delar.append(p.get("sammanfattning") or "")
+    return " ".join(" ".join(delar).split())
+
+
+def år_post(år: int, fall: list[dict], lagar: dict[str, set[str]]) -> dict:
     kapitel = []
     for p in fall:
         _, sida = nja_nummer(p)
         namn = (p.get("benamning") or "").strip()
         rubrik = namn or utdrag(p.get("sammanfattning") or "")
+        fallets_lagar = sorted({lag for l in p.get("lagrumLista") or [] if (lag := lag_för(l, lagar))})
         kapitel.append({
             "id": fall_id(p), "nummer": "", "visning": f"s. {sida}", "rubrik": rubrik,
             "avdelning": None, "etikett": None, "giltigFrån": None, "giltigTill": None,
             "rubriker": [], "paragrafer": [],
+            "söktext": söktext(p), "lagar": fallets_lagar, "prejudikat": p.get("typ") == "PREJUDIKAT",
         })
     return {
         "id": f"nja-{år}", "titel": f"Nytt juridiskt arkiv {år}", "kortnamn": f"NJA {år}",
@@ -412,7 +426,7 @@ def bygg(publiceringar: list[dict], katalog: Path, genererad: str) -> dict[str, 
     poster = []
     for år in sorted(per_år, reverse=True):
         filer[f"nja-{år}.html"] = år_html(år, per_år[år], lagar, finns, genererad)
-        poster.append(år_post(år, per_år[år]))
+        poster.append(år_post(år, per_år[år], lagar))
     filer["rattsfall.json"] = json.dumps({"genererad": genererad, "lagar": poster},
                                          ensure_ascii=False, indent=1) + "\n"
     filer["rattsfall.js"] = ("window.LAGBOK_RATTSFALL = "

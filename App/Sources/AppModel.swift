@@ -51,6 +51,10 @@ final class AppModel {
     var findMatched: Bool?
     private(set) var findFocusToken = UUID()
 
+    // Rättsfall: sökning och filter i rättsfallslistan
+    var rattsfallSök = ""
+    var rattsfallLag: Law.ID?
+
     /// Lag som en lagbok://-länk pekade på men som inte finns i appen.
     var missingLawID: String?
 
@@ -165,6 +169,31 @@ final class AppModel {
         laws.first { $0.id == selectedLawID }
     }
 
+    /// Lagarna utan rättsfallsårgångarna, för lagkolumnen.
+    var lagar: [Law] { laws.filter { !$0.arRattsfall } }
+
+    /// NJA-årgångarna, nyast först.
+    var rattsfallsår: [Law] { laws.filter(\.arRattsfall) }
+
+    /// Rättsfallslistan visas när ett avgörande (en NJA-årgång) är valt.
+    var visarRattsfall: Bool { selectedLaw?.arRattsfall ?? false }
+
+    /// Knappen Rättsfall: visar det senaste avgörandet, eller det som redan är valt.
+    func visaRattsfall() {
+        guard !visarRattsfall, let år = rattsfallsår.first else { return }
+        selectedLawID = år.id
+        selectedChapterID = år.kapitel.first?.id
+        scrollRequest = ScrollRequest(lawID: år.id, anchor: selectedChapterID)
+    }
+
+    /// Ett avgörande valt i rättsfallslistan, t.ex. "nja-2019-s1041".
+    func selectCase(_ id: Chapter.ID?) {
+        guard let id, let år = rattsfallsår.first(where: { id.hasPrefix($0.id + "-") }) else { return }
+        selectedLawID = år.id
+        selectedChapterID = id
+        scrollRequest = ScrollRequest(lawID: år.id, anchor: id)
+    }
+
     func law(withID id: Law.ID) -> Law? {
         laws.first { $0.id == id }
     }
@@ -212,6 +241,11 @@ final class AppModel {
             return
         }
         pushHistory()
+        if law.arRattsfall {
+            // Avgörandet ska synas i listan även om ett filter var påslaget.
+            rattsfallSök = ""
+            rattsfallLag = nil
+        }
         selectedLawID = law.id
         selectedChapterID = anchor.flatMap { law.chapterID(forAnchor: $0) }
         scrollRequest = ScrollRequest(lawID: law.id, anchor: anchor)

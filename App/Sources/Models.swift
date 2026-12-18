@@ -157,6 +157,10 @@ struct Chapter: Decodable, Identifiable, Hashable {
     /// Rubrikens versioner när rubriken byts ut vid ett visst datum.
     let rubriker: [Heading]
     private let byggRubrik: String
+    /// Rättsfall: text som sökfältet söker i, lagarna fallet hänvisar till och om det är prejudikat.
+    let söktext: String?
+    let lagar: [String]
+    let prejudikat: Bool
 
     struct Heading: Decodable, Hashable {
         let text: String
@@ -177,7 +181,7 @@ struct Chapter: Decodable, Identifiable, Hashable {
     }
 
     enum CodingKeys: String, CodingKey {
-        case id, nummer, avdelning, etikett, giltigTill, rubriker, visning, paragrafer
+        case id, nummer, avdelning, etikett, giltigTill, rubriker, visning, paragrafer, söktext, lagar, prejudikat
         case giltigFran = "giltigFrån"
         case byggRubrik = "rubrik"
     }
@@ -188,6 +192,9 @@ struct Chapter: Decodable, Identifiable, Hashable {
         nummer = try c.decode(String.self, forKey: .nummer)
         visning = try c.decodeIfPresent(String.self, forKey: .visning) ?? (nummer.isEmpty ? "" : "\(nummer) kap.")
         paragrafer = try c.decodeIfPresent([String].self, forKey: .paragrafer) ?? []
+        söktext = try c.decodeIfPresent(String.self, forKey: .söktext)
+        lagar = try c.decodeIfPresent([String].self, forKey: .lagar) ?? []
+        prejudikat = try c.decodeIfPresent(Bool.self, forKey: .prejudikat) ?? false
         avdelning = try c.decodeIfPresent(String.self, forKey: .avdelning)
         etikett = try c.decodeIfPresent(String.self, forKey: .etikett)
         giltigFran = try c.decodeIfPresent(String.self, forKey: .giltigFran)

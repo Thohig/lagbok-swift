@@ -9,6 +9,15 @@ enum Rattsfall {
     static let från = "2011-01-01"
     static let grupp = "Rättsfall · NJA"
 
+    /// Hur urvalet är gjort, överst i rättsfallslistan och som hjälptext på knappen.
+    static let urval = """
+        Högsta domstolens referat i Nytt juridiskt arkiv (NJA) från 2011 och framåt, \
+        som är brottmål (B-mål) eller hänvisar till appens straff- och processlagar \
+        eller till rättegångsbalkens brottmålskapitel (19–31 och 45–51 kap.). \
+        Avgöranden som ännu inte publicerats i NJA och notisfall ingår inte. \
+        Källa: Domstolsverkets söktjänst för rättspraxis.
+        """
+
     static let strafflagar: Set<String> = [
         "1962:700", "1964:163", "1968:64", "1951:649", "2000:1225", "1971:69", "2014:307",
         "2022:666", "2014:406", "1993:1617", "2026:408", "1964:167", "1991:2041", "1991:1137",
@@ -310,15 +319,28 @@ enum Rattsfall {
 
     // MARK: - Index och noter
 
-    static func årPost(_ år: Int, _ fall: [Publicering]) -> [String: Any] {
+    /// söktext() i rattsfall.py
+    static func söktext(_ p: Publicering) -> String {
+        let (år, sida) = njaNummer(p)!
+        var delar = ["NJA \(år) s. \(sida)", str(p, "benamning")]
+        delar += strängar(p, "malNummerLista")
+        delar += strängar(p, "nyckelordLista")
+        delar += lista(p, "lagrumLista").map { $0["referens"] as? String ?? "" }
+        delar.append(str(p, "sammanfattning"))
+        return normalisera(delar.joined(separator: " "))
+    }
+
+    static func årPost(_ år: Int, _ fall: [Publicering], _ lagar: Lagankare) -> [String: Any] {
         let kapitel: [[String: Any]] = fall.map { p in
             let (_, sida) = njaNummer(p)!
             let namn = str(p, "benamning").strip
+            let falletsLagar = Set(lista(p, "lagrumLista").compactMap { lagFör($0, lagar) }).sorted()
             return [
                 "id": fallID(p), "nummer": "", "visning": "s. \(sida)",
                 "rubrik": namn.isEmpty ? utdrag(str(p, "sammanfattning")) : namn,
                 "avdelning": NSNull(), "etikett": NSNull(), "giltigFrån": NSNull(), "giltigTill": NSNull(),
                 "rubriker": [Any](), "paragrafer": [Any](),
+                "söktext": söktext(p), "lagar": falletsLagar, "prejudikat": str(p, "typ") == "PREJUDIKAT",
             ]
         }
         return [
@@ -371,7 +393,7 @@ enum Rattsfall {
         var b = Bygge()
         for (år, lista) in perÅr {
             b.årsfiler[år] = årHTML(år, lista, lagar, finns, genererad)
-            b.poster[år] = årPost(år, lista)
+            b.poster[år] = årPost(år, lista, lagar)
         }
         b.noter = noter(fall, lagar)
         return b

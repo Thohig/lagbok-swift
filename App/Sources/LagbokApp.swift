@@ -110,7 +110,7 @@ struct LagbokCommands: Commands {
                 .keyboardShortcut("[")
                 .disabled(!model.canGoBack)
             Divider()
-            ForEach(Array(model.laws.prefix(9).enumerated()), id: \.element.id) { index, law in
+            ForEach(Array(model.lagar.prefix(9).enumerated()), id: \.element.id) { index, law in
                 Button(law.kortnamn) { model.selectLaw(law.id) }
                     .keyboardShortcut(KeyEquivalent(Character("\(index + 1)")), modifiers: [.command, .option])
             }

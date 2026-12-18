@@ -12,7 +12,9 @@ struct ContentView: View {
                 .toolbar(removing: .sidebarToggle) // ersatt av "Visa lagar" i menyn Innehåll (⌃⌘S)
         } content: {
             Group {
-                if let law = model.selectedLaw {
+                if model.visarRattsfall {
+                    RattsfallList().id(model.färgschema)
+                } else if let law = model.selectedLaw {
                     ChapterList(law: law).id("\(law.id)|\(model.färgschema.rawValue)")
                 } else {
                     ContentUnavailableView("Välj en lag", systemImage: "books.vertical")
@@ -65,7 +67,10 @@ private struct LawList: View {
     }
 
     private var lawList: some View {
-        List(selection: Binding(get: { model.selectedLawID }, set: { model.selectLaw($0) })) {
+        List(selection: Binding(
+            get: { model.visarRattsfall ? Self.rattsfallTag : model.selectedLawID },
+            set: { $0 == Self.rattsfallTag ? model.visaRattsfall() : model.selectLaw($0) }
+        )) {
             Section {
                 EmptyView()
             } header: {
@@ -78,6 +83,12 @@ private struct LawList: View {
                         .frame(width: 28, height: 0.5)
                 }
                 .padding(.bottom, 4)
+            }
+            if !model.rattsfallsår.isEmpty {
+                Section {
+                    RattsfallRow(antal: model.rattsfallsår.reduce(0) { $0 + $1.kapitel.count })
+                        .tag(Self.rattsfallTag)
+                }
             }
             ForEach(lawGroups, id: \.title) { group in
                 Section {
@@ -98,10 +109,12 @@ private struct LawList: View {
         .scrollContentBackground(.hidden)
     }
 
-    /// Lagarna i index-ordning, grupperade efter "grupp".
+    static let rattsfallTag = "rattsfall"
+
+    /// Lagarna i index-ordning, grupperade efter "grupp". Rättsfallen nås via knappen Rättsfall.
     private var lawGroups: [(title: String, laws: [Law])] {
         var groups: [(title: String, laws: [Law])] = []
-        for law in model.laws {
+        for law in model.lagar {
             let title = law.grupp ?? "Lagar"
             if let i = groups.firstIndex(where: { $0.title == title }) {
                 groups[i].laws.append(law)
@@ -110,6 +123,29 @@ private struct LawList: View {
             }
         }
         return groups
+    }
+}
+
+/// Knappen Rättsfall överst i lagkolumnen.
+private struct RattsfallRow: View {
+    let antal: Int
+
+    var body: some View {
+        HStack(spacing: 8) {
+            Image(systemName: "building.columns")
+                .font(.system(size: 13, weight: .light))
+                .foregroundStyle(Theme.accent)
+            VStack(alignment: .leading, spacing: 1) {
+                Text("Rättsfall")
+                    .font(Theme.serif(15))
+                    .foregroundStyle(Theme.ink)
+                Text("NJA · \(antal) avgöranden")
+                    .font(Theme.serifItalic(11.5))
+                    .foregroundStyle(Theme.muted)
+            }
+        }
+        .help(Rattsfall.urval)
+        .padding(.vertical, 3)
     }
 }
 
@@ -294,6 +330,163 @@ private struct ChapterRow: View {
         }
         .padding(.vertical, 2)
         .help(chapter.etikett.map { "\(chapter.rubrik)\n\($0)" } ?? chapter.rubrik)
+    }
+}
+
+// MARK: - Rättsfall
+
+/// Mittkolumnen när Rättsfall är valt: alla avgöranden per årgång, med sökning och filter.
+private struct RattsfallList: View {
+    @Environment(AppModel.self) private var model
+    @State private var visaUrval = false
+
+    var body: some View {
+        @Bindable var model = model
+        let årgångar = filtrerade
+        VStack(spacing: 0) {
+            huvud
+            filter
+            Rectangle().fill(Theme.rule).frame(height: 0.5)
+            ScrollViewReader { proxy in
+                List(selection: Binding(get: { model.selectedChapterID }, set: { model.selectCase($0) })) {
+                    ForEach(årgångar, id: \.law.id) { år in
+                        Section {
+                            ForEach(år.fall) { fall in
+                                ChapterRow(chapter: fall)
+                                    .tag(fall.id)
+                                    .id(fall.id)
+                                    .listRowSeparatorTint(Theme.rule)
+                            }
+                        } header: {
+                            Text(år.law.kortnamn)
+                                .font(Theme.smallCaps(13))
+                                .tracking(0.6)
+                                .foregroundStyle(Theme.muted)
+                                .frame(maxWidth: .infinity)
+                                .padding(.top, 6)
+                        }
+                    }
+                }
+                .scrollContentBackground(.hidden)
+                .overlay {
+                    if årgångar.isEmpty {
+                        ContentUnavailableView.search(text: model.rattsfallSök)
+                    }
+                }
+                .onChange(of: model.selectedChapterID) { _, id in
+                    if let id { withAnimation { proxy.scrollTo(id) } }
+                }
+                .onAppear {
+                    if let id = model.selectedChapterID { proxy.scrollTo(id, anchor: .center) }
+                }
+            }
+        }
+        .background(Theme.listPaper)
+        .navigationTitle("Rättsfall")
+    }
+
+    private var huvud: some View {
+        VStack(spacing: 3) {
+            Text("Rättsfall")
+                .font(Theme.display(19))
+                .foregroundStyle(Theme.ink)
+            Text(underrubrik)
+                .font(Theme.serifItalic(11.5))
+                .foregroundStyle(Theme.muted)
+            // En ruta i stället för utfälld text: en högre rubrik i den smala kolumnen
+            // trycker upp hela fönstrets innehåll.
+            Button {
+                visaUrval.toggle()
+            } label: {
+                Text("Om urvalet")
+                    .font(Theme.serifItalic(11.5))
+                    .foregroundStyle(Theme.accent)
+                    .underline()
+            }
+            .buttonStyle(.plain)
+            .popover(isPresented: $visaUrval, arrowEdge: .bottom) {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("Om urvalet")
+                        .font(Theme.smallCaps(13))
+                        .tracking(0.6)
+                        .foregroundStyle(Theme.muted)
+                    Text(Rattsfall.urval)
+                        .font(Theme.serif(13.5))
+                        .foregroundStyle(Theme.ink)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .padding(16)
+                .frame(width: 320)
+                .background(Theme.paper)
+            }
+            Rectangle()
+                .fill(Theme.ink)
+                .frame(width: 28, height: 0.5)
+                .padding(.top, 6)
+        }
+        .frame(maxWidth: .infinity)
+        .padding(.horizontal, 16)
+        .padding(.top, 10)
+        .padding(.bottom, 6)
+    }
+
+    private var underrubrik: String {
+        let år = model.rattsfallsår.map(\.kortnamn).compactMap { Int($0.suffix(4)) }
+        let antal = model.rattsfallsår.reduce(0) { $0 + $1.kapitel.count }
+        guard let första = år.min(), let sista = år.max() else { return "Högsta domstolen" }
+        return "Högsta domstolen · NJA \(första)–\(sista) · \(antal) avgöranden"
+    }
+
+    private var filter: some View {
+        @Bindable var model = model
+        return VStack(alignment: .leading, spacing: 8) {
+            VStack(spacing: 2) {
+                TextField("Sök namn, NJA-nummer, sökord, lagrum", text: $model.rattsfallSök)
+                    .textFieldStyle(.plain)
+                    .font(Theme.serif(14))
+                Rectangle().fill(Theme.ink).frame(height: 0.5)
+            }
+            HStack(spacing: 12) {
+                Menu {
+                    Button("Alla lagar") { model.rattsfallLag = nil }
+                    Divider()
+                    ForEach(lagarMedFall, id: \.law.id) { post in
+                        Button("\(post.law.kortnamn) (\(post.antal))") { model.rattsfallLag = post.law.id }
+                    }
+                } label: {
+                    Text(model.rattsfallLag.flatMap { model.law(withID: $0)?.kortnamn } ?? "Alla lagar")
+                        .font(Theme.serif(13))
+                }
+                .menuStyle(.borderlessButton)
+                .fixedSize()
+                .help("Visa bara avgöranden som hänvisar till en viss lag")
+                Spacer(minLength: 0)
+            }
+            .foregroundStyle(Theme.ink)
+        }
+        .padding(.horizontal, 16)
+        .padding(.bottom, 8)
+    }
+
+    /// Lagarna som minst ett avgörande hänvisar till, i lagkolumnens ordning.
+    private var lagarMedFall: [(law: Law, antal: Int)] {
+        var antal: [String: Int] = [:]
+        for år in model.rattsfallsår {
+            for fall in år.kapitel { for lag in fall.lagar { antal[lag, default: 0] += 1 } }
+        }
+        return model.lagar.compactMap { law in antal[law.id].map { (law, $0) } }
+    }
+
+    private var filtrerade: [(law: Law, fall: [Chapter])] {
+        let ord = model.rattsfallSök.split(whereSeparator: \.isWhitespace).map(String.init)
+        return model.rattsfallsår.compactMap { år in
+            let fall = år.kapitel.filter { fall in
+                if let lag = model.rattsfallLag, !fall.lagar.contains(lag) { return false }
+                let text = fall.söktext ?? fall.rubrik
+                return ord.allSatisfy { text.range(of: $0, options: .caseInsensitive) != nil }
+            }
+            return fall.isEmpty ? nil : (år, fall)
+        }
     }
 }
 
