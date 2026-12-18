@@ -44,6 +44,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -63,6 +64,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -90,6 +92,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -108,6 +111,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -136,6 +140,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -166,6 +171,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -174,6 +180,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1988:942",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -192,6 +199,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -239,6 +247,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -271,6 +280,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -310,6 +320,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -347,6 +358,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -384,6 +396,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -409,6 +422,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -443,6 +457,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -468,6 +483,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -506,6 +522,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -531,6 +548,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -557,6 +575,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -589,6 +608,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -615,6 +635,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -652,6 +673,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Mord"
+       ],
        "typ": "paragraf"
       },
       {
@@ -670,6 +694,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Dråp"
+       ],
        "typ": "paragraf"
       },
       {
@@ -688,6 +715,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Barnadråp"
+       ],
        "typ": "paragraf"
       },
       {
@@ -696,6 +726,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1974:596",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -714,6 +745,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Misshandel"
+       ],
        "typ": "paragraf"
       },
       {
@@ -733,6 +767,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grov misshandel",
+        "Synnerligen grov misshandel"
+       ],
        "typ": "paragraf"
       },
       {
@@ -754,6 +792,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Vållande till annans död"
+       ],
        "typ": "paragraf"
       },
       {
@@ -775,6 +816,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Vållande till kroppsskada eller sjukdom"
+       ],
        "typ": "paragraf"
       },
       {
@@ -793,6 +837,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Framkallande av fara för annan"
+       ],
        "typ": "paragraf"
       },
       {
@@ -811,6 +858,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Arbetsmiljöbrott"
+       ],
        "typ": "paragraf"
       },
       {
@@ -829,6 +879,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -848,6 +899,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -879,6 +931,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Människorov"
+       ],
        "typ": "paragraf"
       },
       {
@@ -904,6 +959,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Människohandel"
+       ],
        "typ": "paragraf"
       },
       {
@@ -924,6 +982,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Människoexploatering",
+        "Grov människoexploatering"
+       ],
        "typ": "paragraf"
       },
       {
@@ -942,6 +1004,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olaga nyttjande av tjänst"
+       ],
        "typ": "paragraf"
       },
       {
@@ -961,6 +1026,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olaga frihetsberövande"
+       ],
        "typ": "paragraf"
       },
       {
@@ -986,6 +1054,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grovt barnfridsbrott"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1008,6 +1079,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olaga tvång",
+        "Grovt olaga tvång"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1030,6 +1105,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grov kvinnofridskränkning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1068,6 +1146,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -1090,6 +1169,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Äktenskapstvång",
+        "Barnäktenskapsbrott"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1109,6 +1192,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Äktenskapsresebrott",
+        "Äktenskapsresebrott mot barn"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1130,6 +1217,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -1148,6 +1236,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Oskuldskontroll"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1166,6 +1257,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Intygande av sexuell oskuld"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1187,6 +1281,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olaga hot",
+        "Grovt olaga hot"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1210,6 +1308,11 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Hemfridsbrott",
+        "Olaga intrång",
+        "Grovt hemfridsbrott"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1230,6 +1333,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Kränkande fotografering"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1248,6 +1354,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olovlig identitetsanvändning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1273,6 +1382,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -1292,6 +1402,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grovt olaga integritetsintrång"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1310,6 +1423,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Ofredande"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1330,6 +1446,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Uppmaning till självmord",
+        "Oaktsam uppmaning till självmord"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1349,6 +1469,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -1367,6 +1488,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Brytande av post- eller telehemlighet"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1385,6 +1509,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Intrång i förvar"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1403,6 +1530,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olovlig avlyssning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1421,6 +1551,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -1440,6 +1571,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Dataintrång",
+        "Grovt dataintrång"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1467,6 +1602,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -1485,6 +1621,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -1516,6 +1653,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Förtal"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1535,6 +1675,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grovt förtal"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1553,6 +1696,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Förolämpning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1571,6 +1717,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -1594,6 +1741,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -1629,6 +1777,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Våldtäkt",
+        "Grov våldtäkt"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1648,6 +1800,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Oaktsam våldtäkt"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1668,6 +1823,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Sexuellt övergrepp",
+        "Grovt sexuellt övergrepp"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1687,6 +1846,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Oaktsamt sexuellt övergrepp"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1712,6 +1874,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Våldtäkt mot barn",
+        "Grov våldtäkt mot barn"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1730,6 +1896,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Sexuellt utnyttjande av barn"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1750,6 +1919,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Sexuellt övergrepp mot barn",
+        "Grovt sexuellt övergrepp mot barn"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1770,6 +1943,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Samlag med avkomling",
+        "Samlag med syskon"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1790,6 +1967,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Utnyttjande av barn för sexuell posering",
+        "Grovt utnyttjande av barn för sexuell posering"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1810,6 +1991,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Utnyttjande av barn genom köp av sexuell handling"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1831,6 +2015,11 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Sexuellt ofredande mot barn",
+        "Sexuellt ofredande",
+        "Grovt sexuellt ofredande mot barn"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1849,6 +2038,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -1868,6 +2058,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Köp av sexuell handling"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1888,6 +2081,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Koppleri",
+        "Grovt koppleri"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1906,6 +2103,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -1925,6 +2123,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -1944,6 +2143,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -1975,6 +2175,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Tvegifte",
+        "Olovligt ingående av äktenskap"
+       ],
        "typ": "paragraf"
       },
       {
@@ -1983,6 +2187,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2009:255",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -2001,6 +2206,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -2019,6 +2225,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Förvanskande av familjeställning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2054,6 +2263,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Egenmäktighet med barn"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2072,6 +2284,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -2090,6 +2303,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -2120,6 +2334,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Stöld"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2138,6 +2355,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Ringa stöld"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2146,6 +2366,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1987:791",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -2165,6 +2386,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grov stöld"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2184,6 +2408,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Inbrottsstöld"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2209,6 +2436,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Rån"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2231,6 +2461,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grovt rån"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2250,6 +2483,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grovt tillgrepp av fortskaffningsmedel"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2269,6 +2505,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Egenmäktigt förfarande",
+        "Grovt egenmäktigt förfarande"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2287,6 +2527,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Självtäkt"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2306,6 +2549,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olovlig energiavledning",
+        "Grov olovlig energiavledning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2314,6 +2561,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2017:442",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -2332,6 +2580,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -2350,6 +2599,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -2373,6 +2623,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -2404,6 +2655,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Bedrägeri"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2423,6 +2677,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Ringa bedrägeri"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2447,6 +2704,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grovt bedrägeri"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2465,6 +2725,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grovt fordringsbedrägeri"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2473,6 +2736,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2025:1269",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -2502,6 +2766,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olovlig befattning med betalningsverktyg",
+        "Grov olovlig befattning med betalningsverktyg"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2520,6 +2788,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -2542,6 +2811,11 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Utpressning",
+        "Ringa utpressning",
+        "Grov utpressning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2562,6 +2836,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Ocker",
+        "Grovt ocker"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2586,6 +2864,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Häleri",
+        "Grovt häleri"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2605,6 +2887,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Utförselhäleri",
+        "Grovt utförselhäleri"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2627,6 +2913,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Häleriförseelse"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2635,6 +2924,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2014:308",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -2653,6 +2943,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Oredligt förfarande"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2673,6 +2966,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Svindleri",
+        "Grovt svindleri"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2691,6 +2988,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Ockerpantning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2710,6 +3010,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -2729,6 +3030,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -2759,6 +3061,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Förskingring"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2777,6 +3082,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Ringa förskingring"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2796,6 +3104,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grov förskingring"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2815,6 +3126,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olovligt förfogande",
+        "Grovt olovligt förfogande"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2835,6 +3150,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grov trolöshet mot huvudman"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2855,6 +3173,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Tagande av muta"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2873,6 +3194,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Givande av muta"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2891,6 +3215,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -2911,6 +3236,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -2929,6 +3255,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Vårdslös finansiering av mutbrott"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2947,6 +3276,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Behörighetsmissbruk"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2966,6 +3298,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olovligt brukande",
+        "Grovt olovligt brukande"
+       ],
        "typ": "paragraf"
       },
       {
@@ -2984,6 +3320,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Fyndförseelse"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3002,6 +3341,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -3022,6 +3362,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -3054,6 +3395,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Oredlighet mot borgenärer",
+        "Grov oredlighet mot borgenärer"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3075,6 +3420,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grovt försvårande av konkurs eller exekutiv förrättning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3093,6 +3441,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Vårdslöshet mot borgenärer"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3112,6 +3463,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -3132,6 +3484,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grovt bokföringsbrott"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3150,6 +3505,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -3169,6 +3525,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -3188,6 +3545,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -3218,6 +3576,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Skadegörelse"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3236,6 +3597,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Ringa skadegörelse"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3254,6 +3618,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -3273,6 +3638,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grov skadegörelse"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3291,6 +3659,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Tagande av olovlig väg"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3309,6 +3680,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -3327,6 +3699,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -3358,6 +3731,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Mordbrand"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3377,6 +3753,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grov mordbrand"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3397,6 +3776,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Allmänfarlig ödeläggelse",
+        "Grov allmänfarlig ödeläggelse"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3415,6 +3798,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Sabotage"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3434,6 +3820,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grovt sabotage"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3461,6 +3850,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Kapning",
+        "Sjö- eller luftfartssabotage"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3484,6 +3877,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -3507,6 +3901,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grovt sabotage mot blåljusverksamhet"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3530,6 +3927,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Allmänfarlig vårdslöshet"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3549,6 +3949,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Spridande av gift eller smitta"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3568,6 +3971,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Förgöring"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3576,6 +3982,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1998:809",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -3594,6 +4001,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Vårdslöshet med gift eller smittämne"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3612,6 +4022,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -3630,6 +4041,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -3648,6 +4060,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -3682,6 +4095,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Urkundsförfalskning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3701,6 +4117,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Förvanskning av urkund"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3720,6 +4139,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grov urkundsförfalskning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3740,6 +4162,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -3760,6 +4183,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Signaturförfalskning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3780,6 +4206,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Penningförfalskning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3800,6 +4229,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olovlig befattning med falska pengar"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3820,6 +4252,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Märkesförfalskning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3839,6 +4274,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Förfalskning av fast märke"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3857,6 +4295,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Brukande av det förfalskade som"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3875,6 +4316,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olaga spridande av efterbildning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3893,6 +4337,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -3911,6 +4356,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -3945,6 +4391,11 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Mened",
+        "Grov mened",
+        "Allvarlig brottslighet"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3963,6 +4414,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Osann partsutsaga"
+       ],
        "typ": "paragraf"
       },
       {
@@ -3981,6 +4435,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Ovarsam utsaga"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4000,6 +4457,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -4019,6 +4477,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Ovarsam utsaga inför nordisk domstol"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4039,6 +4500,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Osann utsaga inför en internationell domstol",
+        "Ovarsam utsaga inför en internationell domstol"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4059,6 +4524,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Falskt åtal",
+        "Obefogat åtal"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4079,6 +4548,11 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Falsk angivelse",
+        "Ringa falsk angivelse",
+        "Grov falsk angivelse"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4099,6 +4573,11 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Falsk beskyllning",
+        "Ringa falsk beskyllning",
+        "Grov falsk beskyllning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4118,6 +4597,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Bevisförvanskning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4136,6 +4618,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -4156,6 +4639,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Osann försäkran",
+        "Vårdslös försäkran"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4176,6 +4663,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Osant intygande",
+        "Brukande av osann urkund"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4196,6 +4687,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Missbruk av urkund",
+        "Missbruk av handling"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4215,6 +4710,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Förnekande av underskrift"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4233,6 +4731,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -4251,6 +4750,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -4282,6 +4782,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Upplopp"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4300,6 +4803,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -4318,6 +4822,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Ohörsamhet mot ordningsmakten"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4337,6 +4844,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Störande av förrättning eller av allmän sammankomst"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4358,6 +4868,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Uppvigling"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4377,6 +4890,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Involverande av en underårig i brottslighet"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4397,6 +4913,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Myteri"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4405,6 +4924,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1970:225",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -4426,6 +4946,11 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Hets mot folkgrupp",
+        "Ringa hets mot folkgrupp",
+        "Grov hets mot folkgrupp"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4446,6 +4971,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olaga diskriminering"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4465,6 +4993,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Gravfridsbrott",
+        "Grovt gravfridsbrott"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4494,6 +5026,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Barnpornografibrott",
+        "Grovt barnpornografibrott"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4514,6 +5050,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -4532,6 +5069,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olaga våldsskildring"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4552,6 +5092,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Otillåten utlämning av teknisk upptagning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4570,6 +5113,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Otillåtet förfarande med pornografisk bild"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4588,6 +5134,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Förledande av ungdom"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4610,6 +5159,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Djurplågeri",
+        "Grovt djurplågeri"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4618,6 +5171,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2018:1140",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -4626,6 +5180,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2018:1140",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -4646,6 +5201,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Falskt larm",
+        "Missbruk av larmanordning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4664,6 +5223,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Förargelseväckande beteende"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4682,6 +5244,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -4690,6 +5253,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2018:1140",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -4698,6 +5262,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2010:1881",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -4732,6 +5297,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Våld eller hot mot tjänsteman",
+        "Grovt våld eller hot mot tjänsteman"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4756,6 +5325,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Angrepp mot tjänsteman",
+        "Grovt angrepp mot tjänsteman"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4774,6 +5347,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Förolämpning mot tjänsteman"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4792,6 +5368,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Våldsamt motstånd"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4816,6 +5395,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -4834,6 +5414,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -4842,6 +5423,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2012:301",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -4862,6 +5444,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Otillbörligt verkande vid röstning",
+        "Tagande av otillbörlig förmån vid röstning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4880,6 +5466,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -4905,6 +5492,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Övergrepp i rättssak",
+        "Grovt övergrepp i rättssak"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4929,6 +5520,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Skyddande av brottsling",
+        "Grovt skyddande av brottsling"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4956,6 +5551,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Rymning",
+        "Grov rymning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -4981,6 +5580,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Främjande av rymning eller flykt",
+        "Grovt främjande av rymning eller flykt"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5000,6 +5603,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Hindrande av förrättning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5008,6 +5614,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5027,6 +5634,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Föregivande av allmän ställning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5045,6 +5655,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5053,6 +5664,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2012:301",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -5083,6 +5695,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Uppror"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5101,6 +5716,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5119,6 +5735,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Väpnat hot mot laglig ordning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5137,6 +5756,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olovlig kårverksamhet"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5155,6 +5777,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5173,6 +5796,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Svikande av försvarsplikt"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5191,6 +5817,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5209,6 +5836,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -5240,6 +5868,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Högförräderi"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5258,6 +5889,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Krigsanstiftan"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5276,6 +5910,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Trolöshet vid förhandling med främmande makt"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5295,6 +5932,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Egenmäktighet vid förhandling med främmande makt"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5314,6 +5954,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Spioneri"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5333,6 +5976,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grovt spioneri"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5353,6 +5999,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Utlandsspioneri"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5372,6 +6021,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grovt utlandsspioneri"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5392,6 +6044,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Obehörig befattning med hemlig uppgift"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5411,6 +6066,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grov obehörig befattning med hemlig uppgift"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5430,6 +6088,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5450,6 +6109,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Röjande av hemlig uppgift i internationellt samarbete"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5469,6 +6131,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5488,6 +6151,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olovlig underrättelseverksamhet mot främmande makt"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5507,6 +6173,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olovlig underrättelseverksamhet mot person"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5525,6 +6194,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5543,6 +6213,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olovlig värvning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5561,6 +6234,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Tagande av utländskt understöd"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5580,6 +6256,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5598,6 +6275,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5617,6 +6295,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -5652,6 +6331,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Tjänstefel",
+        "Grovt tjänstefel"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5675,6 +6358,10 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Missbruk av offentlig ställning",
+        "Grovt missbruk av offentlig ställning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5695,6 +6382,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grovt brott mot tystnadsplikt"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5714,6 +6404,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5742,6 +6433,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5750,6 +6442,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5758,6 +6451,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5766,6 +6460,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5774,6 +6469,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5782,6 +6478,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5790,6 +6487,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5798,6 +6496,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5806,6 +6505,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5814,6 +6514,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5822,6 +6523,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -5853,6 +6555,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5871,6 +6574,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5894,6 +6598,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5915,6 +6620,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -5933,6 +6639,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Lydnadsbrott"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5951,6 +6660,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grovt lydnadsbrott"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5972,6 +6684,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Grov olovlig avvikelse av krigsman"
+       ],
        "typ": "paragraf"
       },
       {
@@ -5992,6 +6707,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Våld eller hot mot förman"
+       ],
        "typ": "paragraf"
       },
       {
@@ -6010,6 +6728,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Samröre med fienden"
+       ],
        "typ": "paragraf"
       },
       {
@@ -6028,6 +6749,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Undergrävande av stridsviljan"
+       ],
        "typ": "paragraf"
       },
       {
@@ -6046,6 +6770,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Försummande av krigsförberedelse"
+       ],
        "typ": "paragraf"
       },
       {
@@ -6064,6 +6791,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Obehörig kapitulation"
+       ],
        "typ": "paragraf"
       },
       {
@@ -6082,6 +6812,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Stridsförsumlighet"
+       ],
        "typ": "paragraf"
       },
       {
@@ -6101,6 +6834,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Tjänstebrott"
+       ],
        "typ": "paragraf"
       },
       {
@@ -6120,6 +6856,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6138,6 +6875,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6146,6 +6884,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6154,6 +6893,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1986:645",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6162,6 +6902,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1986:645",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6170,6 +6911,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1986:645",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6178,6 +6920,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1986:645",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6186,6 +6929,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1986:645",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -6221,6 +6965,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Landsförräderi"
+       ],
        "typ": "paragraf"
       },
       {
@@ -6239,6 +6986,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Landssvek"
+       ],
        "typ": "paragraf"
       },
       {
@@ -6247,6 +6997,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1986:645",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6265,6 +7016,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Landsskadlig vårdslöshet"
+       ],
        "typ": "paragraf"
       },
       {
@@ -6283,6 +7037,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6302,6 +7057,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Ryktesspridning till fara för rikets säkerhet"
+       ],
        "typ": "paragraf"
       },
       {
@@ -6310,6 +7068,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2014:407",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6334,6 +7093,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olovlig befattning med kemiska vapen"
+       ],
        "typ": "paragraf"
       },
       {
@@ -6355,6 +7117,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olovlig befattning med minor"
+       ],
        "typ": "paragraf"
       },
       {
@@ -6374,6 +7139,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Olovlig kärnsprängning"
+       ],
        "typ": "paragraf"
       },
       {
@@ -6404,6 +7172,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6412,6 +7181,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2014:407",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6430,6 +7200,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6449,6 +7220,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6467,6 +7239,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6475,6 +7248,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1986:645",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6483,6 +7257,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1986:645",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6491,6 +7266,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1986:645",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6499,6 +7275,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1986:645",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6507,6 +7284,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1986:645",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6515,6 +7293,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1986:645",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6523,6 +7302,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1986:645",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6531,6 +7311,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1973:17",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -6563,6 +7344,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6589,6 +7371,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6607,6 +7390,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6628,6 +7412,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6650,6 +7435,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6673,6 +7459,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6691,6 +7478,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -6725,6 +7513,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6748,6 +7537,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6766,6 +7556,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6785,6 +7576,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6803,6 +7595,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6821,6 +7614,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6839,6 +7633,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6857,6 +7652,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6875,6 +7671,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -6912,6 +7709,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6932,6 +7730,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6950,6 +7749,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6969,6 +7769,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -6989,6 +7790,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7009,6 +7811,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7027,6 +7830,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7057,6 +7861,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7075,6 +7880,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -7123,6 +7929,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7144,6 +7951,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7171,6 +7979,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7191,6 +8000,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7209,6 +8019,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7245,6 +8056,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7263,6 +8075,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7283,6 +8096,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7301,6 +8115,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7319,6 +8134,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7355,6 +8171,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7428,6 +8245,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7452,6 +8270,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7472,6 +8291,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7509,6 +8329,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7527,6 +8348,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7553,6 +8375,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7572,6 +8395,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7592,6 +8416,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7611,6 +8436,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7630,6 +8456,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7648,6 +8475,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7667,6 +8495,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7698,6 +8527,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7717,6 +8547,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7736,6 +8567,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7756,6 +8588,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7774,6 +8607,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7799,6 +8633,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7819,6 +8654,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7837,6 +8673,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7845,6 +8682,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2019:464",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7876,6 +8714,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -7906,6 +8745,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7924,6 +8764,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7944,6 +8785,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7963,6 +8805,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -7982,6 +8825,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8002,6 +8846,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8025,6 +8870,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8043,6 +8889,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -8080,6 +8927,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8098,6 +8946,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8118,6 +8967,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8144,6 +8994,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8163,6 +9014,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8183,6 +9035,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8206,6 +9059,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8224,6 +9078,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8246,6 +9101,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -8276,6 +9132,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8294,6 +9151,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8314,6 +9172,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8334,6 +9193,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8352,6 +9212,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8372,6 +9233,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8390,6 +9252,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8409,6 +9272,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8417,6 +9281,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2021:249",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8437,6 +9302,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8455,6 +9321,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8474,6 +9341,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8493,6 +9361,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8512,6 +9381,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8530,6 +9400,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8552,6 +9423,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -8594,6 +9466,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8619,6 +9492,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8637,6 +9511,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8657,6 +9532,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8689,6 +9565,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8715,6 +9592,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8744,6 +9622,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8768,6 +9647,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8792,6 +9672,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8810,6 +9691,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8842,6 +9724,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8865,6 +9748,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8885,6 +9769,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8904,6 +9789,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8929,6 +9815,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8950,6 +9837,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8971,6 +9859,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -8996,6 +9885,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9015,6 +9905,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9033,6 +9924,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9053,6 +9945,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9078,6 +9971,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -9109,6 +10003,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9138,6 +10033,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9162,6 +10058,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9186,6 +10083,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9208,6 +10106,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9235,6 +10134,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9255,6 +10155,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9273,6 +10174,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9292,6 +10194,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -9326,6 +10229,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9344,6 +10248,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9364,6 +10269,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9383,6 +10289,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9401,6 +10308,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9425,6 +10333,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9444,6 +10353,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9462,6 +10372,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9485,6 +10396,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9503,6 +10415,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9521,6 +10434,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -9556,6 +10470,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2006:891",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9564,6 +10479,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2006:891",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9583,6 +10499,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9614,6 +10531,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9638,6 +10556,7 @@
        ],
        "upphävd": true,
        "upphävdGenom": "1991:1138",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9656,6 +10575,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9674,6 +10594,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -9743,6 +10664,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9786,6 +10708,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9804,6 +10727,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9824,6 +10748,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9846,6 +10771,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9864,6 +10790,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9897,6 +10824,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9916,6 +10844,7 @@
        ],
        "upphävd": true,
        "upphävdGenom": "2026:516",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -9954,6 +10883,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9973,6 +10903,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -9992,6 +10923,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10012,6 +10944,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10030,6 +10963,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10048,6 +10982,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10070,6 +11005,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10090,6 +11026,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10110,6 +11047,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10130,6 +11068,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10148,6 +11087,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10166,6 +11106,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -10211,6 +11152,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10243,6 +11185,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10279,6 +11222,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10316,6 +11260,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10345,6 +11290,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10363,6 +11309,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10381,6 +11328,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10413,6 +11361,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10449,6 +11398,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10467,6 +11417,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10486,6 +11437,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10515,6 +11467,9 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [
+        "Ny eller nyupptäckt brottslighet"
+       ],
        "typ": "paragraf"
       },
       {
@@ -10533,6 +11488,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10553,6 +11509,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10561,6 +11518,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1979:680",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10569,6 +11527,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1981:211",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10577,6 +11536,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10585,6 +11545,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10593,6 +11554,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10601,6 +11563,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1975:667",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10609,6 +11572,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2016:491",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -10647,6 +11611,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10678,6 +11643,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10696,6 +11662,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10724,6 +11691,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10750,6 +11718,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10785,6 +11754,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10823,6 +11793,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10831,6 +11802,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2026:516",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10850,6 +11822,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10882,6 +11855,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -10919,6 +11893,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10937,6 +11912,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10969,6 +11945,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -10989,6 +11966,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11015,6 +11993,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11041,6 +12020,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11059,6 +12039,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11084,6 +12065,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11110,6 +12092,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11134,6 +12117,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11152,6 +12136,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11180,6 +12165,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11205,6 +12191,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11224,6 +12211,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11244,6 +12232,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11262,6 +12251,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11288,6 +12278,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11313,6 +12304,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11339,6 +12331,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11357,6 +12350,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11383,6 +12377,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11401,6 +12396,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11436,6 +12432,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11456,6 +12453,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11476,6 +12474,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11500,6 +12499,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11521,6 +12521,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11546,6 +12547,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11564,6 +12566,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11586,6 +12589,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11604,6 +12608,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -11636,6 +12641,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11658,6 +12664,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11677,6 +12684,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11685,6 +12693,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2010:612",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11704,6 +12713,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11722,6 +12732,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11749,6 +12760,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11757,6 +12769,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "2021:249",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11775,6 +12788,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11793,6 +12807,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11822,6 +12837,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]
@@ -11854,6 +12870,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11872,6 +12889,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11891,6 +12909,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11922,6 +12941,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11942,6 +12962,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11962,6 +12983,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -11981,6 +13003,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12008,6 +13031,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12037,6 +13061,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12045,6 +13070,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1981:211",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12074,6 +13100,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12095,6 +13122,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12122,6 +13150,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12140,6 +13169,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12148,6 +13178,7 @@
        "lydelser": [],
        "upphävd": true,
        "upphävdGenom": "1973:918",
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12175,6 +13206,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12193,6 +13225,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12212,6 +13245,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12231,6 +13265,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12249,6 +13284,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12267,6 +13303,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12285,6 +13322,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12312,6 +13350,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       },
       {
@@ -12339,6 +13378,7 @@
        ],
        "upphävd": false,
        "upphävdGenom": null,
+       "brottsbeteckningar": [],
        "typ": "paragraf"
       }
      ]

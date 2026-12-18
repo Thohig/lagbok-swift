@@ -7,7 +7,8 @@ struct ContentView: View {
     var body: some View {
         NavigationSplitView(columnVisibility: $columnVisibility) {
             LawList()
-                .navigationSplitViewColumnWidth(min: 150, ideal: 190, max: 260)
+                .navigationSplitViewColumnWidth(min: 160, ideal: 200, max: 260)
+                .toolbar(removing: .sidebarToggle) // finns kvar i menyn Innehåll (⌃⌘S)
         } content: {
             Group {
                 if let law = model.selectedLaw {
@@ -16,10 +17,12 @@ struct ContentView: View {
                     ContentUnavailableView("Välj en lag", systemImage: "books.vertical")
                 }
             }
-            .navigationSplitViewColumnWidth(min: 220, ideal: 290, max: 420)
+            .navigationSplitViewColumnWidth(min: 230, ideal: 300, max: 420)
         } detail: {
             LawDetail()
         }
+        .foregroundStyle(Theme.ink)
+        .background(BookWindowStyle())
         .alert(
             "Lagen finns inte i Lagbok",
             isPresented: Binding(
@@ -45,26 +48,53 @@ private struct LawList: View {
 
     var body: some View {
         List(selection: Binding(get: { model.selectedLawID }, set: { model.selectLaw($0) })) {
-            Section("Lagar") {
+            Section {
                 ForEach(model.laws) { law in
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(law.kortnamn)
-                        Text("SFS \(law.sfsNr)")
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
-                    }
-                    .padding(.vertical, 2)
-                    .tag(law.id)
+                    LawRow(law: law)
+                        .tag(law.id)
                 }
+            } header: {
+                VStack(alignment: .leading, spacing: 6) {
+                    Text("Lagbok")
+                        .font(Theme.serifItalic(22))
+                        .foregroundStyle(Theme.ink)
+                    Rectangle()
+                        .fill(Theme.ink)
+                        .frame(width: 28, height: 0.5)
+                    Text("Lagar")
+                        .font(Theme.smallCaps(13))
+                        .tracking(0.8)
+                        .foregroundStyle(Theme.muted)
+                        .padding(.top, 10)
+                }
+                .padding(.bottom, 4)
             }
         }
         .listStyle(.sidebar)
+        .scrollContentBackground(.hidden)
+        .background(Theme.sidebarPaper)
         .overlay {
             if let error = model.loadError {
                 ContentUnavailableView("Inga lagar", systemImage: "exclamationmark.triangle", description: Text(error))
             }
         }
         .navigationTitle("Lagbok")
+    }
+}
+
+private struct LawRow: View {
+    let law: Law
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 1) {
+            Text(law.kortnamn)
+                .font(Theme.serif(15))
+                .foregroundStyle(Theme.ink)
+            Text("SFS \(law.sfsNr)")
+                .font(Theme.serifItalic(11.5))
+                .foregroundStyle(Theme.muted)
+        }
+        .padding(.vertical, 3)
     }
 }
 
@@ -77,14 +107,43 @@ private struct ChapterList: View {
     var body: some View {
         ScrollViewReader { proxy in
             List(selection: Binding(get: { model.selectedChapterID }, set: { model.selectChapter($0) })) {
+                Section {
+                    EmptyView()
+                } header: {
+                    VStack(spacing: 3) {
+                        Text(law.kortnamn)
+                            .font(Theme.serif(19))
+                            .foregroundStyle(Theme.ink)
+                        Text(law.andradTom.map { "SFS \(law.sfsNr) · ändrad t.o.m. \($0)" } ?? "SFS \(law.sfsNr)")
+                            .font(Theme.serifItalic(11.5))
+                            .foregroundStyle(Theme.muted)
+                        Rectangle()
+                            .fill(Theme.ink)
+                            .frame(width: 28, height: 0.5)
+                            .padding(.top, 6)
+                    }
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 6)
+                }
                 ForEach(law.sections) { section in
                     if let title = section.title {
-                        Section(title) { rows(section.chapters) }
+                        Section {
+                            rows(section.chapters)
+                        } header: {
+                            Text(title)
+                                .font(Theme.smallCaps(13))
+                                .tracking(0.6)
+                                .foregroundStyle(Theme.muted)
+                                .frame(maxWidth: .infinity)
+                                .padding(.top, 8)
+                        }
                     } else {
                         Section { rows(section.chapters) }
                     }
                 }
             }
+            .scrollContentBackground(.hidden)
+            .background(Theme.paper)
             .onChange(of: model.selectedChapterID) { _, id in
                 if let id { withAnimation { proxy.scrollTo(id) } }
             }
@@ -102,6 +161,7 @@ private struct ChapterList: View {
             ChapterRow(chapter: chapter)
                 .tag(chapter.id)
                 .id(chapter.id)
+                .listRowSeparatorTint(Theme.rule)
         }
     }
 }
@@ -110,30 +170,33 @@ private struct ChapterRow: View {
     let chapter: Chapter
 
     var body: some View {
-        HStack(alignment: .firstTextBaseline, spacing: 8) {
+        let ink = Theme.ink
+        let muted = Theme.muted
+        HStack(alignment: .firstTextBaseline, spacing: 10) {
             Text("\(chapter.nummer) kap.")
-                .monospacedDigit()
-                .foregroundStyle(.secondary)
-                .frame(minWidth: 48, alignment: .trailing)
-            VStack(alignment: .leading, spacing: 2) {
+                .font(Theme.serif(13))
+                .foregroundStyle(muted)
+                .frame(minWidth: 46, alignment: .trailing)
+            VStack(alignment: .leading, spacing: 1) {
                 Text(chapter.rubrik)
+                    .font(Theme.serif(14.5))
                     .lineLimit(2)
-                    .foregroundStyle(chapter.status == .kommande ? .secondary : .primary)
+                    .foregroundStyle(chapter.status == .kommande ? muted : ink)
                 switch chapter.status {
                 case .kommande:
-                    Label("Kommande", systemImage: "arrow.forward.circle")
-                        .font(.caption)
-                        .foregroundStyle(.blue)
+                    Text("† Kommande lydelse")
+                        .font(Theme.serifItalic(11.5))
+                        .foregroundStyle(muted)
                 case .upphor:
-                    Label("Upphör", systemImage: "hourglass")
-                        .font(.caption)
-                        .foregroundStyle(.orange)
+                    Text("Upphör att gälla")
+                        .font(Theme.serifItalic(11.5))
+                        .foregroundStyle(muted)
                 case .gallande:
                     EmptyView()
                 }
             }
         }
-        .padding(.vertical, 1)
+        .padding(.vertical, 2)
         .help(chapter.etikett.map { "\(chapter.rubrik)\n\($0)" } ?? chapter.rubrik)
     }
 }
@@ -160,29 +223,61 @@ private struct LawDetail: View {
                     FindBar(lawName: law.kortnamn)
                 }
             }
+            .background(Theme.paper)
             .navigationTitle(law.titel)
-            .navigationSubtitle(law.andradTom.map { "Ändrad t.o.m. SFS \($0)" } ?? "")
             .toolbar {
                 ToolbarItem(placement: .navigation) {
-                    Button {
+                    InkButton(systemImage: "chevron.backward", label: "Tillbaka", help: "Tillbaka (⌘[)") {
                         model.goBack()
-                    } label: {
-                        Label("Tillbaka", systemImage: "chevron.backward")
                     }
-                    .disabled(!model.canGoBack)
-                    .help("Tillbaka (⌘[)")
+                    .opacity(model.canGoBack ? 1 : 0.35)
+                    .allowsHitTesting(model.canGoBack)
                 }
+                .bookToolbarItem()
                 ToolbarItem(placement: .primaryAction) {
-                    Button {
+                    InkButton(systemImage: "magnifyingglass", label: "Sök", help: "Sök i \(law.kortnamn) (⌘F)") {
                         model.showFind()
-                    } label: {
-                        Label("Sök", systemImage: "magnifyingglass")
                     }
-                    .help("Sök i \(law.kortnamn) (⌘F)")
                 }
+                .bookToolbarItem()
             }
         } else {
             ContentUnavailableView("Ingen lag vald", systemImage: "text.book.closed")
+        }
+    }
+}
+
+/// En enkel knapp i bläckfärg utan ram eller bakgrund.
+private struct InkButton: View {
+    let systemImage: String
+    let label: String
+    let help: String
+    let action: () -> Void
+    @State private var hovering = false
+
+    var body: some View {
+        Button(action: action) {
+            Image(systemName: systemImage)
+                .font(.system(size: 14, weight: .light))
+                .foregroundStyle(hovering ? Theme.ink : Theme.muted)
+                .frame(width: 28, height: 24)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .onHover { hovering = $0 }
+        .accessibilityLabel(label)
+        .help(help)
+    }
+}
+
+private extension ToolbarContent {
+    /// Tar bort macOS 26:s glasbakgrund bakom verktygsfältsknappar.
+    @ToolbarContentBuilder
+    func bookToolbarItem() -> some ToolbarContent {
+        if #available(macOS 26.0, *) {
+            self.sharedBackgroundVisibility(.hidden)
+        } else {
+            self
         }
     }
 }
@@ -194,36 +289,50 @@ private struct FindBar: View {
 
     var body: some View {
         @Bindable var model = model
-        HStack(spacing: 8) {
-            Image(systemName: "magnifyingglass")
-                .foregroundStyle(.secondary)
-            TextField("Sök i \(lawName)", text: $model.findText)
-                .textFieldStyle(.roundedBorder)
-                .focused($focused)
-                .frame(maxWidth: 320)
-                .onSubmit { model.find(backwards: false) }
-                .onChange(of: model.findText) { model.find(backwards: false) }
+        HStack(spacing: 10) {
+            Text("Sök")
+                .font(Theme.smallCaps(14))
+                .tracking(0.6)
+                .foregroundStyle(Theme.muted)
+            VStack(spacing: 2) {
+                TextField("i \(lawName)", text: $model.findText)
+                    .textFieldStyle(.plain)
+                    .font(Theme.serif(15))
+                    .focused($focused)
+                    .onSubmit { model.find(backwards: false) }
+                    .onChange(of: model.findText) { model.find(backwards: false) }
+                Rectangle().fill(Theme.ink).frame(height: 0.5)
+            }
+            .frame(maxWidth: 300)
             if model.findMatched == false {
-                Text("Inga träffar")
-                    .font(.callout)
-                    .foregroundStyle(.secondary)
+                Text("inga träffar")
+                    .font(Theme.serifItalic(13))
+                    .foregroundStyle(Theme.muted)
             }
-            ControlGroup {
-                Button { model.find(backwards: true) } label: { Image(systemName: "chevron.up") }
-                    .help("Föregående (⇧⌘G)")
-                Button { model.find(backwards: false) } label: { Image(systemName: "chevron.down") }
-                    .help("Nästa (⌘G)")
+            InkButton(systemImage: "chevron.up", label: "Föregående", help: "Föregående (⇧⌘G)") {
+                model.find(backwards: true)
             }
-            .fixedSize()
-            .disabled(model.findText.isEmpty)
+            InkButton(systemImage: "chevron.down", label: "Nästa", help: "Nästa (⌘G)") {
+                model.find(backwards: false)
+            }
             Spacer()
-            Button("Klar") { model.hideFind() }
-                .keyboardShortcut(.cancelAction)
+            Button {
+                model.hideFind()
+            } label: {
+                Text("Klar")
+                    .font(Theme.smallCaps(14))
+                    .tracking(0.6)
+                    .foregroundStyle(Theme.ink)
+            }
+            .buttonStyle(.plain)
+            .keyboardShortcut(.cancelAction)
         }
-        .padding(.horizontal, 12)
-        .padding(.vertical, 7)
-        .background(.bar)
-        .overlay(alignment: .bottom) { Divider() }
+        .padding(.horizontal, 16)
+        .padding(.vertical, 8)
+        .background(Theme.paper)
+        .overlay(alignment: .bottom) {
+            Rectangle().fill(Theme.rule).frame(height: 0.5)
+        }
         .onAppear { focused = true }
         .onChange(of: model.findFocusToken) { focused = true }
     }

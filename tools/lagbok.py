@@ -77,6 +77,7 @@ class Paragraf:
     lydelser: list[Lydelse] = field(default_factory=list)
     upphävd: bool = False
     upphävdGenom: Optional[str] = None
+    brottsbeteckningar: list[str] = field(default_factory=list)  # för marginalnoter
     typ: str = "paragraf"
 
 
@@ -542,6 +543,37 @@ class Tolkare:
                             if not lyd.stycken[-1]:
                                 lyd.stycken.pop()
                         lyd.gällande = kap.gällande and är_gällande(lyd.giltigFrån, lyd.giltigTill, self.idag)
+                    if el.lydelser:
+                        egna = [l for l in el.lydelser if är_gällande(l.giltigFrån, l.giltigTill, self.idag)]
+                        el.brottsbeteckningar = brottsbeteckningar((egna or el.lydelser)[0])
+
+
+RE_BROTT = re.compile(
+    r"\b(?:döms|dömes|dömas)(?: det)?(?:,[^,.]{1,80},)? för "
+    r"((?:[a-zåäö-]+ ){0,7}?[a-zåäö-]+)"
+    r"(?= till (?:fängelse|böter|penningböter|dagsböter|livstid|påföljd|straff|samma|ansvar)\b"
+    r"| enligt\b| även\b| också\b| om\b|,|\.|;)"
+)
+BROTT_INTE = {
+    "försök", "förberedelse", "stämpling", "medverkan", "underlåtenhet", "brott", "ansvar",
+    "det", "detta", "sådant", "sådan", "samma", "gärningen", "varje", "annat", "annan", "den", "dem",
+    "brottet", "brotten", "upprepad",
+}
+
+
+def brottsbeteckningar(lyd: Lydelse) -> list[str]:
+    """Brottsnamn ur löptexten ("döms för grov stöld till fängelse" → "Grov stöld")."""
+    namn: list[str] = []
+    for m in RE_BROTT.finditer(" ".join(lyd.stycken)):
+        x = m.group(1)
+        if x.split()[0] in BROTT_INTE or x.endswith(" brott") or " som " in x or len(x) > 60:
+            continue
+        # "grovt hemfridsbrott eller grovt olaga intrång" → två namn
+        for del_ in re.split(r" eller (?=(?:grov|grovt|ringa|synnerligen)\b)", x):
+            del_ = del_[0].upper() + del_[1:]
+            if del_ not in namn:
+                namn.append(del_)
+    return namn[:3]
 
 
 def tolka(dok_id: str, text: str, kortnamn: str = "", idag: Optional[str] = None) -> Lag:
@@ -607,7 +639,15 @@ def länka(text: str, kap_id: Optional[str], ankare: set[str]) -> str:
     def lag_ref(m):
         return f'<a class="extern" href="lagbok://sfs-{m.group(2)}-{m.group(3)}">{m.group(0)}</a>'
 
-    return RE_LAG_REF.sub(lag_ref, t)
+    return hårda_mellanslag(RE_LAG_REF.sub(lag_ref, t))
+
+
+RE_HÅRT = re.compile(r"(\d)(?: ([a-z]))? (§§?|kap\.)(?![^<]*>)")
+
+
+def hårda_mellanslag(t: str) -> str:
+    """'17 §', '2 a §', '3 kap.' får aldrig brytas över två rader."""
+    return RE_HÅRT.sub(lambda m: m.group(1) + ("\u00a0" + m.group(2) if m.group(2) else "") + "\u00a0" + m.group(3), t)
 
 
 def bygg_länk(m: re.Match, kap_id: Optional[str], ankare: set[str], mål_lag: Optional[str]) -> str:
@@ -679,13 +719,24 @@ def html_stycken(stycken: list[str], kap_id: str, ankare: set[str]) -> str:
 def html_lydelse(lyd: Lydelse, kap_id: str, ankare: set[str]) -> str:
     s = html_stycken(lyd.stycken, kap_id, ankare)
     if lyd.ändradGenom:
-        s += f'\n<p class="andrad">Lag ({lyd.ändradGenom}).</p>'
+        ref = f'<span class="andrad">Lag ({lyd.ändradGenom}).</span>'
+        if s.endswith("</p>"):
+            s = s[:-4] + " " + ref + "</p>"
+        else:
+            s += f"\n<p>{ref}</p>"
     return s
 
 
 def html_paragraf(p: Paragraf, kap: Kapitel, ankare: set[str], idag: str) -> str:
     kap_id = kap.id
-    rader = [f'<div class="paragraf" id="{p.id}">', f'<a class="pnr" href="#{p.id}">{p.nummer} §</a>']
+    kap_namn = kap.nummer + (" (ny)" if kap.id.endswith("-ny") else "")
+    rader = [
+        f'<div class="paragraf" id="{p.id}" data-kap="{kap_namn}" data-p="{p.nummer}">',
+        f'<a class="pnr" href="#{p.id}">{p.nummer} §</a>',
+    ]
+    if p.brottsbeteckningar:
+        noter = "".join(f"<span>{html.escape(n)}</span>" for n in p.brottsbeteckningar)
+        rader.append(f'<aside class="marg">{noter}</aside>')
     if p.upphävd:
         genom = f" genom lag ({p.upphävdGenom})" if p.upphävdGenom else ""
         rader.append(f'<p class="upphavd">Har upphävts{genom}.</p>')
@@ -719,7 +770,10 @@ def html_kapitel(k: Kapitel, ankare: set[str], idag: str) -> str:
     rader = []
     klass = "kapitel" + ("" if k.gällande else " ej-gallande")
     rader.append(f'<section class="{klass}" id="{k.id}">')
-    rader.append(f'<h2 class="kaprubrik"><span class="kapnr">{k.nummer} kap.</span> {html.escape(k.rubrik)}</h2>')
+    rader.append(
+        f'<h2 class="kaprubrik"><span class="kapnr">{k.nummer} kap.</span> '
+        f'<span class="kaptitel">{html.escape(k.rubrik)}</span></h2>'
+    )
     if k.giltigFrån or k.giltigTill:
         klass = "kommande" if not k.gällande else "upphor"
         rader.append(f'<p class="status kapitelstatus {klass}">Kapitlet – {html.escape(etikett(k, k.ändradGenom))}</p>')
@@ -778,6 +832,11 @@ def till_html(lag: Lag) -> str:
         '<script src="lagbok.js" defer></script>',
         "</head>",
         f'<body data-lag="{lag.id}">',
+        '<div class="lopande" aria-hidden="true">',
+        f'<span class="lop-lag">{html.escape(lag.kortnamn)}</span>',
+        '<span class="lop-ref"></span>',
+        f'<span class="lop-sfs">SFS {html.escape(lag.sfsNr)}</span>',
+        "</div>",
         '<article class="lag">',
         '<header class="lagheader">',
         f"<h1>{html.escape(lag.titel)}</h1>",

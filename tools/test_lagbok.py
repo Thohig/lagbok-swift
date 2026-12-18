@@ -247,7 +247,7 @@ def test_html_ankare(brb_html):
 
 
 def test_html_interna_lankar(brb_html):
-    assert '<a href="#k29-p2a">29 kap. 2 a §</a>' in brb_html
+    assert '<a href="#k29-p2a">29 kap. 2 a §</a>' in brb_html.replace("\u00a0", " ")
     # Alla interna länkar pekar på ankare som finns
     ids = set(re.findall(r'id="([^"]+)"', brb_html))
     for mål in re.findall(r'href="#([^"]+)"', brb_html):
@@ -255,6 +255,7 @@ def test_html_interna_lankar(brb_html):
 
 
 def test_html_externa_lankar(brb_html):
+    brb_html = brb_html.replace("\u00a0", " ")
     assert '<a class="extern" href="lagbok://sfs-1942-740#k58-p3">58 kap. 3 §</a> rättegångsbalken' in brb_html
     assert 'href="lagbok://sfs-2025-1053">lagen (2025:1053)</a>' in brb_html
 
@@ -308,3 +309,47 @@ def test_foga_rader_avstavning():
 )
 def test_ar_gallande(från, till, väntat):
     assert L.är_gällande(från, till, IDAG) is väntat
+
+
+# --- Marginalnoter ----------------------------------------------------------------
+
+
+@pytest.mark.parametrize(
+    "kid,nummer,väntat",
+    [
+        ("k3", "1", ["Mord"]),
+        ("k3", "2", ["Dråp"]),
+        ("k3", "7", ["Vållande till annans död"]),
+        ("k4", "1 a", ["Människohandel"]),
+        ("k8", "4", ["Grov stöld"]),
+        ("k16", "13", ["Djurplågeri", "Grovt djurplågeri"]),
+    ],
+)
+def test_brottsbeteckningar(brb, kid, nummer, väntat):
+    assert paragraf(brb, kid, nummer).brottsbeteckningar == väntat
+
+
+def test_brottsbeteckningar_utan_svansar(brb):
+    alla = [n for k in brb.alla_kapitel() for p in paragrafer(k) for n in p.brottsbeteckningar]
+    assert len(alla) > 150
+    for n in alla:
+        assert not re.search(r" till (påföljd|straff|samma|böter|fängelse)\b", n), n
+        assert " som " not in n and not n.startswith(("Försök", "Brottet")), n
+
+
+def test_html_bokdesign(brb_html):
+    i = brb_html.index('id="k3-p1"')
+    avsnitt = brb_html[i : brb_html.index('id="k3-p2"')]
+    assert 'data-kap="3" data-p="1"' in avsnitt
+    assert '<aside class="marg"><span>Mord</span></aside>' in avsnitt
+    # Ändringshänvisningen står sist i sista stycket
+    assert 'livstids fängelse ska det särskilt beaktas' in avsnitt
+    assert '<span class="andrad">Lag (2019:805).</span></p>' in avsnitt
+    assert 'data-kap="27 (ny)"' in brb_html
+    assert '<span class="lop-lag">Brottsbalken</span>' in brb_html
+
+
+def test_hårda_mellanslag():
+    assert L.hårda_mellanslag("enligt 17 § och 29 kap. 2 a §") == "enligt 17\u00a0§ och 29\u00a0kap. 2\u00a0a\u00a0§"
+    # Attribut i taggar lämnas orörda
+    assert L.hårda_mellanslag('<a title="3 §">x</a>') == '<a title="3 §">x</a>'
