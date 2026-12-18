@@ -1,0 +1,186 @@
+/* Lagbok – gemensam stilmall för alla lagar */
+
+:root {
+  --text: #1d1d1f;
+  --muted: #6e6e73;
+  --bg: #fdfcf8;
+  --rule: #e3e0d6;
+  --accent: #8a2c1d;
+  --link: #1f4e8c;
+  --future-bg: #eef4fb;
+  --future-rule: #8fb2d9;
+  --ending-bg: #fbf3e6;
+  --ending-rule: #d9b06f;
+  --base-size: 17px;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #e8e6e1;
+    --muted: #9c9a94;
+    --bg: #1c1c1e;
+    --rule: #3a3a3c;
+    --accent: #e3876f;
+    --link: #8fb8ef;
+    --future-bg: #1f2a38;
+    --future-rule: #4a6f99;
+    --ending-bg: #33291b;
+    --ending-rule: #8f6b33;
+  }
+}
+
+html {
+  font-size: var(--base-size);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Iowan Old Style", "Charter", "Palatino", Georgia, serif;
+  line-height: 1.55;
+  font-kerning: normal;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+.lag {
+  max-width: 38em;
+  margin: 0 auto;
+  padding: 2.5em 1.5em 6em 5.5em;
+}
+
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a.extern { border-bottom: 1px dotted var(--link); }
+
+.lagheader h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 0 0 0.2em;
+  letter-spacing: -0.01em;
+}
+.meta { color: var(--muted); font-size: 0.85rem; margin: 0.1em 0; font-family: -apple-system, system-ui, sans-serif; }
+
+.avdrubrik {
+  margin: 3em 0 0;
+  padding-top: 1em;
+  border-top: 2px solid var(--text);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+.avdrubrik span {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-family: -apple-system, system-ui, sans-serif;
+}
+
+.kapitel { margin-top: 3em; scroll-margin-top: 1em; }
+.kaprubrik {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin: 0 0 0.8em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--rule);
+}
+.kapnr { color: var(--accent); margin-right: 0.3em; }
+
+h3 {
+  font-size: 1.02rem;
+  font-style: italic;
+  font-weight: 600;
+  margin: 1.8em 0 0.6em;
+}
+h3 .status { font-style: normal; }
+h3.kommande { color: var(--muted); }
+
+.paragraf {
+  position: relative;
+  margin: 0 0 1.1em;
+  scroll-margin-top: 1em;
+}
+.pnr {
+  position: absolute;
+  left: -5em;
+  width: 4.3em;
+  text-align: right;
+  font-weight: 600;
+  color: var(--accent);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.pnr:hover { text-decoration: none; }
+
+p { margin: 0 0 0.55em; }
+p.punkt { padding-left: 1.4em; text-indent: -1.4em; }
+p.andrad, p.upphavd {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+p.upphavd { font-style: italic; }
+
+.status, summary {
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+.status {
+  font-family: -apple-system, system-ui, sans-serif;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+p.status { margin: 0 0 0.4em; }
+p.status.upphor::before { content: "⏳ "; }
+p.status.kommande::before { content: "→ "; }
+.kapitelstatus {
+  padding: 0.4em 0.7em;
+  border-left: 3px solid var(--ending-rule);
+  background: var(--ending-bg);
+}
+.kapitelstatus.kommande {
+  border-left-color: var(--future-rule);
+  background: var(--future-bg);
+}
+
+details.lydelse {
+  margin: 0.4em 0 0.8em;
+  padding: 0.3em 0.8em 0.2em;
+  border-left: 3px solid var(--future-rule);
+  background: var(--future-bg);
+  border-radius: 0 4px 4px 0;
+}
+details.lydelse.upphord {
+  border-left-color: var(--ending-rule);
+  background: var(--ending-bg);
+}
+details > summary {
+  cursor: pointer;
+  font-family: -apple-system, system-ui, sans-serif;
+  font-size: 0.8rem;
+  color: var(--muted);
+  padding: 0.15em 0;
+}
+details[open] > summary { margin-bottom: 0.4em; }
+
+.ej-gallande .kaprubrik { color: var(--muted); }
+details.kapitelinnehall > summary { font-size: 0.85rem; }
+
+.overgang { margin-top: 4em; border-top: 1px solid var(--rule); }
+.overgang summary h2 { display: inline; font-size: 1.2rem; font-family: inherit; color: var(--text); }
+.overgangspost h4 { margin: 1.2em 0 0.3em; font-size: 0.9rem; color: var(--accent); }
+.overgangspost p { font-size: 0.92rem; }
+
+:target { animation: markera 2s ease-out; }
+@keyframes markera {
+  from { background: color-mix(in srgb, var(--accent) 18%, transparent); }
+  to { background: transparent; }
+}
+
+@media (max-width: 560px) {
+  .lag { padding-left: 1.2em; }
+  .pnr { position: static; display: inline; margin-right: 0.4em; }
+}

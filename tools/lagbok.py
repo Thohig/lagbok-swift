@@ -1,0 +1,881 @@
+#!/usr/bin/env python3
+"""Hämtar svenska lagar från Riksdagens öppna data och bygger Lagboks resurser.
+
+Användning:
+    python3 tools/lagbok.py                    # alla lagar i LAGAR
+    python3 tools/lagbok.py sfs-1962-700       # en lag
+    python3 tools/lagbok.py --refresh          # hämta om rådata
+    python3 tools/lagbok.py --as-of 2027-06-01 # avgör gällande lydelse för ett annat datum
+
+Utdata:
+    data/raw/{id}.text, data/raw/{id}.json   rådata (hämtas bara om den saknas)
+    data/{id}.json                           hela strukturen
+    App/Resources/Laws/{id}.html             HTML för appen
+    App/Resources/Laws/index.json            lagar och kapitel för sidopanelen
+
+Lagtexten är fri enligt 1 kap. 9 § upphovsrättslagen (1960:729).
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import html
+import json
+import re
+import sys
+import urllib.request
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Optional
+
+ROOT = Path(__file__).resolve().parent.parent
+RAW_DIR = ROOT / "data" / "raw"
+DATA_DIR = ROOT / "data"
+OUT_DIR = ROOT / "App" / "Resources" / "Laws"
+
+# Lagar som ingår i appen, i den ordning de visas.
+LAGAR = {
+    "sfs-1962-700": "Brottsbalken",
+    "sfs-1942-740": "Rättegångsbalken",
+    "sfs-2005-716": "Utlänningslagen",
+}
+
+# Namn som används i löptext → dokument-id, för länkar mellan lagar.
+LAGNAMN = {
+    "brottsbalken": "sfs-1962-700",
+    "rättegångsbalken": "sfs-1942-740",
+    "utlänningslagen": "sfs-2005-716",
+    "regeringsformen": "sfs-1974-152",
+    "tryckfrihetsförordningen": "sfs-1949-105",
+    "yttrandefrihetsgrundlagen": "sfs-1991-1469",
+    "socialtjänstlagen": "sfs-2025-400",
+    "polislagen": "sfs-1984-387",
+    "upphovsrättslagen": "sfs-1960-729",
+}
+
+REGERINGEN = "regeringen bestämmer"
+
+# ---------------------------------------------------------------------------
+# Datamodell
+# ---------------------------------------------------------------------------
+
+
+@dataclass
+class Lydelse:
+    stycken: list[str] = field(default_factory=list)
+    giltigFrån: Optional[str] = None  # "2027-01-01" | "regeringen bestämmer" | None
+    giltigTill: Optional[str] = None
+    ändradGenom: Optional[str] = None  # "2026:1318"
+    gällande: bool = False
+
+
+@dataclass
+class Paragraf:
+    nummer: str  # "2 a"
+    id: str  # "k29-p2a"
+    lydelser: list[Lydelse] = field(default_factory=list)
+    upphävd: bool = False
+    upphävdGenom: Optional[str] = None
+    typ: str = "paragraf"
+
+
+@dataclass
+class Rubrik:
+    text: str
+    giltigFrån: Optional[str] = None
+    giltigTill: Optional[str] = None
+    gällande: bool = True
+    typ: str = "rubrik"
+
+
+@dataclass
+class Kapitel:
+    nummer: str  # "27", "3 a"
+    id: str  # "k27", "k27-ny"
+    rubrik: str
+    rubrikLydelser: list[Rubrik] = field(default_factory=list)
+    giltigFrån: Optional[str] = None
+    giltigTill: Optional[str] = None
+    ändradGenom: Optional[str] = None
+    gällande: bool = True
+    innehåll: list = field(default_factory=list)  # Rubrik | Paragraf
+
+
+@dataclass
+class Avdelning:
+    nummer: Optional[str]  # "FÖRSTA AVDELNINGEN" eller None om lagen saknar avdelningar
+    rubrik: Optional[str]
+    id: Optional[str]
+    kapitel: list[Kapitel] = field(default_factory=list)
+
+
+@dataclass
+class Övergång:
+    sfs: str
+    stycken: list[str] = field(default_factory=list)
+
+
+@dataclass
+class Lag:
+    id: str
+    titel: str
+    kortnamn: str
+    sfsNr: str
+    metadata: dict
+    avdelningar: list[Avdelning] = field(default_factory=list)
+    övergångsbestämmelser: list[Övergång] = field(default_factory=list)
+    gällandeDatum: str = ""
+
+    def alla_kapitel(self):
+        for a in self.avdelningar:
+            yield from a.kapitel
+
+
+# ---------------------------------------------------------------------------
+# Hämtning
+# ---------------------------------------------------------------------------
+
+
+def hämta(dok_id: str, refresh: bool = False) -> tuple[str, dict]:
+    RAW_DIR.mkdir(parents=True, exist_ok=True)
+    text_path = RAW_DIR / f"{dok_id}.text"
+    json_path = RAW_DIR / f"{dok_id}.json"
+    for path, ext in ((text_path, "text"), (json_path, "json")):
+        if refresh or not path.exists():
+            url = f"https://data.riksdagen.se/dokument/{dok_id}.{ext}"
+            print(f"Hämtar {url}", file=sys.stderr)
+            req = urllib.request.Request(url, headers={"User-Agent": "lagbok-builder"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                path.write_bytes(r.read())
+    text = text_path.read_text(encoding="utf-8-sig")
+    meta = json.loads(json_path.read_text(encoding="utf-8-sig"))
+    return text, meta
+
+
+# ---------------------------------------------------------------------------
+# Tolkning
+# ---------------------------------------------------------------------------
+
+NUM = r"\d+(?: [a-z](?![a-zåäö]))?"
+RE_AVDELNING = re.compile(r"^[A-ZÅÄÖ]+ AVDELNINGEN$")
+RE_KAPITEL = re.compile(rf"^({NUM}) kap\.\s+(\S.*)$")
+# "1 §", "2 a §", ev. följt av markering eller text
+RE_PARAGRAF = re.compile(rf"^({NUM}) §(?:\s+(.*))?$")
+# "4 c /Träder i kraft …/" följt av en rad som börjar med "§"
+RE_PARAGRAF_DELAD = re.compile(rf"^({NUM})\s+(/.+/)\s*$")
+RE_MARKERING = re.compile(r"^/[^/]+/$")
+RE_UPPHÖR = re.compile(r"[Uu]pphör att gälla U:(.+?)(?: genom lag \((\d{4}:\d+)\)\.?)?/")
+RE_TRÄDER = re.compile(r"[Tt]räder i kraft I:(.+?)(?: genom lag \((\d{4}:\d+)\)\.?)?/")
+RE_LAG_SIST = re.compile(r"\s*Lag \((\d{4}:\d+)\)\.\s*$")
+RE_UPPHÄVD = re.compile(
+    r"^(?:har|Har) (?:up?phävts|upphört att gälla)"
+    r"(?: (?:genom|enligt) (?:[Ll]ag|[Ff]örordning) \((\d{4}:\d+)\))?\.?\s*$"
+)
+RE_ÖVERGÅNG_SFS = re.compile(r"^(\d{4}:\d+)\.?(?:\s+(.*))?$")
+
+
+def num_nyckel(nummer: str) -> tuple[int, str]:
+    parts = nummer.split()
+    return int(parts[0]), (parts[1] if len(parts) > 1 else "")
+
+
+def num_id(nummer: str) -> str:
+    return nummer.replace(" ", "")
+
+
+def normalisera_datum(v: str) -> str:
+    v = v.strip().rstrip(".")
+    if "regeringen bestämmer" in v:
+        return REGERINGEN
+    return v
+
+
+@dataclass
+class Markeringar:
+    från: Optional[str] = None
+    till: Optional[str] = None
+    lag: Optional[str] = None
+    kapitlet: bool = False
+    rubriken: bool = False
+
+    @property
+    def finns(self):
+        return self.från is not None or self.till is not None
+
+    def läs(self, s: str):
+        if m := RE_UPPHÖR.search(s):
+            self.till = normalisera_datum(m.group(1))
+            self.lag = self.lag or m.group(2)
+        if m := RE_TRÄDER.search(s):
+            self.från = normalisera_datum(m.group(1))
+            self.lag = self.lag or m.group(2)
+        if s.startswith("/Kapitlet"):
+            self.kapitlet = True
+        if s.startswith("/Rubriken"):
+            self.rubriken = True
+
+
+def är_gällande(från: Optional[str], till: Optional[str], idag: str) -> bool:
+    if från is not None and (från == REGERINGEN or från > idag):
+        return False
+    if till is not None and till != REGERINGEN and till <= idag:
+        return False
+    return True
+
+
+def foga_rader(rader: list[str]) -> str:
+    """Slår ihop hårt radbrutna rader till ett stycke."""
+    out = ""
+    for r in rader:
+        r = r.strip()
+        if not r:
+            continue
+        if not out:
+            out = r
+        elif re.search(r"[a-zåäö]-$", out) and re.match(r"[a-zåäö]", r) and not re.match(
+            r"(och|eller|samt|resp|respektive|till)\b", r
+        ):
+            out = out[:-1] + r  # "till-\ntalades" → "tilltalades"
+        else:
+            out += " " + r
+    return out
+
+
+def dela_block(rader: list[str]) -> list[list[str]]:
+    block, aktuell = [], []
+    for r in rader:
+        if r.strip():
+            aktuell.append(r.rstrip())
+        elif aktuell:
+            block.append(aktuell)
+            aktuell = []
+    if aktuell:
+        block.append(aktuell)
+    return block
+
+
+def tolka_huvud(rader: list[str]) -> tuple[dict, int]:
+    meta = {}
+    i = 0
+    nycklar = {
+        "SFS nr": "sfsNr",
+        "Departement/myndighet": "departement",
+        "Utfärdad": "utfärdad",
+        "Omtryck": "omtryck",
+        "Ändrad": "ändrad",
+        "Övrig text": "övrigText",
+        "Källa": "källa",
+        "Upphävd": "upphävd",
+        "Ikraft": "ikraft",
+    }
+    meta["titel"] = rader[0].strip()
+    i = 1
+    while i < len(rader):
+        r = rader[i]
+        m = re.match(r"^([^:]{2,40}):\s*(.*)$", r)
+        if m and m.group(1).strip() in nycklar:
+            v = m.group(2).strip()
+            if v:
+                meta[nycklar[m.group(1).strip()]] = v
+            i += 1
+            if m.group(1).strip() == "Källa":
+                break
+        elif not r.strip() or i < 3:
+            i += 1
+        else:
+            break
+    if "ändrad" in meta:
+        if m := re.search(r"(\d{4}:\d+)", meta["ändrad"]):
+            meta["ändradTom"] = m.group(1)
+    return meta, i
+
+
+class Tolkare:
+    def __init__(self, dok_id: str, text: str, idag: str):
+        self.dok_id = dok_id
+        self.idag = idag
+        rader = text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+        self.meta, start = tolka_huvud(rader)
+        self.block = dela_block(rader[start:])
+
+    # -- klassificering av block --------------------------------------------
+
+    @staticmethod
+    def skala_markeringar(block: list[str]) -> tuple[Markeringar, list[str]]:
+        mk = Markeringar()
+        i = 0
+        while i < len(block) and RE_MARKERING.match(block[i].strip()):
+            mk.läs(block[i].strip())
+            i += 1
+        return mk, block[i:]
+
+    def kapitel_kandidat(self, rader: list[str]):
+        if not rader:
+            return None
+        m = RE_KAPITEL.match(rader[0].strip())
+        if not m:
+            return None
+        titel = foga_rader([m.group(2)] + rader[1:])
+        if "§" in titel or not re.match(r"[A-ZÅÄÖ]", titel) or len(titel) > 200:
+            return None
+        return m.group(1), titel
+
+    def paragraf_kandidat(self, rader: list[str]):
+        """Returnerar (nummer, rest-rader) om blocket inleder en paragraf."""
+        if not rader:
+            return None
+        första = rader[0].strip()
+        m = RE_PARAGRAF.match(första)
+        if m:
+            rest = (m.group(2) or "").strip()
+            if rest and not (
+                rest.startswith("/")
+                or re.match(r"[A-ZÅÄÖ\"”–-]", rest)
+                or RE_UPPHÄVD.match(rest)
+            ):
+                return None  # t.ex. "5 § första stycket gäller …" i löptext
+            return m.group(1), ([rest] if rest else []) + rader[1:]
+        m = RE_PARAGRAF_DELAD.match(första)
+        if m and len(rader) > 1 and rader[1].strip().startswith("§"):
+            andra = rader[1].strip()[1:].strip()
+            return m.group(1), [m.group(2)] + ([andra] if andra else []) + rader[2:]
+        return None
+
+    @staticmethod
+    def rubrikform(rader: list[str]) -> bool:
+        if len(rader) > 2:
+            return False
+        t = foga_rader(rader)
+        return (
+            0 < len(t) <= 140
+            and re.match(r"[A-ZÅÄÖ]", t) is not None
+            and (not re.search(r"[.,:;]$", t) or re.search(r"\bm\. ?(m|fl)\.$", t))
+            and not re.match(r"\d", t)
+        )
+
+    def är_strukturstart(self, idx: int) -> bool:
+        if idx >= len(self.block):
+            return True
+        mk, rader = self.skala_markeringar(self.block[idx])
+        if mk.finns or mk.kapitlet or mk.rubriken:
+            return True
+        if rader and RE_AVDELNING.match(rader[0].strip()):
+            return True
+        return bool(self.kapitel_kandidat(rader) or self.paragraf_kandidat(rader))
+
+    def är_rubrik(self, idx: int, djup: int = 0) -> bool:
+        mk, rader = self.skala_markeringar(self.block[idx])
+        if not self.rubrikform(rader):
+            return False
+        if mk.rubriken:
+            return True
+        if djup > 3:
+            return False
+        return self.är_strukturstart(idx + 1) or self.är_rubrik(idx + 1, djup + 1)
+
+    # -- huvudloop ----------------------------------------------------------
+
+    def tolka(self, kortnamn: str) -> Lag:
+        meta = dict(self.meta)
+        lag = Lag(
+            id=self.dok_id,
+            titel=meta.pop("titel"),
+            kortnamn=kortnamn,
+            sfsNr=meta.get("sfsNr", ""),
+            metadata=meta,
+            gällandeDatum=self.idag,
+        )
+        avd = Avdelning(None, None, None)
+        lag.avdelningar.append(avd)
+        kap: Optional[Kapitel] = None
+        par: Optional[Paragraf] = None
+        lyd: Optional[Lydelse] = None
+        upptagna_id: set[str] = set()
+
+        # Övergångsbestämmelser: sista blocket som bara är ordet.
+        slut = len(self.block)
+        for i in range(len(self.block) - 1, -1, -1):
+            if [r.strip() for r in self.block[i]] == ["Övergångsbestämmelser"]:
+                slut = i
+                break
+
+        i = 0
+        while i < slut:
+            block = self.block[i]
+            mk, rader = self.skala_markeringar(block)
+
+            # Avdelning
+            if rader and RE_AVDELNING.match(rader[0].strip()) and len(rader) == 1:
+                titel = None
+                if i + 1 < slut and self.rubrikform(self.block[i + 1]):
+                    titel = foga_rader(self.block[i + 1])
+                    i += 1
+                n = len([a for a in lag.avdelningar if a.nummer]) + 1
+                avd = Avdelning(rader[0].strip(), titel, f"avd{n}")
+                if not lag.avdelningar[0].kapitel and lag.avdelningar[0].nummer is None:
+                    lag.avdelningar[0] = avd
+                else:
+                    lag.avdelningar.append(avd)
+                kap, par, lyd = None, None, None
+                i += 1
+                continue
+
+            # Kapitel
+            kk = self.kapitel_kandidat(rader)
+            if kk:
+                nummer, titel = kk
+                nyckel = num_nyckel(nummer)
+                förra = num_nyckel(kap.nummer) if kap else (-1, "")
+                if nyckel > förra or (nyckel == förra and (mk.kapitlet or mk.rubriken)):
+                    if kap and nyckel == förra and mk.rubriken and not mk.kapitlet:
+                        # Alternativ kapitelrubrik
+                        if not kap.rubrikLydelser:
+                            kap.rubrikLydelser.append(Rubrik(kap.rubrik))
+                        kap.rubrikLydelser.append(Rubrik(titel, mk.från, mk.till))
+                    elif kap and nyckel == förra and mk.rubriken:
+                        pass
+                    else:
+                        kid = f"k{num_id(nummer)}"
+                        if kid in upptagna_id:
+                            kid += "-ny"
+                        upptagna_id.add(kid)
+                        kap = Kapitel(nummer, kid, titel)
+                        if mk.rubriken and not mk.kapitlet:
+                            kap.rubrikLydelser.append(Rubrik(titel, mk.från, mk.till))
+                        else:
+                            kap.giltigFrån, kap.giltigTill, kap.ändradGenom = mk.från, mk.till, mk.lag
+                        avd.kapitel.append(kap)
+                    par, lyd = None, None
+                    i += 1
+                    continue
+
+            # Paragraf
+            pk = self.paragraf_kandidat(rader) if kap else None
+            if pk:
+                nummer, rest = pk
+                nyckel = num_nyckel(nummer)
+                # Senaste paragrafen i kapitlet, även om en mellanrubrik kommit emellan
+                # (34 kap. 1 § har en kommande rubrik mellan sina två lydelser).
+                par = next((e for e in reversed(kap.innehåll) if isinstance(e, Paragraf)), None)
+                förra = num_nyckel(par.nummer) if par else (-1, "")
+                pmk = Markeringar(mk.från, mk.till, mk.lag)
+                while rest and RE_MARKERING.match(rest[0].strip()) is None and rest[0].strip().startswith("/"):
+                    # "/Träder i kraft …/ Text på samma rad" (förekommer sällan)
+                    m = re.match(r"^(/[^/]+/)\s*(.*)$", rest[0].strip())
+                    if not m:
+                        break
+                    pmk.läs(m.group(1))
+                    rest = ([m.group(2)] if m.group(2) else []) + rest[1:]
+                while rest and RE_MARKERING.match(rest[0].strip()):
+                    pmk.läs(rest[0].strip())
+                    rest = rest[1:]
+                ny_version = par is not None and nyckel == förra and pmk.finns
+                if par is not None and nyckel == förra and not pmk.finns and rest and RE_UPPHÄVD.match(foga_rader(rest)):
+                    # Källan har ibland en kvarglömd rad "11 § Har upphävts …" efter en gällande 11 §.
+                    i += 1
+                    continue
+                if nyckel > förra or ny_version:
+                    if not ny_version:
+                        par = Paragraf(nummer, f"{kap.id}-p{num_id(nummer)}")
+                        kap.innehåll.append(par)
+                    upph = RE_UPPHÄVD.match(foga_rader(rest)) if rest else None
+                    if upph and not ny_version:
+                        par.upphävd = True
+                        par.upphävdGenom = upph.group(1)
+                        lyd = None
+                    else:
+                        lyd = Lydelse(giltigFrån=pmk.från, giltigTill=pmk.till)
+                        if rest:
+                            lyd.stycken.append(foga_rader(rest))
+                        par.lydelser.append(lyd)
+                    i += 1
+                    continue
+
+            # Mellanrubrik
+            if kap and self.är_rubrik(i):
+                kap.innehåll.append(Rubrik(foga_rader(rader), mk.från, mk.till))
+                par, lyd = None, None
+                i += 1
+                continue
+
+            # Fortsättning av löptext
+            text = foga_rader(rader)
+            if lyd is not None:
+                lyd.stycken.append(text)
+            elif kap is not None:
+                kap.innehåll.append(Rubrik(text) if self.rubrikform(rader) else {"typ": "text", "text": text})
+            i += 1
+
+        # Övergångsbestämmelser
+        aktuell: Optional[Övergång] = None
+        for block in self.block[slut + 1 :]:
+            m = RE_ÖVERGÅNG_SFS.match(block[0].strip())
+            if m:
+                aktuell = Övergång(m.group(1))
+                lag.övergångsbestämmelser.append(aktuell)
+                rest = ([m.group(2)] if m.group(2) else []) + block[1:]
+                if rest:
+                    aktuell.stycken.append(foga_rader(rest))
+            elif aktuell:
+                aktuell.stycken.append(foga_rader(block))
+
+        self.efterbearbeta(lag)
+        return lag
+
+    def efterbearbeta(self, lag: Lag):
+        for kap in lag.alla_kapitel():
+            kap.gällande = är_gällande(kap.giltigFrån, kap.giltigTill, self.idag)
+            if kap.rubrikLydelser:
+                for r in kap.rubrikLydelser:
+                    r.gällande = är_gällande(r.giltigFrån, r.giltigTill, self.idag)
+                gällande = [r for r in kap.rubrikLydelser if r.gällande]
+                kap.rubrik = (gällande or kap.rubrikLydelser)[0].text
+            for el in kap.innehåll:
+                if isinstance(el, Rubrik):
+                    el.gällande = är_gällande(el.giltigFrån, el.giltigTill, self.idag)
+                if isinstance(el, Paragraf):
+                    for lyd in el.lydelser:
+                        if lyd.stycken and (m := RE_LAG_SIST.search(lyd.stycken[-1])):
+                            lyd.ändradGenom = m.group(1)
+                            lyd.stycken[-1] = lyd.stycken[-1][: m.start()].rstrip()
+                            if not lyd.stycken[-1]:
+                                lyd.stycken.pop()
+                        lyd.gällande = kap.gällande and är_gällande(lyd.giltigFrån, lyd.giltigTill, self.idag)
+
+
+def tolka(dok_id: str, text: str, kortnamn: str = "", idag: Optional[str] = None) -> Lag:
+    idag = idag or dt.date.today().isoformat()
+    return Tolkare(dok_id, text, idag).tolka(kortnamn or dok_id)
+
+
+# ---------------------------------------------------------------------------
+# JSON
+# ---------------------------------------------------------------------------
+
+
+def till_dict(lag: Lag) -> dict:
+    def conv(o):
+        if isinstance(o, (Lydelse, Paragraf, Rubrik, Kapitel, Avdelning, Övergång, Lag)):
+            return {k: conv(getattr(o, k)) for k in o.__dataclass_fields__}
+        if isinstance(o, list):
+            return [conv(x) for x in o]
+        if isinstance(o, dict):
+            return {k: conv(v) for k, v in o.items()}
+        return o
+
+    return conv(lag)
+
+
+# ---------------------------------------------------------------------------
+# HTML
+# ---------------------------------------------------------------------------
+
+NUMLISTA = rf"{NUM}(?:(?:, | och | eller | resp\. |\s?[-–]\s?){NUM})*"
+RE_HÄNVISNING = re.compile(
+    rf"(?<![\d:(])(?:(?P<kap>{NUM}) kap\.(?:\s+(?P<pkap>{NUMLISTA})\s+(?P<s1>§§?))?"
+    rf"|(?P<p>{NUMLISTA})\s+(?P<s2>§§?))"
+)
+RE_EXTERN = re.compile(
+    r"^\s+(?:i\s+)?(?:lagen \((?P<år>\d{4}):(?P<nr>\d+)\)|(?P<namn>[a-zåäö]+(?:balken|formen|lagen|förordningen|grundlagen)))\b"
+)
+RE_LAG_REF = re.compile(r"\b(lagen|förordningen) \((\d{4}):(\d+)\)")
+
+
+def länka(text: str, kap_id: Optional[str], ankare: set[str]) -> str:
+    """HTML-escapar text och gör om hänvisningar till länkar."""
+    t = html.escape(text, quote=False)
+    out, pos = [], 0
+    for m in RE_HÄNVISNING.finditer(t):
+        out.append(t[pos : m.start()])
+        pos = m.end()
+        efter = t[m.end() :]
+        ext = RE_EXTERN.match(efter)
+        mål_lag = None  # None = denna lag
+        if ext:
+            if ext.group("år"):
+                mål_lag = f"sfs-{ext.group('år')}-{ext.group('nr')}"
+            else:
+                mål_lag = LAGNAMN.get(ext.group("namn"))
+                if mål_lag is None:
+                    out.append(m.group(0))
+                    continue
+        out.append(bygg_länk(m, kap_id, ankare, mål_lag))
+    out.append(t[pos:])
+    t = "".join(out)
+    # "lagen (2025:1053)" → länk till lagens början
+    def lag_ref(m):
+        return f'<a class="extern" href="lagbok://sfs-{m.group(2)}-{m.group(3)}">{m.group(0)}</a>'
+
+    return RE_LAG_REF.sub(lag_ref, t)
+
+
+def bygg_länk(m: re.Match, kap_id: Optional[str], ankare: set[str], mål_lag: Optional[str]) -> str:
+    def href(frag: str) -> Optional[str]:
+        if mål_lag:
+            return f"lagbok://{mål_lag}#{frag}"
+        return f"#{frag}" if frag in ankare else None
+
+    def a(text: str, frag: str) -> str:
+        h = href(frag)
+        if not h:
+            return text
+        cls = ' class="extern"' if mål_lag else ""
+        return f'<a{cls} href="{h}">{text}</a>'
+
+    def numlista(lista: str, kid: Optional[str]) -> str:
+        if kid is None:
+            return lista
+        delar = re.split(rf"({NUM})", lista)
+        res = []
+        for d in delar:
+            if re.fullmatch(NUM, d):
+                res.append(a(d, f"{kid}-p{num_id(d)}"))
+            else:
+                res.append(d)
+        return "".join(res)
+
+    if m.group("kap"):
+        kid = f"k{num_id(m.group('kap'))}"
+        if m.group("pkap") and re.fullmatch(NUM, m.group("pkap")):
+            # "29 kap. 2 a §" → en länk till paragrafen
+            return a(m.group(0), f"{kid}-p{num_id(m.group('pkap'))}")
+        kap_text = a(f"{m.group('kap')} kap.", kid)
+        if m.group("pkap"):
+            mellan = m.group(0)[len(m.group("kap")) + 5 : m.start("pkap") - m.start()]
+            return f"{kap_text}{mellan}{numlista(m.group('pkap'), kid)} {m.group('s1')}"
+        return kap_text
+    # Paragrafer utan kapitel: inom aktuellt kapitel i denna lag
+    if mål_lag:
+        return m.group(0)  # "24 § lagen (…)" saknar kapitel – lagen länkas separat
+    if kap_id and re.fullmatch(NUM, m.group("p")):
+        return a(m.group(0), f"{kap_id}-p{num_id(m.group('p'))}")
+    return f"{numlista(m.group('p'), kap_id)} {m.group('s2')}"
+
+
+def etikett(lyd_eller_kap, lag_nr: Optional[str] = None) -> str:
+    def fmt(v):
+        return "den dag regeringen bestämmer" if v == REGERINGEN else v
+
+    delar = []
+    if lyd_eller_kap.giltigFrån:
+        delar.append(f"Träder i kraft: {fmt(lyd_eller_kap.giltigFrån)}")
+    if lyd_eller_kap.giltigTill:
+        delar.append(f"Upphör att gälla: {fmt(lyd_eller_kap.giltigTill)}")
+    s = " · ".join(delar)
+    if lag_nr:
+        s += f" ({lag_nr})"
+    return s
+
+
+def html_stycken(stycken: list[str], kap_id: str, ankare: set[str]) -> str:
+    out = []
+    for s in stycken:
+        cls = ' class="punkt"' if re.match(r"^(\d+[.)]|[a-zåäö]\)|-|–)\s", s) else ""
+        out.append(f"<p{cls}>{länka(s, kap_id, ankare)}</p>")
+    return "\n".join(out)
+
+
+def html_lydelse(lyd: Lydelse, kap_id: str, ankare: set[str]) -> str:
+    s = html_stycken(lyd.stycken, kap_id, ankare)
+    if lyd.ändradGenom:
+        s += f'\n<p class="andrad">Lag ({lyd.ändradGenom}).</p>'
+    return s
+
+
+def html_paragraf(p: Paragraf, kap: Kapitel, ankare: set[str], idag: str) -> str:
+    kap_id = kap.id
+    rader = [f'<div class="paragraf" id="{p.id}">', f'<a class="pnr" href="#{p.id}">{p.nummer} §</a>']
+    if p.upphävd:
+        genom = f" genom lag ({p.upphävdGenom})" if p.upphävdGenom else ""
+        rader.append(f'<p class="upphavd">Har upphävts{genom}.</p>')
+    if kap.gällande:
+        visas = [l.gällande for l in p.lydelser]
+    else:  # hela kapitlet ligger redan i en <details>; visa kapitlets "egen" lydelse direkt
+        visas = [l.giltigFrån is None and l.giltigTill is None for l in p.lydelser]
+        if p.lydelser and not any(visas):
+            visas = [är_gällande(None, l.giltigTill, idag) for l in p.lydelser]
+    gällande = [l for l, v in zip(p.lydelser, visas) if v]
+    övriga = [l for l, v in zip(p.lydelser, visas) if not v]
+    for lyd in gällande:
+        rader.append('<div class="lydelse gallande">')
+        if lyd.giltigTill:
+            rader.append(f'<p class="status upphor">{html.escape(etikett(Lydelse(giltigTill=lyd.giltigTill)))}</p>')
+        rader.append(html_lydelse(lyd, kap_id, ankare))
+        rader.append("</div>")
+    if p.lydelser and not gällande:
+        rader.append('<p class="status kommande">Paragrafen har ännu inte trätt i kraft.</p>')
+    for lyd in övriga:
+        klass = "kommande" if lyd.giltigFrån else "upphord"
+        rader.append(f'<details class="lydelse {klass}">')
+        rader.append(f"<summary>{html.escape(etikett(lyd, lyd.ändradGenom))}</summary>")
+        rader.append(html_lydelse(lyd, kap_id, ankare))
+        rader.append("</details>")
+    rader.append("</div>")
+    return "\n".join(rader)
+
+
+def html_kapitel(k: Kapitel, ankare: set[str], idag: str) -> str:
+    rader = []
+    klass = "kapitel" + ("" if k.gällande else " ej-gallande")
+    rader.append(f'<section class="{klass}" id="{k.id}">')
+    rader.append(f'<h2 class="kaprubrik"><span class="kapnr">{k.nummer} kap.</span> {html.escape(k.rubrik)}</h2>')
+    if k.giltigFrån or k.giltigTill:
+        klass = "kommande" if not k.gällande else "upphor"
+        rader.append(f'<p class="status kapitelstatus {klass}">Kapitlet – {html.escape(etikett(k, k.ändradGenom))}</p>')
+    for r in k.rubrikLydelser:
+        if not r.gällande:
+            rader.append(f'<p class="status kommande">Ny rubrik ({html.escape(etikett(r))}): {html.escape(r.text)}</p>')
+    body = []
+    for el in k.innehåll:
+        if isinstance(el, Rubrik):
+            if el.gällande:
+                status = f' <span class="status">{html.escape(etikett(el))}</span>' if el.giltigTill else ""
+                body.append(f"<h3>{html.escape(el.text)}{status}</h3>")
+            else:
+                body.append(f'<h3 class="kommande">{html.escape(el.text)} <span class="status">{html.escape(etikett(el))}</span></h3>')
+        elif isinstance(el, Paragraf):
+            body.append(html_paragraf(el, k, ankare, idag))
+        elif isinstance(el, dict):
+            body.append(f"<p>{länka(el['text'], k.id, ankare)}</p>")
+    if k.gällande:
+        rader.extend(body)
+    else:
+        rader.append(f'<details class="kapitelinnehall"><summary>Visa kapitlet ({len([e for e in k.innehåll if isinstance(e, Paragraf)])} paragrafer)</summary>')
+        rader.extend(body)
+        rader.append("</details>")
+    rader.append("</section>")
+    return "\n".join(rader)
+
+
+def samla_ankare(lag: Lag) -> set[str]:
+    a = set()
+    for k in lag.alla_kapitel():
+        a.add(k.id)
+        for el in k.innehåll:
+            if isinstance(el, Paragraf):
+                a.add(el.id)
+    return a
+
+
+def till_html(lag: Lag) -> str:
+    ankare = samla_ankare(lag)
+    m = lag.metadata
+    info = [f"SFS {html.escape(lag.sfsNr)}"]
+    if m.get("ändradTom"):
+        info.append(f"ändrad t.o.m. SFS {html.escape(m['ändradTom'])}")
+    if m.get("utfärdad"):
+        info.append(f"utfärdad {html.escape(m['utfärdad'])}")
+    delar = [
+        "<!DOCTYPE html>",
+        '<html lang="sv">',
+        "<head>",
+        '<meta charset="utf-8">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1">',
+        '<meta name="color-scheme" content="light dark">',
+        f"<title>{html.escape(lag.titel)}</title>",
+        '<link rel="stylesheet" href="lagbok.css">',
+        '<script src="lagbok.js" defer></script>',
+        "</head>",
+        f'<body data-lag="{lag.id}">',
+        '<article class="lag">',
+        '<header class="lagheader">',
+        f"<h1>{html.escape(lag.titel)}</h1>",
+        f'<p class="meta">{" · ".join(info)}</p>',
+        f'<p class="meta">Gällande lydelse per {lag.gällandeDatum}. Källa: Riksdagens öppna data.</p>',
+        "</header>",
+    ]
+    for avd in lag.avdelningar:
+        if avd.nummer:
+            delar.append(f'<section class="avdelning" id="{avd.id}">')
+            delar.append(f'<h2 class="avdrubrik"><span>{html.escape(avd.nummer.capitalize())}</span>{html.escape(avd.rubrik or "")}</h2>')
+        for k in avd.kapitel:
+            delar.append(html_kapitel(k, ankare, lag.gällandeDatum))
+        if avd.nummer:
+            delar.append("</section>")
+    if lag.övergångsbestämmelser:
+        delar.append('<section class="overgang" id="overgang">')
+        delar.append("<details><summary><h2>Övergångsbestämmelser</h2></summary>")
+        for ö in lag.övergångsbestämmelser:
+            delar.append(f'<div class="overgangspost" id="og-{ö.sfs.replace(":", "-")}"><h4>{ö.sfs}</h4>')
+            delar.extend(f"<p>{html.escape(s)}</p>" for s in ö.stycken)
+            delar.append("</div>")
+        delar.append("</details></section>")
+    delar += ["</article>", "</body>", "</html>", ""]
+    return "\n".join(delar)
+
+
+# ---------------------------------------------------------------------------
+# index.json
+# ---------------------------------------------------------------------------
+
+
+def index_post(lag: Lag) -> dict:
+    kapitel = []
+    for avd in lag.avdelningar:
+        for k in avd.kapitel:
+            if k.gällande and k.giltigTill:
+                status = "upphör"
+            elif not k.gällande:
+                status = "kommande"
+            else:
+                status = "gällande"
+            kapitel.append(
+                {
+                    "id": k.id,
+                    "nummer": k.nummer,
+                    "rubrik": k.rubrik,
+                    "avdelning": avd.rubrik,
+                    "status": status,
+                    "etikett": etikett(k, k.ändradGenom) or None,
+                }
+            )
+    return {
+        "id": lag.id,
+        "titel": lag.titel,
+        "kortnamn": lag.kortnamn,
+        "sfsNr": lag.sfsNr,
+        "ändradTom": lag.metadata.get("ändradTom"),
+        "fil": f"{lag.id}.html",
+        "kapitel": kapitel,
+    }
+
+
+# ---------------------------------------------------------------------------
+
+
+def bygg(ids: list[str], refresh: bool, idag: str) -> list[Lag]:
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    lagar = []
+    for dok_id in ids:
+        text, _meta = hämta(dok_id, refresh)
+        lag = tolka(dok_id, text, LAGAR.get(dok_id, dok_id), idag)
+        (DATA_DIR / f"{dok_id}.json").write_text(
+            json.dumps(till_dict(lag), ensure_ascii=False, indent=1), encoding="utf-8"
+        )
+        (OUT_DIR / f"{dok_id}.html").write_text(till_html(lag), encoding="utf-8")
+        n_kap = sum(1 for _ in lag.alla_kapitel())
+        n_par = sum(1 for k in lag.alla_kapitel() for e in k.innehåll if isinstance(e, Paragraf))
+        print(f"{lag.titel}: {n_kap} kapitel, {n_par} paragrafer, {len(lag.övergångsbestämmelser)} övergångsposter")
+        lagar.append(lag)
+    return lagar
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("ids", nargs="*", help="dokument-id, t.ex. sfs-1962-700")
+    ap.add_argument("--refresh", action="store_true", help="hämta om rådata")
+    ap.add_argument("--as-of", default=dt.date.today().isoformat(), help="datum för gällande lydelse")
+    args = ap.parse_args(argv)
+    ids = args.ids or list(LAGAR)
+    bygg(ids, args.refresh, args.as_of)
+    # index.json byggs alltid för alla lagar i LAGAR så att sidopanelen blir komplett
+    index = {"genererad": args.as_of, "lagar": []}
+    for dok_id in LAGAR:
+        text, _ = hämta(dok_id)
+        index["lagar"].append(index_post(tolka(dok_id, text, LAGAR[dok_id], args.as_of)))
+    (OUT_DIR / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

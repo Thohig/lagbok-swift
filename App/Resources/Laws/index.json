@@ -1,0 +1,1083 @@
+{
+ "genererad": "2026-12-18",
+ "lagar": [
+  {
+   "id": "sfs-1962-700",
+   "titel": "Brottsbalk (1962:700)",
+   "kortnamn": "Brottsbalken",
+   "sfsNr": "1962:700",
+   "ändradTom": "2026:1976",
+   "fil": "sfs-1962-700.html",
+   "kapitel": [
+    {
+     "id": "k1",
+     "nummer": "1",
+     "rubrik": "Om brott och brottspåföljder",
+     "avdelning": "Allmänna bestämmelser",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k2",
+     "nummer": "2",
+     "rubrik": "Om svensk domstols behörighet",
+     "avdelning": "Allmänna bestämmelser",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k3",
+     "nummer": "3",
+     "rubrik": "Om brott mot liv och hälsa",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k4",
+     "nummer": "4",
+     "rubrik": "Om brott mot frihet och frid",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k5",
+     "nummer": "5",
+     "rubrik": "Om ärekränkning",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k6",
+     "nummer": "6",
+     "rubrik": "Om sexualbrott",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k7",
+     "nummer": "7",
+     "rubrik": "Om brott mot familj",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k8",
+     "nummer": "8",
+     "rubrik": "Om stöld, rån och andra tillgreppsbrott",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k9",
+     "nummer": "9",
+     "rubrik": "Om bedrägeri och annan oredlighet",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k10",
+     "nummer": "10",
+     "rubrik": "Om förskingring, annan trolöshet och mutbrott",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k11",
+     "nummer": "11",
+     "rubrik": "Om brott mot borgenärer m.m.",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k12",
+     "nummer": "12",
+     "rubrik": "Om skadegörelsebrott",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k13",
+     "nummer": "13",
+     "rubrik": "Om allmänfarliga brott",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k14",
+     "nummer": "14",
+     "rubrik": "Om förfalskningsbrott",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k15",
+     "nummer": "15",
+     "rubrik": "Om mened, falskt åtal och annan osann utsaga",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k16",
+     "nummer": "16",
+     "rubrik": "Om brott mot allmän ordning",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k17",
+     "nummer": "17",
+     "rubrik": "Om brott mot allmän verksamhet m.m.",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k18",
+     "nummer": "18",
+     "rubrik": "Om högmålsbrott",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k19",
+     "nummer": "19",
+     "rubrik": "Om brott mot Sveriges säkerhet",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k20",
+     "nummer": "20",
+     "rubrik": "Om tjänstefel m.m.",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k21",
+     "nummer": "21",
+     "rubrik": "Om brott av krigsmän",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k22",
+     "nummer": "22",
+     "rubrik": "Om landsförräderi m. m.",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k23",
+     "nummer": "23",
+     "rubrik": "Om försök, förberedelse, stämpling och medverkan till brott",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k24",
+     "nummer": "24",
+     "rubrik": "Om allmänna grunder för ansvarsfrihet",
+     "avdelning": "Om brotten",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k25",
+     "nummer": "25",
+     "rubrik": "Om böter m.m.",
+     "avdelning": "Om påföljderna",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k26",
+     "nummer": "26",
+     "rubrik": "Om fängelse",
+     "avdelning": "Om påföljderna",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k27",
+     "nummer": "27",
+     "rubrik": "Om villkorlig dom",
+     "avdelning": "Om påföljderna",
+     "status": "upphör",
+     "etikett": "Upphör att gälla: den dag regeringen bestämmer (2026:1654)"
+    },
+    {
+     "id": "k27-ny",
+     "nummer": "27",
+     "rubrik": "Om tilläggssanktioner till villkorligt fängelse",
+     "avdelning": "Om påföljderna",
+     "status": "kommande",
+     "etikett": "Träder i kraft: den dag regeringen bestämmer"
+    },
+    {
+     "id": "k28",
+     "nummer": "28",
+     "rubrik": "Om skyddstillsyn",
+     "avdelning": "Om påföljderna",
+     "status": "upphör",
+     "etikett": "Upphör att gälla: den dag regeringen bestämmer (2026:1654)"
+    },
+    {
+     "id": "k28-ny",
+     "nummer": "28",
+     "rubrik": "Om bestämmande av straff",
+     "avdelning": "Om påföljderna",
+     "status": "kommande",
+     "etikett": "Träder i kraft: den dag regeringen bestämmer"
+    },
+    {
+     "id": "k29",
+     "nummer": "29",
+     "rubrik": "Om straffmätning och påföljdseftergift",
+     "avdelning": "Om påföljderna",
+     "status": "upphör",
+     "etikett": "Upphör att gälla: den dag regeringen bestämmer (2026:1654)"
+    },
+    {
+     "id": "k30",
+     "nummer": "30",
+     "rubrik": "Om val av påföljd",
+     "avdelning": "Om påföljderna",
+     "status": "upphör",
+     "etikett": "Upphör att gälla: den dag regeringen bestämmer (2026:1654)"
+    },
+    {
+     "id": "k31",
+     "nummer": "31",
+     "rubrik": "Om överlämnande till särskild vård i vissa fall",
+     "avdelning": "Om påföljderna",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k32",
+     "nummer": "32",
+     "rubrik": "Om överlämnande till särskild vård för unga",
+     "avdelning": "Om påföljderna",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k33",
+     "nummer": "33",
+     "rubrik": "Om säkerhetsförvaring",
+     "avdelning": "Om påföljderna",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k34",
+     "nummer": "34",
+     "rubrik": "Ny påföljdsbestämning efter tidigare dom",
+     "avdelning": "Om påföljderna",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k35",
+     "nummer": "35",
+     "rubrik": "Om preskription",
+     "avdelning": "Om påföljderna",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k36",
+     "nummer": "36",
+     "rubrik": "Om förverkande av egendom och om företagsbot",
+     "avdelning": "Om påföljderna",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k37",
+     "nummer": "37",
+     "rubrik": "Om nämnderna",
+     "avdelning": "Om påföljderna",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k38",
+     "nummer": "38",
+     "rubrik": "Rättegångsbestämmelser m.m.",
+     "avdelning": "Om påföljderna",
+     "status": "gällande",
+     "etikett": null
+    }
+   ]
+  },
+  {
+   "id": "sfs-1942-740",
+   "titel": "Rättegångsbalk (1942:740)",
+   "kortnamn": "Rättegångsbalken",
+   "sfsNr": "1942:740",
+   "ändradTom": "2026:1657",
+   "fil": "sfs-1942-740.html",
+   "kapitel": [
+    {
+     "id": "k1",
+     "nummer": "1",
+     "rubrik": "Om allmän underrätt",
+     "avdelning": "Om domstolsväsendet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k2",
+     "nummer": "2",
+     "rubrik": "Om hovrätt",
+     "avdelning": "Om domstolsväsendet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k3",
+     "nummer": "3",
+     "rubrik": "Om Högsta domstolen",
+     "avdelning": "Om domstolsväsendet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k4",
+     "nummer": "4",
+     "rubrik": "Om domare",
+     "avdelning": "Om domstolsväsendet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k5",
+     "nummer": "5",
+     "rubrik": "Om offentlighet och ordning m.m. vid domstol",
+     "avdelning": "Om domstolsväsendet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k6",
+     "nummer": "6",
+     "rubrik": "Om registrering av uppgifter och handlingar",
+     "avdelning": "Om domstolsväsendet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k7",
+     "nummer": "7",
+     "rubrik": "Om åklagare och om jäv mot anställda vid brottsbekämpande myndigheter",
+     "avdelning": "Om domstolsväsendet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k8",
+     "nummer": "8",
+     "rubrik": "Om advokater",
+     "avdelning": "Om domstolsväsendet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k9",
+     "nummer": "9",
+     "rubrik": "Om straff, vite och hämtning",
+     "avdelning": "Om domstolsväsendet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k10",
+     "nummer": "10",
+     "rubrik": "Om laga domstol",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k11",
+     "nummer": "11",
+     "rubrik": "Om part och ställföreträdare",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k12",
+     "nummer": "12",
+     "rubrik": "Om rättegångsombud",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k13",
+     "nummer": "13",
+     "rubrik": "Om föremål för talan och talans väckande",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k14",
+     "nummer": "14",
+     "rubrik": "Om förening av mål och tredje mans deltagande i rättegång",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k15",
+     "nummer": "15",
+     "rubrik": "Om kvarstad m.m.",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k16",
+     "nummer": "16",
+     "rubrik": "Om omröstning",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k17",
+     "nummer": "17",
+     "rubrik": "Om dom och beslut",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k18",
+     "nummer": "18",
+     "rubrik": "Om rättegångskostnad",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k19",
+     "nummer": "19",
+     "rubrik": "Om laga domstol",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k20",
+     "nummer": "20",
+     "rubrik": "Om rätt till åtal och om målsägande",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k21",
+     "nummer": "21",
+     "rubrik": "Om den misstänkte och hans försvar",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k22",
+     "nummer": "22",
+     "rubrik": "Om enskilt anspråk i anledning av brott",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k23",
+     "nummer": "23",
+     "rubrik": "Om förundersökning",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k24",
+     "nummer": "24",
+     "rubrik": "Om häktning och anhållande",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k25",
+     "nummer": "25",
+     "rubrik": "Om reseförbud och anmälningsskyldighet",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k26",
+     "nummer": "26",
+     "rubrik": "Om kvarstad",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k27",
+     "nummer": "27",
+     "rubrik": "Om beslag, penningbeslag, kopiering, biometrisk autentisering och hemliga tvångsmedel",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k28",
+     "nummer": "28",
+     "rubrik": "Om husrannsakan, genomsökning på distans, kroppsvisitation, kroppsbesiktning och vissa andra åtgärder",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k29",
+     "nummer": "29",
+     "rubrik": "Om omröstning",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k30",
+     "nummer": "30",
+     "rubrik": "Om dom och beslut",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k31",
+     "nummer": "31",
+     "rubrik": "Om rättegångskostnad",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k32",
+     "nummer": "32",
+     "rubrik": "Om frister och laga förfall",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k33",
+     "nummer": "33",
+     "rubrik": "Om inlaga i rättegång och om delgivning",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k34",
+     "nummer": "34",
+     "rubrik": "Om rättegångshinder",
+     "avdelning": "Om rättegången i allmänhet",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k35",
+     "nummer": "35",
+     "rubrik": "Om bevisning i allmänhet",
+     "avdelning": "Om bevisning",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k36",
+     "nummer": "36",
+     "rubrik": "Om vittne",
+     "avdelning": "Om bevisning",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k37",
+     "nummer": "37",
+     "rubrik": "Om förhör med part och med målsägande som inte för talan",
+     "avdelning": "Om bevisning",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k38",
+     "nummer": "38",
+     "rubrik": "Om skriftligt bevis",
+     "avdelning": "Om bevisning",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k39",
+     "nummer": "39",
+     "rubrik": "Om syn",
+     "avdelning": "Om bevisning",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k40",
+     "nummer": "40",
+     "rubrik": "Om sakkunnig",
+     "avdelning": "Om bevisning",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k41",
+     "nummer": "41",
+     "rubrik": "Om bevisning till framtida säkerhet",
+     "avdelning": "Om bevisning",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k42",
+     "nummer": "42",
+     "rubrik": "Om stämning och förberedelse och om avgörande av mål utan huvudförhandling",
+     "avdelning": "Om rättegången i underrätt",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k43",
+     "nummer": "43",
+     "rubrik": "Om huvudförhandling",
+     "avdelning": "Om rättegången i underrätt",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k44",
+     "nummer": "44",
+     "rubrik": "Om parts utevaro m. m.",
+     "avdelning": "Om rättegången i underrätt",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k45",
+     "nummer": "45",
+     "rubrik": "Om väckande av allmänt åtal, om förberedelse och om avgörande av mål utan huvudförhandling",
+     "avdelning": "Om rättegången i underrätt",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k46",
+     "nummer": "46",
+     "rubrik": "Om huvudförhandling i mål, vari allmänt åtal föres",
+     "avdelning": "Om rättegången i underrätt",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k47",
+     "nummer": "47",
+     "rubrik": "Om väckande av enskilt åtal och huvudförhandling i mål, vari sådant åtal föres",
+     "avdelning": "Om rättegången i underrätt",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k48",
+     "nummer": "48",
+     "rubrik": "Om strafföreläggande och föreläggande av ordningsbot",
+     "avdelning": "Om rättegången i underrätt",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k49",
+     "nummer": "49",
+     "rubrik": "Om rätten att överklaga en tingsrätts domar och beslut och om prövningstillstånd",
+     "avdelning": "Om rättegången i hovrätt",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k50",
+     "nummer": "50",
+     "rubrik": "Om överklagande av domar i tvistemål",
+     "avdelning": "Om rättegången i hovrätt",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k51",
+     "nummer": "51",
+     "rubrik": "Om överklagande av domar i brottmål",
+     "avdelning": "Om rättegången i hovrätt",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k52",
+     "nummer": "52",
+     "rubrik": "Om överklagande av beslut",
+     "avdelning": "Om rättegången i hovrätt",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k53",
+     "nummer": "53",
+     "rubrik": "Om mål som tas upp omedelbart",
+     "avdelning": "Om rättegången i hovrätt",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k54",
+     "nummer": "54",
+     "rubrik": "Om rätten att överklaga en hovrätts domar och beslut och om prövningstillstånd",
+     "avdelning": "Om rättegången i Högsta domstolen",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k55",
+     "nummer": "55",
+     "rubrik": "Om överklagande av domar",
+     "avdelning": "Om rättegången i Högsta domstolen",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k56",
+     "nummer": "56",
+     "rubrik": "Om överklagande av beslut och om hänskjutande av prejudikatfrågor",
+     "avdelning": "Om rättegången i Högsta domstolen",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k57",
+     "nummer": "57",
+     "rubrik": "Om mål som tas upp omedelbart",
+     "avdelning": "Om rättegången i Högsta domstolen",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k58",
+     "nummer": "58",
+     "rubrik": "Om resning och återställande av försutten tid",
+     "avdelning": "Om särskilda rättsmedel",
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k59",
+     "nummer": "59",
+     "rubrik": "Om klagan över domvilla m.m.",
+     "avdelning": "Om särskilda rättsmedel",
+     "status": "gällande",
+     "etikett": null
+    }
+   ]
+  },
+  {
+   "id": "sfs-2005-716",
+   "titel": "Utlänningslag (2005:716)",
+   "kortnamn": "Utlänningslagen",
+   "sfsNr": "2005:716",
+   "ändradTom": "2026:1752",
+   "fil": "sfs-2005-716.html",
+   "kapitel": [
+    {
+     "id": "k1",
+     "nummer": "1",
+     "rubrik": "Lagens innehåll, vissa definitioner och allmänna bestämmelser",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k2",
+     "nummer": "2",
+     "rubrik": "Villkor för att en utlänning ska få resa in i samt vistas och arbeta i Sverige samt bestämmelser om främlingspass och resedokument",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k3",
+     "nummer": "3",
+     "rubrik": "Visering",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k3a",
+     "nummer": "3 a",
+     "rubrik": "Uppehållsrätt för EES-medborgare m.fl.",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k3b",
+     "nummer": "3 b",
+     "rubrik": "Kompletterande bestämmelser till utträdesavtalet mellan Förenade kungariket och EU",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k4",
+     "nummer": "4",
+     "rubrik": "Internationellt skydd",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k5",
+     "nummer": "5",
+     "rubrik": "Uppehållstillstånd",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k5a",
+     "nummer": "5 a",
+     "rubrik": "Ställning som varaktigt bosatt i Sverige",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k5b",
+     "nummer": "5 b",
+     "rubrik": "Uppehållstillstånd för forskning, studier inom högre utbildning, viss praktik, visst volontärarbete och au pair-arbete",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k6",
+     "nummer": "6",
+     "rubrik": "Arbetstillstånd",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k6a",
+     "nummer": "6 a",
+     "rubrik": "EU-blåkort",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k6b",
+     "nummer": "6 b",
+     "rubrik": "Tillstånd för företagsintern förflyttning, ICT",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k6c",
+     "nummer": "6 c",
+     "rubrik": "Tillstånd för säsongsarbete",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k7",
+     "nummer": "7",
+     "rubrik": "Återkallelse av tillstånd",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k8",
+     "nummer": "8",
+     "rubrik": "Avvisning och utvisning",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k8a",
+     "nummer": "8 a",
+     "rubrik": "Utvisning på grund av brott",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k9",
+     "nummer": "9",
+     "rubrik": "Kontroll- och tvångsåtgärder",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k9a",
+     "nummer": "9 a",
+     "rubrik": "Anmälningsskyldighet och områdesbegränsning för vissa utlänningar",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k10",
+     "nummer": "10",
+     "rubrik": "Uppsikt och förvar",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k10a",
+     "nummer": "10 a",
+     "rubrik": "Verkställighet av beslut om uppsikt och förvar",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k11",
+     "nummer": "11",
+     "rubrik": "Hur en utlänning som hålls i förvar skall behandlas",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k12",
+     "nummer": "12",
+     "rubrik": "Verkställighet av beslut om avvisning och utvisning",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k13",
+     "nummer": "13",
+     "rubrik": "Handläggningen av ärenden hos förvaltningsmyndigheterna m.m.",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k14",
+     "nummer": "14",
+     "rubrik": "Överklagande av en förvaltningsmyndighets beslut",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k15",
+     "nummer": "15",
+     "rubrik": "Nöjdförklaring",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k16",
+     "nummer": "16",
+     "rubrik": "Migrationsdomstolar och Migrationsöverdomstolen",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k17",
+     "nummer": "17",
+     "rubrik": "Skyldighet att lämna uppgifter",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k18",
+     "nummer": "18",
+     "rubrik": "Offentligt biträde",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k19",
+     "nummer": "19",
+     "rubrik": "Kostnadsansvar",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k20",
+     "nummer": "20",
+     "rubrik": "Bestämmelser om straff m.m.",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k21",
+     "nummer": "21",
+     "rubrik": "Tillfälligt skydd",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    },
+    {
+     "id": "k23",
+     "nummer": "23",
+     "rubrik": "Särskilda bemyndiganden",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null
+    }
+   ]
+  }
+ ]
+}
