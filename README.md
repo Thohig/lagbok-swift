@@ -16,7 +16,7 @@ Vilken lydelse som är gällande avgörs vid byggtillfället (`--as-of ÅÅÅÅ-
 
 ## Lagar i appen
 
-34 lagar för straffrätt och processrätt, grupperade i lagkolumnen: balkar och grundlag,
+41 lagar för straffrätt och processrätt, grupperade i lagkolumnen: balkar och grundlag,
 straffrätt, unga och påföljder, process och tvångsmedel samt internationellt och migration.
 Listan finns i `LAGLISTA` i `tools/lagbok.py` (id, kortnamn, grupp). En ny lag läggs till där
 och byggs med `tools/lagbok.py`; kontrollera den med testerna i `tools/test_lagbok.py`, som

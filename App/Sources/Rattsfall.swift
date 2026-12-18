@@ -14,6 +14,7 @@ enum Rattsfall {
         "2022:666", "2014:406", "1993:1617", "2026:408", "1964:167", "1991:2041", "1991:1137",
         "1991:1129", "2018:1251", "2025:1053", "2010:610", "1947:948", "1984:387", "2010:611",
         "1988:688", "2020:62", "1988:609", "1998:714", "1998:620", "1957:668", "2003:1156",
+        "1988:254", "2007:612", "2018:1250", "1979:189",
     ]
     static let rbBrottmål = Set(19...31).union(45...51)
 
@@ -33,6 +34,11 @@ enum Rattsfall {
         ("rättshjälpslagen", "sfs-1996-1619"),
         ("vapenlagen", "sfs-2026-408"),
         ("offentlighets- och sekretesslagen", "sfs-2009-400"),
+        ("skadeståndslagen", "sfs-1972-207"),
+        ("delgivningslagen", "sfs-2010-1932"),
+        ("bidragsbrottslagen", "sfs-2007-612"),
+        ("körkortslagen", "sfs-1998-488"),
+        ("bötesverkställighetslagen", "sfs-1979-189"),
     ]
 
     static let typnamn = [

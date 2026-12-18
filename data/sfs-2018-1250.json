@@ -1,0 +1,218 @@
+{
+ "id": "sfs-2018-1250",
+ "titel": "Lag (2018:1250) om tillgodoräknande av tid för frihetsberövande",
+ "kortnamn": "Lagen om tillgodoräknande av tid",
+ "sfsNr": "2018:1250",
+ "metadata": {
+  "sfsNr": "2018:1250",
+  "departement": "Justitiedepartementet L5",
+  "utfärdad": "2018-06-20",
+  "ändrad": "t.o.m. SFS 2026:1677",
+  "källa": "Regeringskansliet / Lagrummet",
+  "ändradTom": "2026:1677"
+ },
+ "avdelningar": [
+  {
+   "nummer": null,
+   "rubrik": null,
+   "id": null,
+   "kapitel": [
+    {
+     "nummer": "",
+     "id": "lagtext",
+     "rubrik": "",
+     "rubrikLydelser": [],
+     "giltigFrån": null,
+     "giltigTill": null,
+     "ändradGenom": null,
+     "gällande": true,
+     "innehåll": [
+      {
+       "text": "Inledande bestämmelse",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": "lagtext-r1"
+      },
+      {
+       "nummer": "1",
+       "id": "lagtext-p1",
+       "lydelser": [
+        {
+         "stycken": [
+          "Denna lag innehåller bestämmelser om när tid för frihetsberövande i Sverige och utomlands ska eller får tillgodoräknas som verkställighet av påföljd."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Tillgodoräknande av tid för frihetsberövande i Sverige och utomlands",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": "lagtext-r2"
+      },
+      {
+       "nummer": "2",
+       "id": "lagtext-p2",
+       "lydelser": [
+        {
+         "stycken": [
+          "Om någon har dömts till fängelse på viss tid eller till säkerhetsförvaring och den dömde med anledning av de brott som prövats i målet eller som påföljden avser har varit frihetsberövad i Sverige eller utomlands under en sammanhängande tid av minst 24 timmar, ska tiden för frihetsberövandet tillgodoräknas den dömde som verkställighet av påföljden.",
+          "Tillgodoräknande ska dock inte ske om",
+          "1. tiden för frihetsberövandet redan tillgodoräknats den dömde, eller",
+          "2. den dömde samtidigt avtjänat sådan frihetsberövande påföljd i annat mål.",
+          "Villkor som uppställts vid överförande av verkställighet från en annan stat till Sverige ska gälla vid tillämpning av denna paragraf."
+         ],
+         "giltigFrån": null,
+         "giltigTill": "regeringen bestämmer",
+         "ändradGenom": "2026:533",
+         "gällande": true,
+         "ändradForm": null
+        },
+        {
+         "stycken": [
+          "Om någon har dömts till ovillkorligt fängelse på viss tid eller till säkerhetsförvaring och den dömde med anledning av de brott som prövats i målet eller som påföljden avser har varit frihetsberövad i Sverige eller utomlands under en sammanhängande tid av minst 24 timmar, ska tiden för frihetsberövandet tillgodoräknas den dömde som verkställighet av påföljden. Detsamma gäller om rätten har upphävt ett beslut om att ett fängelsestraff ska vara villkorligt.",
+          "Tillgodoräknande ska dock inte ske om",
+          "1. tiden för frihetsberövandet redan tillgodoräknats den dömde, eller",
+          "2. den dömde samtidigt avtjänat sådan frihetsberövande påföljd i annat mål.",
+          "Villkor som uppställts vid överförande av verkställighet från en annan stat till Sverige ska gälla vid tillämpning av denna paragraf."
+         ],
+         "giltigFrån": "regeringen bestämmer",
+         "giltigTill": null,
+         "ändradGenom": "2026:1677",
+         "gällande": false,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Beslut om att påföljd ska anses helt eller delvis verkställd",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": "lagtext-r3"
+      },
+      {
+       "nummer": "3",
+       "id": "lagtext-p3",
+       "lydelser": [
+        {
+         "stycken": [
+          "Om någon döms till fängelse på viss tid och med anledning av de brott som prövats i målet eller som påföljden avser har varit frihetsberövad på ett sätt som enligt 2 § ska tillgodoräknas som verkställighet av påföljd, får rätten besluta att påföljden ska anses helt verkställd genom frihetsberövandet. En förutsättning för ett sådant beslut är att den tid som den utdömda påföljden överstiger frihetsberövandet med är ringa.",
+          "Om någon döms till böter, ungdomstjänst eller ungdomsövervakning och med anledning av de brott som prövats i målet eller som påföljden avser har varit frihetsberövad på ett sätt som enligt 2 § ska tillgodoräknas som verkställighet av påföljd, får rätten besluta att påföljden ska anses helt eller delvis verkställd genom frihetsberövandet."
+         ],
+         "giltigFrån": null,
+         "giltigTill": "regeringen bestämmer",
+         "ändradGenom": "2026:533",
+         "gällande": true,
+         "ändradForm": null
+        },
+        {
+         "stycken": [
+          "Om någon döms till ovillkorligt fängelse på viss tid, eller om rätten har upphävt ett beslut om att ett fängelsestraff ska vara villkorligt, och med anledning av de brott som prövats i målet eller som påföljden avser har varit frihetsberövad på ett sätt som enligt 2 § ska tillgodoräknas som verkställighet av påföljd, får rätten besluta att påföljden ska anses helt verkställd genom frihetsberövandet. En förutsättning för ett sådant beslut är att den tid som den utdömda påföljden överstiger frihetsberövandet med är ringa.",
+          "Om någon döms till böter, ungdomstjänst eller ungdomsövervakning och med anledning av de brott som prövats i målet eller som påföljden avser har varit frihetsberövad på ett sätt som enligt 2 § ska tillgodoräknas som verkställighet av påföljd, får rätten besluta att påföljden ska anses helt eller delvis verkställd genom frihetsberövandet."
+         ],
+         "giltigFrån": "regeringen bestämmer",
+         "giltigTill": null,
+         "ändradGenom": "2026:1677",
+         "gällande": false,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Övriga bestämmelser",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": "lagtext-r4"
+      },
+      {
+       "nummer": "4",
+       "id": "lagtext-p4",
+       "lydelser": [
+        {
+         "stycken": [
+          "Vid prövning i högre rätt av ett överklagande av utdömd påföljd får beslut i en fråga som avses i 3 § ändras även om det beslutet inte överklagats."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "5",
+       "id": "lagtext-p5",
+       "lydelser": [
+        {
+         "stycken": [
+          "Regeringen eller den myndighet som regeringen bestämmer kan med stöd av 8 kap. 7 § regeringsformen meddela närmare föreskrifter om tillämpningen av denna lag."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "övergångsbestämmelser": [
+  {
+   "sfs": "2018:1250",
+   "stycken": [
+    "1. Denna lag träder i kraft den 1 april 2019.",
+    "2. Äldre bestämmelser gäller fortfarande för frihetsberövanden som ägt rum före ikraftträdandet."
+   ]
+  },
+  {
+   "sfs": "2026:533",
+   "stycken": [
+    "1. Denna lag träder i kraft den 1 juli 2026.",
+    "2. Äldre bestämmelser gäller fortfarande för beslut i fråga om den som har dömts till sluten ungdomsvård."
+   ]
+  }
+ ],
+ "gällandeDatum": "2026-12-18",
+ "bilaga": [],
+ "omtryckDatum": null,
+ "upphävd": null,
+ "upphävdGenom": null
+}

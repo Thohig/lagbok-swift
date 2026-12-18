@@ -22,6 +22,11 @@ let LAGNAMN: [String: String] = [
     "häkteslagen": "sfs-2010-611",
     "rättshjälpslagen": "sfs-1996-1619",
     "brottsskadelagen": "sfs-2014-322",
+    "skadeståndslagen": "sfs-1972-207",
+    "delgivningslagen": "sfs-2010-1932",
+    "bidragsbrottslagen": "sfs-2007-612",
+    "körkortslagen": "sfs-1998-488",
+    "bötesverkställighetslagen": "sfs-1979-189",
 ]
 
 /// html.escape(s, quote=False)

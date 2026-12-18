@@ -30,7 +30,7 @@ def test_lag_utan_kapitel():
 def test_upphävd_lag_med_samma_namn_kopplas_inte():
     # Den gamla vapenlagen har annan numrering än vapenlagen (2026:408).
     assert R.ankare_för(lagrum("9 kap. 1 § vapenlagen (1996:67)"), LAGAR) == []
-    assert R.ankare_för(lagrum("2 kap. 3 § skadeståndslagen (1972:207)", "1972:207"), LAGAR) == []
+    assert R.ankare_för(lagrum("25 kap. 30 § aktiebolagslagen (2005:551)", "2005:551"), LAGAR) == []
 
 
 def test_europakonventionen():

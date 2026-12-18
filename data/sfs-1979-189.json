@@ -1,0 +1,542 @@
+{
+ "id": "sfs-1979-189",
+ "titel": "Bötesverkställighetslag (1979:189)",
+ "kortnamn": "Bötesverkställighetslagen",
+ "sfsNr": "1979:189",
+ "metadata": {
+  "sfsNr": "1979:189",
+  "departement": "Justitiedepartementet L5",
+  "utfärdad": "1979-04-20",
+  "ändrad": "t.o.m. SFS 2026:1665",
+  "källa": "Regeringskansliet / Lagrummet",
+  "ändradTom": "2026:1665"
+ },
+ "avdelningar": [
+  {
+   "nummer": null,
+   "rubrik": null,
+   "id": null,
+   "kapitel": [
+    {
+     "nummer": "",
+     "id": "lagtext",
+     "rubrik": "",
+     "rubrikLydelser": [],
+     "giltigFrån": null,
+     "giltigTill": null,
+     "ändradGenom": null,
+     "gällande": true,
+     "innehåll": [
+      {
+       "text": "Allmänna bestämmelser",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": "lagtext-r1"
+      },
+      {
+       "nummer": "1",
+       "id": "lagtext-p1",
+       "lydelser": [
+        {
+         "stycken": [
+          "Bötesstraff verkställs genom uppbörd eller indrivning. Regeringen bestämmer i vilken utsträckning uppbörd ska ske.",
+          "Lagens bestämmelser om böter gäller också vite. Bestämmelserna i 1-6, 12 och 13 §§ gäller dessutom sådant självständigt förverkande och sådan särskild rättsverkan av brott som innefattar betalningsskyldighet. Vad som sägs i lagen om dom gäller även beslut."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2024:1189",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "2",
+       "id": "lagtext-p2",
+       "lydelser": [
+        {
+         "stycken": [
+          "Uppbörd av böter sker så snart dom, strafföreläggande eller föreläggande av ordningsbot har meddelats. Indrivning får däremot ej ske förrän domen har vunnit laga kraft eller föreläggandet har godkänts.",
+          "Utan hinder av att dom eller föreläggande ej har meddelats får den misstänkte betala förskott på böter som kan komma att åläggas honom. Regeringen eller myndighet som regeringen bestämmer meddelar närmare föreskrifter om sådan förskottsbetalning."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "3",
+       "id": "lagtext-p3",
+       "lydelser": [
+        {
+         "stycken": [
+          "Om verkställighet utomlands av här i landet ålagt bötesstraff finns särskilda bestämmelser."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Uppbörd",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": "lagtext-r2"
+      },
+      {
+       "nummer": "4",
+       "id": "lagtext-p4",
+       "lydelser": [
+        {
+         "stycken": [
+          "Uppbörd sker genom att den bötfällde frivilligt erlägger betalning till myndighet som regeringen bestämmer. Influtet belopp avräknas på de böter som får antas vara avsedda med betalningen.",
+          "Som uppbörd anses även att medel, som har betalats som förskott på böter, tas i anspråk för betalning av dessa."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "5",
+       "id": "lagtext-p5",
+       "lydelser": [
+        {
+         "stycken": [
+          "Uppkommer överskott vid uppbörd, får det avräknas på andra böter som den bötfällde är skyldig att betala. I den mån avräkning ej sker, skall överskott återbetalas.",
+          "Endast överskott som uppgår till minst femtio kronor skall återbetalas. Beloppet skall avrundas till närmaste lägre hela krontal."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2001:356",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Indrivning",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": "lagtext-r3"
+      },
+      {
+       "nummer": "6",
+       "id": "lagtext-p6",
+       "lydelser": [
+        {
+         "stycken": [
+          "Om uppbörd inte skall ske eller om uppbörd inte har lett till full betalning, skall böterna lämnas för indrivning. Regeringen får föreskriva att indrivning inte behöver begäras för ett ringa belopp.",
+          "Bestämmelser om indrivning finns i lagen (1993:891) om indrivning av statliga fordringar m.m."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "1993:902",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "7",
+       "id": "lagtext-p7",
+       "lydelser": [],
+       "upphävd": true,
+       "upphävdGenom": "1993:902",
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "8",
+       "id": "lagtext-p8",
+       "lydelser": [],
+       "upphävd": true,
+       "upphävdGenom": "1985:148",
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "9",
+       "id": "lagtext-p9",
+       "lydelser": [],
+       "upphävd": true,
+       "upphävdGenom": "1993:902",
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "10",
+       "id": "lagtext-p10",
+       "lydelser": [],
+       "upphävd": true,
+       "upphävdGenom": "1993:902",
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "11",
+       "id": "lagtext-p11",
+       "lydelser": [],
+       "upphävd": true,
+       "upphävdGenom": "1993:902",
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "12",
+       "id": "lagtext-p12",
+       "lydelser": [
+        {
+         "stycken": [
+          "Skulle indrivning av böter vara till synnerligt men för den bötfällde eller någon som är beroende av honom för sin försörjning, kan kronofogdemyndigheten förordna att vidare verkställighet ej skall äga rum. Sådant förordnande får ej meddelas, om det är påkallat från allmän synpunkt att indrivningen fortgår."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "13",
+       "id": "lagtext-p13",
+       "lydelser": [
+        {
+         "stycken": [
+          "Åklagaren i den ort där den bötfällde finns får överklaga ett förordnande av Kronofogdemyndigheten enligt 12 § till tingsrätten i samma ort. Överklagandet skall ha kommit in till Kronofogdemyndigheten inom tre veckor från den dag då åklagaren fick del av beslutet. Vid överklagande gäller i övrigt lagen (1996:242) om domstolsärenden. Vid handläggningen av ärendet består tingsrätten av en lagfaren domare. Om det finns särskilda skäl med hänsyn till ärendets beskaffenhet, får tingsrätten dock bestå av en lagfaren domare och tre nämndemän.",
+          "Kronofogdemyndighetens beslut att inte meddela förordnande enligt 12 § får inte överklagas. Den bötfällde får dock begära prövning av beslutet i samband med klagan över utmätning."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2006:695",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "14",
+       "id": "lagtext-p14",
+       "lydelser": [
+        {
+         "stycken": [
+          "Har beslut om förvandlingsstraff för obetalda böter meddelats, får dessa böter ej indrivas. Intill dess förvandlingsstraffet har till fullo verkställts eller bortfallit får dock betalning för böterna tas emot, om den avser hela det bötesbelopp som är obetalt."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "1983:352",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Förvandling av böter",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": "lagtext-r4"
+      },
+      {
+       "nummer": "15",
+       "id": "lagtext-p15",
+       "lydelser": [
+        {
+         "stycken": [
+          "Om böter inte har kunnat drivas in och det beror på trots från den bötfällde, ska böterna på talan av åklagare förvandlas till fängelse. Bötesförvandling ska också ske om det av särskilda skäl är motiverat från allmän synpunkt.",
+          "Om den bötfällde, när förvandlingsstraffet ska beslutas, är skyldig att betala även andra böter än sådana som avses i första stycket, ska också dessa böter förvandlas.",
+          "Förvandlingsstraffet ska bestämmas till fängelse i lägst en och högst tre månader."
+         ],
+         "giltigFrån": null,
+         "giltigTill": "regeringen bestämmer",
+         "ändradGenom": "2025:1417",
+         "gällande": true,
+         "ändradForm": null
+        },
+        {
+         "stycken": [
+          "Om böter inte har kunnat drivas in och det beror på trots från den bötfällde, ska böterna på talan av åklagare förvandlas till ovillkorligt fängelse. Bötesförvandling ska också ske om det av särskilda skäl är motiverat från allmän synpunkt.",
+          "Om den bötfällde, när förvandlingsstraffet ska beslutas, är skyldig att betala även andra böter än sådana som avses i första stycket, ska också dessa böter förvandlas.",
+          "Förvandlingsstraffet ska bestämmas till fängelse i lägst en och högst tre månader."
+         ],
+         "giltigFrån": "regeringen bestämmer",
+         "giltigTill": null,
+         "ändradGenom": "2026:1665",
+         "gällande": false,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "16",
+       "id": "lagtext-p16",
+       "lydelser": [
+        {
+         "stycken": [
+          "Mål om förvandling av böter tas upp av tingsrätten i den ort där den bötfällde finns eller av den tingsrätt som har handlagt det mål, i vilket bötesstraffet eller, om det är fråga om flera sådana straff, något av dem har ådömts. Har bötesstraffet eller vid flera straff något av dem bestämts genom strafföreläggande eller genom föreläggande av ordningsbot, kan målet tas upp även av den tingsrätt hos vilken åtal skulle ha kunnat väckas."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "1983:352",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "17",
+       "id": "lagtext-p17",
+       "lydelser": [
+        {
+         "stycken": [
+          "I mål om bötesförvandling skall tingsrätten vid avgörande av saken bestå av en lagfaren domare och nämndemän. Åklagaren och den bötfällde skall kallas till förhandling inför rätten. Om den bötfällde inte inställer sig, får målet ändå avgöras, såvida tillfredsställande utredning finns i saken.",
+          "Rättens avgörande av saken sker genom beslut.",
+          "Ett beslut varigenom rätten har lämnat en ansökan om förvandling utan bifall utgör inte hinder för att en sådan ansökan tas upp på nytt beträffande samma böter, om nya förhållanden ger anledning till det.",
+          "I övrigt skall i tillämpliga delar gälla vad som är föreskrivet beträffande mål om allmänt åtal."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "1983:380",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "18",
+       "id": "lagtext-p18",
+       "lydelser": [
+        {
+         "stycken": [
+          "Om den bötfällde sedan förvandling av böterna har beslutats betalar hela bötesbeloppet, bortfaller förvandlingsstraffet till den del det inte har verkställts. Beslut om detta meddelas av Kriminalvården."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2005:976",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "19",
+       "id": "lagtext-p19",
+       "lydelser": [
+        {
+         "stycken": [
+          "Har någon ålagts förvandlingsstraff för böter och uppkommer därefter fråga om förvandling av andra böter, som har ålagts innan det förstnämnda straffet har blivit till fullo verkställt, skall vid det nya straffet bestämmande i möjlig mån iakttas att straffen tillsammans inte överstiger vad som skulle ha ålagts om böterna hade förvandlats samtidigt. Rätten får i ett sådant fall förordna att det tidigare ådömda förvandlingsstraffet skall avse även de andra böterna eller bestämma det nya straffet till kortare tid än som anges i 15 § tredje stycket.",
+          "Avser ett beslut om förvandling böter som har ålagts innan ett tidigare förvandlingsstraff har börjat verkställas och framgår det inte av beslutet att det tidigare förvandlingsstraffet har beaktats, skall rätten, sedan besluten har vunnit laga kraft, efter anmälan av åklagare ompröva det beslut som har meddelats senast. Därvid tillämpas första stycket."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "1983:352",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "20",
+       "id": "lagtext-p20",
+       "lydelser": [
+        {
+         "stycken": [
+          "Om verkställighet av förvandlingsstraff föreskrivs särskilt."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "1983:352",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "21",
+       "id": "lagtext-p21",
+       "lydelser": [],
+       "upphävd": true,
+       "upphävdGenom": "2025:156",
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "22",
+       "id": "lagtext-p22",
+       "lydelser": [
+        {
+         "stycken": [
+          "Förvandling av böter får ej ske av",
+          "1. böter, som har ådömts för brott som enligt domen begåtts under påverkan av en allvarlig psykisk störning,",
+          "2. vite som har utdömts för underlåtenhet att fullgöra dom eller beslut rörande saken i mål som har handlagts enligt lagen (1974:371) om rättegången i arbetstvister.",
+          "Om hinder i andra fall mot förvandling av böter eller viten finns särskilda bestämmelser."
+         ],
+         "giltigFrån": null,
+         "giltigTill": "regeringen bestämmer",
+         "ändradGenom": "1991:1140",
+         "gällande": true,
+         "ändradForm": null
+        },
+        {
+         "stycken": [
+          "Förvandling av böter får inte ske av",
+          "1. böter, som har dömts ut för brott som enligt domen begåtts under påverkan av en allvarlig psykisk störning,",
+          "2. böter som utgör tilläggssanktion till villkorligt fängelse, eller",
+          "3. vite som har dömts ut för underlåtenhet att fullgöra dom eller beslut rörande saken i mål som har handlagts enligt lagen (1974:371) om rättegången i arbetstvister.",
+          "Om hinder i andra fall mot förvandling av böter eller viten finns särskilda bestämmelser."
+         ],
+         "giltigFrån": "regeringen bestämmer",
+         "giltigTill": null,
+         "ändradGenom": "2026:1665",
+         "gällande": false,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "23",
+       "id": "lagtext-p23",
+       "lydelser": [
+        {
+         "stycken": [
+          "Ett beslut av hovrätten i ett mål om bötesförvandling får inte överklagas av enskild part. Hovrätten får dock tillåta att beslutet överklagas, om det finns särskilda skäl för en prövning om tillstånd skall ges enligt 54 kap. 10 § första stycket 1 rättegångsbalken."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "1993:518",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "övergångsbestämmelser": [
+  {
+   "sfs": "1988:947",
+   "stycken": [
+    "Denna lag träder i kraft den 1 januari 1989. Äldre bestämmelser gäller dock fortfarande i fråga om böter som har ådömts före ikraftträdandet."
+   ]
+  },
+  {
+   "sfs": "1989:359",
+   "stycken": [
+    "Denna lag träder i kraft den 1 juli 1989. Äldre bestämmelser tillämpas dock i fråga om hovrätts beslut som meddelats före ikraftträdandet."
+   ]
+  },
+  {
+   "sfs": "1991:1140",
+   "stycken": [
+    "1. Denna lag träder i kraft den 1 januari 1992.",
+    "2. I fråga om böter som har ådömts för brott som begåtts före ikraftträdandet gäller äldre bestämmelser fortfarande."
+   ]
+  },
+  {
+   "sfs": "2020:1074",
+   "stycken": [
+    "1. Denna lag träder i kraft den 1 januari 2021.",
+    "2. Äldre bestämmelser gäller fortfarande för bötesstraff som har dömts ut före ikraftträdandet."
+   ]
+  },
+  {
+   "sfs": "2025:1417",
+   "stycken": [
+    "1. Denna lag träder i kraft den 1 januari 2026.",
+    "2. För bötesstraff som har dömts ut före ikraftträdandet gäller 15 § i den äldre lydelsen."
+   ]
+  }
+ ],
+ "gällandeDatum": "2026-12-18",
+ "bilaga": [],
+ "omtryckDatum": null,
+ "upphävd": null,
+ "upphävdGenom": null
+}

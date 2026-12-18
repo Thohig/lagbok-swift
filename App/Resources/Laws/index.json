@@ -4389,6 +4389,499 @@
    ]
   },
   {
+   "id": "sfs-1998-488",
+   "titel": "Körkortslag (1998:488)",
+   "kortnamn": "Körkortslagen",
+   "grupp": "Straffrätt",
+   "sfsNr": "1998:488",
+   "ändradTom": "2026:469",
+   "byggOm": null,
+   "upphävd": null,
+   "upphävdGenom": null,
+   "ändringar": [
+    {
+     "sfs": "2026:469",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 4 kap. 2, 7, 9, 10, 11 och 12 §§, 8 kap. 1 och 3 §§, 10 kap. 1 §.",
+     "paragrafer": [
+      {
+       "id": "k4-p2",
+       "text": "4 kap. 2 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k4-p7",
+       "text": "4 kap. 7 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k4-p9",
+       "text": "4 kap. 9 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k4-p10",
+       "text": "4 kap. 10 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k4-p11",
+       "text": "4 kap. 11 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k4-p12",
+       "text": "4 kap. 12 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k8-p1",
+       "text": "8 kap. 1 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k8-p3",
+       "text": "8 kap. 3 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k10-p1",
+       "text": "10 kap. 1 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2026:77",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 16 paragrafer i 4 kapitel.",
+     "paragrafer": [
+      {
+       "id": "k1-p3",
+       "text": "1 kap. 3 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k1-p4",
+       "text": "1 kap. 4 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k3-p1",
+       "text": "3 kap. 1 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k3-p13",
+       "text": "3 kap. 13 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k3-p14",
+       "text": "3 kap. 14 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k3-p14b",
+       "text": "3 kap. 14 b §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k3-p14c",
+       "text": "3 kap. 14 c §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k3-p14d",
+       "text": "3 kap. 14 d §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k5-p16",
+       "text": "5 kap. 16 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k5-p21",
+       "text": "5 kap. 21 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k6-p1",
+       "text": "6 kap. 1 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k6-p2",
+       "text": "6 kap. 2 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k6-p6",
+       "text": "6 kap. 6 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k6-p7",
+       "text": "6 kap. 7 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k6-p7b",
+       "text": "6 kap. 7 b §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k6-p7c",
+       "text": "6 kap. 7 c §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2024:149",
+     "ikraft": "1 juni 2024",
+     "kommande": false,
+     "sammanfattning": "Ändrar 3 kap. 4, 4 a, 4 b och 18 §§.",
+     "paragrafer": [
+      {
+       "id": "k3-p4",
+       "text": "3 kap. 4 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k3-p4a",
+       "text": "3 kap. 4 a §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k3-p4b",
+       "text": "3 kap. 4 b §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k3-p18",
+       "text": "3 kap. 18 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": [
+      "2. Lagen tillämpas inte på körkort som utfärdats före ikraftträdandet."
+     ]
+    },
+    {
+     "sfs": "2022:1206",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 3 kap. 15 a §, 9 kap. 2 a, 2 b och 4 §§.",
+     "paragrafer": [
+      {
+       "id": "k3-p15a",
+       "text": "3 kap. 15 a §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k9-p2a",
+       "text": "9 kap. 2 a §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k9-p2b",
+       "text": "9 kap. 2 b §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k9-p4",
+       "text": "9 kap. 4 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2022:1114",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 5 kap. 26 §.",
+     "paragrafer": [
+      {
+       "id": "k5-p26",
+       "text": "5 kap. 26 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2022:374",
+     "ikraft": "1 juni 2022",
+     "kommande": false,
+     "sammanfattning": "Ändrar 5 kap. 3 och 9 §§.",
+     "paragrafer": [
+      {
+       "id": "k5-p3",
+       "text": "5 kap. 3 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k5-p9",
+       "text": "5 kap. 9 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": [
+      "2. För ett körkortsingripande med anledning av en gärning, som har begåtts före ikraftträdandet och som är straffbelagd enligt någon av bestämmelserna i 10 kap. 2 § första, andra eller tredje stycket den upphävda järnvägslagen (2004:519), gäller 5 kap. 3 § i den äldre lydelsen.",
+      "3. För ett körkortsingripande med anledning av en gärning, som har begåtts före ikraftträdandet och som är straffbelagd enligt 10 kap. 2 § första stycket den upphävda järnvägslagen (2004:519), gäller 5 kap. 9 § i den äldre lydelsen."
+     ]
+    },
+    {
+     "sfs": "2019:40",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 2 kap. 12 §.",
+     "paragrafer": [
+      {
+       "id": "k2-p12",
+       "text": "2 kap. 12 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2018:86",
+     "ikraft": "1 mars 2018",
+     "kommande": false,
+     "sammanfattning": "Ändrar 5 kap. 15 b, 19 och 20 §§.",
+     "paragrafer": [
+      {
+       "id": "k5-p15b",
+       "text": "5 kap. 15 b §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k5-p19",
+       "text": "5 kap. 19 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k5-p20",
+       "text": "5 kap. 20 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": [
+      "2. Äldre föreskrifter gäller fortfarande för beslut om villkor om alkolås som fattats före ikraftträdandet."
+     ]
+    },
+    {
+     "sfs": "2017:272",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 2 kap. 5 §, 3 kap. 14 a §, 5 kap. 23 §, 10 kap. 2, 3, 4, 5 och 6 §§.",
+     "paragrafer": [
+      {
+       "id": "k2-p5",
+       "text": "2 kap. 5 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k3-p14a",
+       "text": "3 kap. 14 a §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k5-p23",
+       "text": "5 kap. 23 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k10-p2",
+       "text": "10 kap. 2 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k10-p3",
+       "text": "10 kap. 3 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k10-p4",
+       "text": "10 kap. 4 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k10-p5",
+       "text": "10 kap. 5 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k10-p6",
+       "text": "10 kap. 6 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2015:791",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 2 kap. 1 och 2 §§.",
+     "paragrafer": [
+      {
+       "id": "k2-p1",
+       "text": "2 kap. 1 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k2-p2",
+       "text": "2 kap. 2 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    }
+   ],
+   "fil": "sfs-1998-488.html",
+   "kapitel": [
+    {
+     "id": "k1",
+     "nummer": "1",
+     "visning": "1 kap.",
+     "rubrik": "Lagens innehåll och definitioner",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "k2",
+     "nummer": "2",
+     "visning": "2 kap.",
+     "rubrik": "Förarbehörighet",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "k3",
+     "nummer": "3",
+     "visning": "3 kap.",
+     "rubrik": "Utfärdande och giltighet av körkort, traktorkort och förarbevis",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "k4",
+     "nummer": "4",
+     "visning": "4 kap.",
+     "rubrik": "Övningskörning m.m.",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "k5",
+     "nummer": "5",
+     "visning": "5 kap.",
+     "rubrik": "Körkortsingripande",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "k6",
+     "nummer": "6",
+     "visning": "6 kap.",
+     "rubrik": "Utländska körkort",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "k7",
+     "nummer": "7",
+     "visning": "7 kap.",
+     "rubrik": "Förfarandet i körkortsärenden m.m.",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "k8",
+     "nummer": "8",
+     "visning": "8 kap.",
+     "rubrik": "Överklagande",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "k9",
+     "nummer": "9",
+     "visning": "9 kap.",
+     "rubrik": "Ansvarsbestämmelser",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "k10",
+     "nummer": "10",
+     "visning": "10 kap.",
+     "rubrik": "Bemyndiganden m.m.",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    }
+   ]
+  },
+  {
    "id": "sfs-2026-408",
    "titel": "Vapenlag (2026:408)",
    "kortnamn": "Vapenlagen",
@@ -7135,6 +7628,350 @@
      "nummer": "5",
      "visning": "5 kap.",
      "rubrik": "Särskilda bestämmelser vid vissa idrottsarrangemang",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    }
+   ]
+  },
+  {
+   "id": "sfs-1988-254",
+   "titel": "Lag (1988:254) om förbud beträffande knivar och andra farliga föremål",
+   "kortnamn": "Knivlagen",
+   "grupp": "Straffrätt",
+   "sfsNr": "1988:254",
+   "ändradTom": "2026:413",
+   "byggOm": null,
+   "upphävd": null,
+   "upphävdGenom": null,
+   "ändringar": [
+    {
+     "sfs": "2026:413",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 3 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p3",
+       "text": "3 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2024:812",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Upphäver 5 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p5",
+       "text": "5 §",
+       "typ": "upphävd"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2022:608",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 4 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p4",
+       "text": "4 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2000:148",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 1 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p1",
+       "text": "1 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "1990:413",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 2 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p2",
+       "text": "2 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    }
+   ],
+   "fil": "sfs-1988-254.html",
+   "kapitel": [
+    {
+     "id": "lagtext-p1",
+     "nummer": "",
+     "visning": "1 §",
+     "rubrik": "Knivar, andra stick- och skärvapen och andra föremål som är ägnade att användas som vapen…",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p2",
+     "nummer": "",
+     "visning": "2 §",
+     "rubrik": "Knogjärn, kaststjärnor eller andra sådana föremål som är särskilt ägnade att användas som…",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p3",
+     "nummer": "",
+     "visning": "3 §",
+     "rubrik": "I fråga om vapen och andra föremål som vapenlagen (2026:408) är tillämplig på gäller…",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p4",
+     "nummer": "",
+     "visning": "4 §",
+     "rubrik": "Den som uppsåtligen bryter mot 1 eller 2 § döms till böter eller fängelse i högst ett år.",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    }
+   ]
+  },
+  {
+   "id": "sfs-2007-612",
+   "titel": "Bidragsbrottslag (2007:612)",
+   "kortnamn": "Bidragsbrottslagen",
+   "grupp": "Straffrätt",
+   "sfsNr": "2007:612",
+   "ändradTom": "2026:1322",
+   "byggOm": null,
+   "upphävd": null,
+   "upphävdGenom": null,
+   "ändringar": [
+    {
+     "sfs": "2026:1322",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 3 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p3",
+       "text": "3 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2026:725",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 6 och 6 a §§.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p6",
+       "text": "6 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p6a",
+       "text": "6 a §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2025:162",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 7 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p7",
+       "text": "7 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2019:652",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 1, 2, 4 och 5 §§.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p1",
+       "text": "1 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p2",
+       "text": "2 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p4",
+       "text": "4 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p5",
+       "text": "5 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2007:615",
+     "ikraft": "1 januari 2008",
+     "kommande": false,
+     "sammanfattning": "Övergångsbestämmelser.",
+     "paragrafer": [],
+     "övergång": [
+      "Denna lag träder i kraft den 1 januari 2008. Äldre föreskrifter gäller fortfarande för brott som begåtts före ikraftträdandet."
+     ]
+    }
+   ],
+   "fil": "sfs-2007-612.html",
+   "kapitel": [
+    {
+     "id": "lagtext-p1",
+     "nummer": "",
+     "visning": "1 §",
+     "rubrik": "Denna lag gäller sådana bidrag, ersättningar, pensioner och lån för personligt ändamål…",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p2",
+     "nummer": "",
+     "visning": "2 §",
+     "rubrik": "Bidragsbrott",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p3",
+     "nummer": "",
+     "visning": "3 §",
+     "rubrik": "Grovt bidragsbrott",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p4",
+     "nummer": "",
+     "visning": "4 §",
+     "rubrik": "Vårdslöst bidragsbrott",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p5",
+     "nummer": "",
+     "visning": "5 §",
+     "rubrik": "Den som före utbetalning eller tillgodoräknande av en ekonomisk förmån eller ett…",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p6",
+     "nummer": "",
+     "visning": "6 §",
+     "rubrik": "Myndigheter som anges i 1 § samt kommuner och arbetslöshetskassor ska göra anmälan till…",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p6a",
+     "nummer": "",
+     "visning": "6 a §",
+     "rubrik": "Åklagaren får inte väcka åtal, utfärda strafföreläggande eller besluta om…",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p7",
+     "nummer": "",
+     "visning": "7 §",
+     "rubrik": "Bestämmelserna i 35 kap. 2 § brottsbalken hindrar inte att en person får dömas till…",
      "avdelning": null,
      "status": "gällande",
      "etikett": null,
@@ -10756,6 +11593,537 @@
      "visning": "27 §",
      "rubrik": "En begäran om omprövning ska vara skriftlig och ha kommit in till Kriminalvården inom tre…",
      "avdelning": "Överklagande",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    }
+   ]
+  },
+  {
+   "id": "sfs-2018-1250",
+   "titel": "Lag (2018:1250) om tillgodoräknande av tid för frihetsberövande",
+   "kortnamn": "Lagen om tillgodoräknande av tid",
+   "grupp": "Unga och påföljder",
+   "sfsNr": "2018:1250",
+   "ändradTom": "2026:1677",
+   "byggOm": null,
+   "upphävd": null,
+   "upphävdGenom": null,
+   "ändringar": [
+    {
+     "sfs": "2026:1677",
+     "ikraft": "den dag regeringen bestämmer",
+     "kommande": true,
+     "sammanfattning": "Ändrar 2 och 3 §§.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p2",
+       "text": "2 §",
+       "typ": "kommande"
+      },
+      {
+       "id": "lagtext-p3",
+       "text": "3 §",
+       "typ": "kommande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2026:533",
+     "ikraft": "1 juli 2026",
+     "kommande": false,
+     "sammanfattning": "Ändrar 2 och 3 §§.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p2",
+       "text": "2 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p3",
+       "text": "3 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": [
+      "2. Äldre bestämmelser gäller fortfarande för beslut i fråga om den som har dömts till sluten ungdomsvård."
+     ]
+    },
+    {
+     "sfs": "2018:1250",
+     "ikraft": "1 april 2019",
+     "kommande": false,
+     "sammanfattning": "Övergångsbestämmelser.",
+     "paragrafer": [],
+     "övergång": [
+      "2. Äldre bestämmelser gäller fortfarande för frihetsberövanden som ägt rum före ikraftträdandet."
+     ]
+    }
+   ],
+   "fil": "sfs-2018-1250.html",
+   "kapitel": [
+    {
+     "id": "lagtext-p1",
+     "nummer": "",
+     "visning": "1 §",
+     "rubrik": "Denna lag innehåller bestämmelser om när tid för frihetsberövande i Sverige och utomlands…",
+     "avdelning": "Inledande bestämmelse",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p2",
+     "nummer": "",
+     "visning": "2 §",
+     "rubrik": "Om någon har dömts till fängelse på viss tid eller till säkerhetsförvaring och den dömde…",
+     "avdelning": "Tillgodoräknande av tid för frihetsberövande i Sverige och utomlands",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p3",
+     "nummer": "",
+     "visning": "3 §",
+     "rubrik": "Om någon döms till fängelse på viss tid och med anledning av de brott som prövats i målet…",
+     "avdelning": "Beslut om att påföljd ska anses helt eller delvis verkställd",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p4",
+     "nummer": "",
+     "visning": "4 §",
+     "rubrik": "Vid prövning i högre rätt av ett överklagande av utdömd påföljd får beslut i en fråga som…",
+     "avdelning": "Övriga bestämmelser",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p5",
+     "nummer": "",
+     "visning": "5 §",
+     "rubrik": "Regeringen eller den myndighet som regeringen bestämmer kan med stöd av 8 kap. 7 §…",
+     "avdelning": "Övriga bestämmelser",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    }
+   ]
+  },
+  {
+   "id": "sfs-1979-189",
+   "titel": "Bötesverkställighetslag (1979:189)",
+   "kortnamn": "Bötesverkställighetslagen",
+   "grupp": "Unga och påföljder",
+   "sfsNr": "1979:189",
+   "ändradTom": "2026:1665",
+   "byggOm": null,
+   "upphävd": null,
+   "upphävdGenom": null,
+   "ändringar": [
+    {
+     "sfs": "2026:1665",
+     "ikraft": "den dag regeringen bestämmer",
+     "kommande": true,
+     "sammanfattning": "Ändrar 15 och 22 §§.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p15",
+       "text": "15 §",
+       "typ": "kommande"
+      },
+      {
+       "id": "lagtext-p22",
+       "text": "22 §",
+       "typ": "kommande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2025:1417",
+     "ikraft": "1 januari 2026",
+     "kommande": false,
+     "sammanfattning": "Ändrar 15 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p15",
+       "text": "15 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": [
+      "2. För bötesstraff som har dömts ut före ikraftträdandet gäller 15 § i den äldre lydelsen."
+     ]
+    },
+    {
+     "sfs": "2025:156",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Upphäver 21 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p21",
+       "text": "21 §",
+       "typ": "upphävd"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2024:1189",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 1 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p1",
+       "text": "1 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2020:1074",
+     "ikraft": "1 januari 2021",
+     "kommande": false,
+     "sammanfattning": "Övergångsbestämmelser.",
+     "paragrafer": [],
+     "övergång": [
+      "2. Äldre bestämmelser gäller fortfarande för bötesstraff som har dömts ut före ikraftträdandet."
+     ]
+    },
+    {
+     "sfs": "2006:695",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 13 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p13",
+       "text": "13 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2005:976",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 18 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p18",
+       "text": "18 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2001:356",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 5 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p5",
+       "text": "5 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "1993:902",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 6 §; upphäver 7, 9, 10 och 11 §§.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p6",
+       "text": "6 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p7",
+       "text": "7 §",
+       "typ": "upphävd"
+      },
+      {
+       "id": "lagtext-p9",
+       "text": "9 §",
+       "typ": "upphävd"
+      },
+      {
+       "id": "lagtext-p10",
+       "text": "10 §",
+       "typ": "upphävd"
+      },
+      {
+       "id": "lagtext-p11",
+       "text": "11 §",
+       "typ": "upphävd"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "1993:518",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 23 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p23",
+       "text": "23 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    }
+   ],
+   "fil": "sfs-1979-189.html",
+   "kapitel": [
+    {
+     "id": "lagtext-p1",
+     "nummer": "",
+     "visning": "1 §",
+     "rubrik": "Bötesstraff verkställs genom uppbörd eller indrivning. Regeringen bestämmer i vilken…",
+     "avdelning": "Allmänna bestämmelser",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p2",
+     "nummer": "",
+     "visning": "2 §",
+     "rubrik": "Uppbörd av böter sker så snart dom, strafföreläggande eller föreläggande av ordningsbot…",
+     "avdelning": "Allmänna bestämmelser",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p3",
+     "nummer": "",
+     "visning": "3 §",
+     "rubrik": "Om verkställighet utomlands av här i landet ålagt bötesstraff finns särskilda…",
+     "avdelning": "Allmänna bestämmelser",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p4",
+     "nummer": "",
+     "visning": "4 §",
+     "rubrik": "Uppbörd sker genom att den bötfällde frivilligt erlägger betalning till myndighet som…",
+     "avdelning": "Uppbörd",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p5",
+     "nummer": "",
+     "visning": "5 §",
+     "rubrik": "Uppkommer överskott vid uppbörd, får det avräknas på andra böter som den bötfällde är…",
+     "avdelning": "Uppbörd",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p6",
+     "nummer": "",
+     "visning": "6 §",
+     "rubrik": "Om uppbörd inte skall ske eller om uppbörd inte har lett till full betalning, skall…",
+     "avdelning": "Indrivning",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p12",
+     "nummer": "",
+     "visning": "12 §",
+     "rubrik": "Skulle indrivning av böter vara till synnerligt men för den bötfällde eller någon som är…",
+     "avdelning": "Indrivning",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p13",
+     "nummer": "",
+     "visning": "13 §",
+     "rubrik": "Åklagaren i den ort där den bötfällde finns får överklaga ett förordnande av…",
+     "avdelning": "Indrivning",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p14",
+     "nummer": "",
+     "visning": "14 §",
+     "rubrik": "Har beslut om förvandlingsstraff för obetalda böter meddelats, får dessa böter ej…",
+     "avdelning": "Indrivning",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p15",
+     "nummer": "",
+     "visning": "15 §",
+     "rubrik": "Om böter inte har kunnat drivas in och det beror på trots från den bötfällde, ska böterna…",
+     "avdelning": "Förvandling av böter",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p16",
+     "nummer": "",
+     "visning": "16 §",
+     "rubrik": "Mål om förvandling av böter tas upp av tingsrätten i den ort där den bötfällde finns…",
+     "avdelning": "Förvandling av böter",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p17",
+     "nummer": "",
+     "visning": "17 §",
+     "rubrik": "I mål om bötesförvandling skall tingsrätten vid avgörande av saken bestå av en lagfaren…",
+     "avdelning": "Förvandling av böter",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p18",
+     "nummer": "",
+     "visning": "18 §",
+     "rubrik": "Om den bötfällde sedan förvandling av böterna har beslutats betalar hela bötesbeloppet…",
+     "avdelning": "Förvandling av böter",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p19",
+     "nummer": "",
+     "visning": "19 §",
+     "rubrik": "Har någon ålagts förvandlingsstraff för böter och uppkommer därefter fråga om förvandling…",
+     "avdelning": "Förvandling av böter",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p20",
+     "nummer": "",
+     "visning": "20 §",
+     "rubrik": "Om verkställighet av förvandlingsstraff föreskrivs särskilt.",
+     "avdelning": "Förvandling av böter",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p22",
+     "nummer": "",
+     "visning": "22 §",
+     "rubrik": "Förvandling av böter får ej ske av",
+     "avdelning": "Förvandling av böter",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p23",
+     "nummer": "",
+     "visning": "23 §",
+     "rubrik": "Ett beslut av hovrätten i ett mål om bötesförvandling får inte överklagas av enskild…",
+     "avdelning": "Förvandling av böter",
      "status": "gällande",
      "etikett": null,
      "giltigFrån": null,
@@ -18237,6 +19605,1215 @@
      "visning": "",
      "rubrik": "Bilaga",
      "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    }
+   ]
+  },
+  {
+   "id": "sfs-1972-207",
+   "titel": "Skadeståndslag (1972:207)",
+   "kortnamn": "Skadeståndslagen",
+   "grupp": "Process och tvångsmedel",
+   "sfsNr": "1972:207",
+   "ändradTom": "2026:1207",
+   "byggOm": null,
+   "upphävd": null,
+   "upphävdGenom": null,
+   "ändringar": [
+    {
+     "sfs": "2026:1207",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 3 kap. 5 §.",
+     "paragrafer": [
+      {
+       "id": "k3-p5",
+       "text": "3 kap. 5 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2022:1368",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 3 kap. 4 §.",
+     "paragrafer": [
+      {
+       "id": "k3-p4",
+       "text": "3 kap. 4 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2022:754",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 2 kap. 3, 3 a, 4 och 5 §§, 3 kap. 1 och 2 §§, 5 kap. 6 och 6 a §§, 6 kap. 3 och 6 §§.",
+     "paragrafer": [
+      {
+       "id": "k2-p3",
+       "text": "2 kap. 3 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k2-p3a",
+       "text": "2 kap. 3 a §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k2-p4",
+       "text": "2 kap. 4 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k2-p5",
+       "text": "2 kap. 5 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k3-p1",
+       "text": "3 kap. 1 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k3-p2",
+       "text": "3 kap. 2 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k5-p6",
+       "text": "5 kap. 6 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k5-p6a",
+       "text": "5 kap. 6 a §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k6-p3",
+       "text": "6 kap. 3 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k6-p6",
+       "text": "6 kap. 6 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2018:23",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 5 kap. 8 §, 6 kap. 7 §.",
+     "paragrafer": [
+      {
+       "id": "k5-p8",
+       "text": "5 kap. 8 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k6-p7",
+       "text": "6 kap. 7 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2010:1458",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 3 kap. 7 §.",
+     "paragrafer": [
+      {
+       "id": "k3-p7",
+       "text": "3 kap. 7 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2010:1213",
+     "ikraft": "1 januari 2011",
+     "kommande": false,
+     "sammanfattning": "Ändrar 5 kap. 3 §.",
+     "paragrafer": [
+      {
+       "id": "k5-p3",
+       "text": "5 kap. 3 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": [
+      "2. Äldre bestämmelser gäller för förmåner som avser tid före ikraftträdandet."
+     ]
+    },
+    {
+     "sfs": "2010:703",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 3 kap. 6 och 11 §§.",
+     "paragrafer": [
+      {
+       "id": "k3-p6",
+       "text": "3 kap. 6 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k3-p11",
+       "text": "3 kap. 11 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2001:732",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 2 kap. 1, 2 och 6 §§, 5 kap. 1, 2 och 5 §§, 6 kap. 1 §; upphäver 1 kap. 3 §.",
+     "paragrafer": [
+      {
+       "id": "k2-p1",
+       "text": "2 kap. 1 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k2-p2",
+       "text": "2 kap. 2 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k2-p6",
+       "text": "2 kap. 6 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k5-p1",
+       "text": "5 kap. 1 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k5-p2",
+       "text": "5 kap. 2 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k5-p5",
+       "text": "5 kap. 5 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k6-p1",
+       "text": "6 kap. 1 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "k1-p3",
+       "text": "1 kap. 3 §",
+       "typ": "upphävd"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2000:126",
+     "ikraft": "1 maj 2000",
+     "kommande": false,
+     "sammanfattning": "Övergångsbestämmelser.",
+     "paragrafer": [],
+     "övergång": [
+      "Denna lag träder i kraft den 1 maj 2000. Den nya bestämmelsen skall dock endast tillämpas i de fall yrkandet om skadestånd har framställts efter ikraftträdandet."
+     ]
+    },
+    {
+     "sfs": "1998:715",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 3 kap. 3 §.",
+     "paragrafer": [
+      {
+       "id": "k3-p3",
+       "text": "3 kap. 3 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    }
+   ],
+   "fil": "sfs-1972-207.html",
+   "kapitel": [
+    {
+     "id": "k1",
+     "nummer": "1",
+     "visning": "1 kap.",
+     "rubrik": "Inledande bestämmelser",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "k2",
+     "nummer": "2",
+     "visning": "2 kap.",
+     "rubrik": "Skadeståndsansvar på grund av eget vållande",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "k3",
+     "nummer": "3",
+     "visning": "3 kap.",
+     "rubrik": "Skadeståndsansvar för annans vållande och för det allmänna",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "k4",
+     "nummer": "4",
+     "visning": "4 kap.",
+     "rubrik": "Arbetstagares skadeståndsansvar",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "k5",
+     "nummer": "5",
+     "visning": "5 kap.",
+     "rubrik": "Skadeståndets bestämmande",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "k6",
+     "nummer": "6",
+     "visning": "6 kap.",
+     "rubrik": "Gemensamma bestämmelser",
+     "avdelning": null,
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    }
+   ]
+  },
+  {
+   "id": "sfs-2010-1932",
+   "titel": "Delgivningslag (2010:1932)",
+   "kortnamn": "Delgivningslagen",
+   "grupp": "Process och tvångsmedel",
+   "sfsNr": "2010:1932",
+   "ändradTom": "2026:1622",
+   "byggOm": null,
+   "upphävd": null,
+   "upphävdGenom": null,
+   "ändringar": [
+    {
+     "sfs": "2026:1622",
+     "ikraft": "2027-01-01",
+     "kommande": true,
+     "sammanfattning": "Ändrar 40 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p40",
+       "text": "40 §",
+       "typ": "kommande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2022:1536",
+     "ikraft": "1 januari 2023",
+     "kommande": false,
+     "sammanfattning": "Ändrar 2, 22, 23, 26, 52, 53, 54 och 55 §§.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p2",
+       "text": "2 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p22",
+       "text": "22 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p23",
+       "text": "23 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p26",
+       "text": "26 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p52",
+       "text": "52 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p53",
+       "text": "53 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p54",
+       "text": "54 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p55",
+       "text": "55 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": [
+      "2. Äldre föreskrifter gäller fortfarande för delgivningsmottagare som har delgetts information om förenklad delgivning före ikraftträdandet.",
+      "3. Äldre föreskrifter gäller fortfarande för delgivningsmottagare som har delgetts information om tillgänglighetsdelgivning före ikraftträdandet."
+     ]
+    },
+    {
+     "sfs": "2020:399",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 29 §.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p29",
+       "text": "29 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2014:647",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 40, 41, 42 och 46 §§.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p40",
+       "text": "40 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p41",
+       "text": "41 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p42",
+       "text": "42 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p46",
+       "text": "46 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2013:877",
+     "ikraft": null,
+     "kommande": false,
+     "sammanfattning": "Ändrar 3, 4 a och 9 §§.",
+     "paragrafer": [
+      {
+       "id": "lagtext-p3",
+       "text": "3 §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p4a",
+       "text": "4 a §",
+       "typ": "gällande"
+      },
+      {
+       "id": "lagtext-p9",
+       "text": "9 §",
+       "typ": "gällande"
+      }
+     ],
+     "övergång": []
+    },
+    {
+     "sfs": "2010:1932",
+     "ikraft": "1 april 2011",
+     "kommande": false,
+     "sammanfattning": "Övergångsbestämmelser.",
+     "paragrafer": [],
+     "övergång": [
+      "2. Äldre bestämmelser gäller om ett beslut om delgivning enligt 15-17 §§ delgivningslagen (1970:428) har fattats före den 1 april 2011 eller om en handling har skickats eller lämnats före denna tidpunkt."
+     ]
+    }
+   ],
+   "fil": "sfs-2010-1932.html",
+   "kapitel": [
+    {
+     "id": "lagtext-p1",
+     "nummer": "",
+     "visning": "1 §",
+     "rubrik": "Denna lag gäller när delgivning ska ske i mål eller ärende hos domstol eller annan…",
+     "avdelning": "Inledande bestämmelser",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p2",
+     "nummer": "",
+     "visning": "2 §",
+     "rubrik": "Delgivning innebär att en handling skickas eller lämnas till den eller de personer som…",
+     "avdelning": "Inledande bestämmelser",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p3",
+     "nummer": "",
+     "visning": "3 §",
+     "rubrik": "Delgivning med en person som vistas utomlands får ske om den stat där delgivning ska ske…",
+     "avdelning": "Inledande bestämmelser",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p4",
+     "nummer": "",
+     "visning": "4 §",
+     "rubrik": "Delgivningssätt ska väljas med utgångspunkt från att det ska vara ändamålsenligt med…",
+     "avdelning": "Inledande bestämmelser",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p4a",
+     "nummer": "",
+     "visning": "4 a §",
+     "rubrik": "Innehåller en ansökan om bistånd med delgivning i Sverige en begäran om att ett visst…",
+     "avdelning": "Inledande bestämmelser",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p5",
+     "nummer": "",
+     "visning": "5 §",
+     "rubrik": "Om en handling som en myndighet ska delge en person är omfattande eller det av annan…",
+     "avdelning": "Inledande bestämmelser",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p6",
+     "nummer": "",
+     "visning": "6 §",
+     "rubrik": "Bestämmelserna i denna lag om delgivning av en handling tillämpas även vid delgivning av…",
+     "avdelning": "Inledande bestämmelser",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p7",
+     "nummer": "",
+     "visning": "7 §",
+     "rubrik": "En myndighet som handlägger ett mål eller ärende ska se till att  delgivning sker.",
+     "avdelning": "Vem som ska se till att delgivning sker m.m.",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p8",
+     "nummer": "",
+     "visning": "8 §",
+     "rubrik": "Begär en part eller någon som har liknande ställning att själv få se till att delgivning…",
+     "avdelning": "Vem som ska se till att delgivning sker m.m.",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p9",
+     "nummer": "",
+     "visning": "9 §",
+     "rubrik": "En person som ska se till att delgivning sker utan samband med ett mål eller ärende får…",
+     "avdelning": "Vem som ska se till att delgivning sker m.m.",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p10",
+     "nummer": "",
+     "visning": "10 §",
+     "rubrik": "När en person ska se till att delgivning sker enligt 8 eller 9 § får endast vanlig…",
+     "avdelning": "Vem som ska se till att delgivning sker m.m.",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p11",
+     "nummer": "",
+     "visning": "11 §",
+     "rubrik": "Vid delgivning med en fysisk person är han eller hon delgivningsmottagare.",
+     "avdelning": "Delgivning med en fysisk person",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p12",
+     "nummer": "",
+     "visning": "12 §",
+     "rubrik": "Vid delgivning med staten är en person som är behörig att ta emot delgivning vid den…",
+     "avdelning": "Delgivning med staten",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p13",
+     "nummer": "",
+     "visning": "13 §",
+     "rubrik": "Vid delgivning med annan juridisk person än staten är en person som har rätt att…",
+     "avdelning": "Delgivning med annan juridisk person än staten",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p14",
+     "nummer": "",
+     "visning": "14 §",
+     "rubrik": "Vid delgivning med delägare i en samfällighet eller med medlemmar i en sammanslutning är…",
+     "avdelning": "Delgivning med delägare i samfällighet m.m.",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p15",
+     "nummer": "",
+     "visning": "15 §",
+     "rubrik": "Har den med vilken delgivning ska ske ett ombud som är behörigt att ta emot handlingen är…",
+     "avdelning": "Delgivning med den som har ett ombud",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p16",
+     "nummer": "",
+     "visning": "16 §",
+     "rubrik": "Vanlig delgivning sker genom att handlingen som ska delges skickas eller lämnas till…",
+     "avdelning": "Hur vanlig delgivning går till",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p17",
+     "nummer": "",
+     "visning": "17 §",
+     "rubrik": "Vanlig delgivning får användas vid all delgivning.",
+     "avdelning": "När vanlig delgivning får användas",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p18",
+     "nummer": "",
+     "visning": "18 §",
+     "rubrik": "Vanlig delgivning har skett när den eller de som är delgivningsmottagare har tagit emot…",
+     "avdelning": "Delgivningstidpunkten",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p19",
+     "nummer": "",
+     "visning": "19 §",
+     "rubrik": "Muntlig delgivning sker genom att innehållet i den handling som ska delges läses upp för…",
+     "avdelning": "Hur muntlig delgivning går till",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p20",
+     "nummer": "",
+     "visning": "20 §",
+     "rubrik": "Muntlig delgivning får användas av en myndighet när delgivning ska ske i ett mål eller…",
+     "avdelning": "När muntlig delgivning får användas",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p21",
+     "nummer": "",
+     "visning": "21 §",
+     "rubrik": "Muntlig delgivning har skett när innehållet som avses i 19 § har lästs upp.",
+     "avdelning": "Delgivningstidpunkten",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p22",
+     "nummer": "",
+     "visning": "22 §",
+     "rubrik": "Förenklad delgivning sker genom att handlingen som ska delges skickas till…",
+     "avdelning": "Hur förenklad delgivning går till",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p23",
+     "nummer": "",
+     "visning": "23 §",
+     "rubrik": "Vid förenklad delgivning ska handlingen och kontrollmeddelandet, om ett sådant skickas…",
+     "avdelning": "Hur förenklad delgivning går till",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p24",
+     "nummer": "",
+     "visning": "24 §",
+     "rubrik": "Förenklad delgivning får användas av en myndighet vid delgivning med den som är part…",
+     "avdelning": "När förenklad delgivning får användas",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p25",
+     "nummer": "",
+     "visning": "25 §",
+     "rubrik": "Information enligt 24 § första stycket ska delges genom vanlig delgivning, muntlig…",
+     "avdelning": "När förenklad delgivning får användas",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p26",
+     "nummer": "",
+     "visning": "26 §",
+     "rubrik": "Förenklad delgivning har skett när två veckor har förflutit från det att handlingen…",
+     "avdelning": "Delgivningstidpunkten",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p27",
+     "nummer": "",
+     "visning": "27 §",
+     "rubrik": "Särskild delgivning med juridisk person sker genom att handlingen som ska delges skickas…",
+     "avdelning": "Hur särskild delgivning med juridisk person går till",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p28",
+     "nummer": "",
+     "visning": "28 §",
+     "rubrik": "Vid särskild delgivning med juridisk person ska handlingen och kontrollmeddelandet…",
+     "avdelning": "Hur särskild delgivning med juridisk person går till",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p29",
+     "nummer": "",
+     "visning": "29 §",
+     "rubrik": "Särskild delgivning med juridisk person får användas av en myndighet om ett försök till…",
+     "avdelning": "När särskild delgivning med juridisk person får användas",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p30",
+     "nummer": "",
+     "visning": "30 §",
+     "rubrik": "Särskild delgivning med juridisk person har skett när två veckor har förflutit från det…",
+     "avdelning": "Delgivningstidpunkten",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p31",
+     "nummer": "",
+     "visning": "31 §",
+     "rubrik": "Stämningsmannadelgivning sker genom att en person som enligt 40 § har behörighet att…",
+     "avdelning": "Hur stämningsmannadelgivning går till",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p32",
+     "nummer": "",
+     "visning": "32 §",
+     "rubrik": "Vid stämningsmannadelgivning ska handlingen lämnas till delgivningsmottagaren om han…",
+     "avdelning": "Stämningsmannadelgivning när delgivningsmottagaren påträffas",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p33",
+     "nummer": "",
+     "visning": "33 §",
+     "rubrik": "Om den handling som ska delges inte finns tillgänglig när en delgivningsmottagare…",
+     "avdelning": "Stämningsmannadelgivning när delgivningsmottagaren påträffas",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p34",
+     "nummer": "",
+     "visning": "34 §",
+     "rubrik": "Vid stämningsmannadelgivning får handlingen i fall som anges i 35 och 36 §§ lämnas till…",
+     "avdelning": "Stämningsmannadelgivning genom att handlingen lämnas till en annan person än delgivningsmottagaren",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p35",
+     "nummer": "",
+     "visning": "35 §",
+     "rubrik": "Om delgivningsmottagaren har känt hemvist i Sverige men inte påträffas där, får…",
+     "avdelning": "Stämningsmannadelgivning genom att handlingen lämnas till en annan person än delgivningsmottagaren",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p36",
+     "nummer": "",
+     "visning": "36 §",
+     "rubrik": "Om delgivningsmottagaren inte påträffas på sin arbetsplats under sin vanliga arbetstid…",
+     "avdelning": "Stämningsmannadelgivning genom att handlingen lämnas till en annan person än delgivningsmottagaren",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p37",
+     "nummer": "",
+     "visning": "37 §",
+     "rubrik": "Den som har mottagit handlingen enligt 35 eller 36 § ska se till att handlingen lämnas…",
+     "avdelning": "Stämningsmannadelgivning genom att handlingen lämnas till en annan person än delgivningsmottagaren",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p38",
+     "nummer": "",
+     "visning": "38 §",
+     "rubrik": "Vid stämningsmannadelgivning får handlingen lämnas i delgivningsmottagarens hemvist eller…",
+     "avdelning": "Stämningsmannadelgivning genom att handlingen lämnas i eller i anslutning till delgivningsmottagarens hemvist",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p39",
+     "nummer": "",
+     "visning": "39 §",
+     "rubrik": "Stämningsmannadelgivning enligt 32, 33 eller 38 § har skett när handlingen eller det…",
+     "avdelning": "Delgivningstidpunkten",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p40",
+     "nummer": "",
+     "visning": "40 §",
+     "rubrik": "Stämningsmannadelgivning får utföras av stämningsman eller av den som är anställd vid",
+     "avdelning": "Vem som får utföra stämningsmannadelgivning",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p41",
+     "nummer": "",
+     "visning": "41 §",
+     "rubrik": "Polismyndigheten förordnar stämningsmän.",
+     "avdelning": "Förordnande av stämningsmän",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p42",
+     "nummer": "",
+     "visning": "42 §",
+     "rubrik": "Polismyndigheten får öppna en försändelse som har lämnats till myndigheten för…",
+     "avdelning": "Polismyndighetens rätt att öppna postförsändelse",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p43",
+     "nummer": "",
+     "visning": "43 §",
+     "rubrik": "En fastighetsägare, tomträttshavare, arrendator eller innehavare av bostadslägenhet ska…",
+     "avdelning": "Upplysningsskyldighet",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p44",
+     "nummer": "",
+     "visning": "44 §",
+     "rubrik": "En arbetsgivare är skyldig att på begäran av den som utför stämningsmannadelgivning uppge…",
+     "avdelning": "Upplysningsskyldighet",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p45",
+     "nummer": "",
+     "visning": "45 §",
+     "rubrik": "Upplysningsskyldighet enligt 43 och 44 §§ gäller inte den som står i sådant förhållande…",
+     "avdelning": "Upplysningsskyldighet",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p46",
+     "nummer": "",
+     "visning": "46 §",
+     "rubrik": "Stämningsman och den som är anställd vid Polismyndigheten, Säkerhetspolisen…",
+     "avdelning": "Tillträde till enskilt område som inte utgör bostad",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p47",
+     "nummer": "",
+     "visning": "47 §",
+     "rubrik": "Kungörelsedelgivning sker genom att myndigheten beslutar att den handling som ska delges…",
+     "avdelning": "Hur kungörelsedelgivning går till",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p48",
+     "nummer": "",
+     "visning": "48 §",
+     "rubrik": "Kungörelsedelgivning får ske",
+     "avdelning": "Kungörelsedelgivning när delgivningsmottagaren saknar känt hemvist eller undandrar sig delgivning",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p49",
+     "nummer": "",
+     "visning": "49 §",
+     "rubrik": "Kungörelsedelgivning får ske",
+     "avdelning": "Kungörelsedelgivning när en obestämd krets eller ett stort antal personer ska delges",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p50",
+     "nummer": "",
+     "visning": "50 §",
+     "rubrik": "Kungörelsedelgivning får ske",
+     "avdelning": "Kungörelsedelgivning när en juridisk person inte har fullgjort sin registreringsplikt",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p51",
+     "nummer": "",
+     "visning": "51 §",
+     "rubrik": "Kungörelsedelgivning har skett när två veckor har förflutit från beslutet om…",
+     "avdelning": "Delgivningstidpunkten",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p52",
+     "nummer": "",
+     "visning": "52 §",
+     "rubrik": "Tillgänglighetsdelgivning sker genom att handlingen som ska delges hålls tillgänglig hos…",
+     "avdelning": "Hur tillgänglighetsdelgivning går till",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p53",
+     "nummer": "",
+     "visning": "53 §",
+     "rubrik": "Tillgänglighetsdelgivning får användas av en myndighet i de fall som särskilt anges i…",
+     "avdelning": "När tillgänglighetsdelgivning får användas",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p54",
+     "nummer": "",
+     "visning": "54 §",
+     "rubrik": "Tillgänglighetsdelgivning har skett när handlingen har gjorts tillgänglig vid den…",
+     "avdelning": "Delgivningstidpunkten",
+     "status": "gällande",
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [],
+     "paragrafer": []
+    },
+    {
+     "id": "lagtext-p55",
+     "nummer": "",
+     "visning": "55 §",
+     "rubrik": "Länsstyrelsens beslut i delgivningsfrågor enligt 9 och 10 §§ och om avvisning enligt 9 §…",
+     "avdelning": "Överklagande",
      "status": "gällande",
      "etikett": null,
      "giltigFrån": null,
