@@ -39,7 +39,7 @@ Tolkaren klarar även:
   ljusa och mörka läge; Oxblod och Koppar är alltid mörka. Valet sätts som `data-tema` på
   sidan och styr variablerna i `lagbok.css`, och fönstrets färger kommer från `Theme.swift`.
 - **Upphävda lagar**: fälten `upphavd` och `upphnr` i Riksdagens metadata förs in som
-  `upphävd`/`upphävdGenom` i index.json, både när lagfilerna byggs och vid **Uppdatera lagar**.
+  `upphävd`/`upphävdGenom` i index.json, både när lagfilerna byggs och vid **Uppdatera lagar och rättsfall**.
   Lagen markeras i lagkolumnen ("† Upphävd" eller "† Upphävs …"); texten behålls som den var.
 - **Senaste ändringar** (klockknappen i verktygsfältet): de tio senaste ändrings-SFS:erna
   med vilka paragrafer de ändrar eller upphäver, ikraftträdande och övergångsbestämmelser,
@@ -64,7 +64,7 @@ det som söksidan själv använder, så det kan ändras.
 - `rattsfall.js` säger vilka avgöranden som hör till vilken paragraf; `lagbok.js` lägger in
   noterna ("Rättsfall: NJA 2019 s. 1041 · …") under paragraferna när lagen visas. Ett lagrum
   med ett SFS-nummer som inte finns i appen (t.ex. den upphävda vapenlagen 1996:67) kopplas inte.
-- **Uppdatera lagar** hämtar också om de två senaste årgångarna (`Rattsfall.swift`, samma logik
+- **Uppdatera lagar och rättsfall** hämtar också om de två senaste årgångarna (`Rattsfall.swift`, samma logik
   som skriptet). Äldre årgångar och deras noter behålls.
 
 ## Appikonen
@@ -100,7 +100,7 @@ defaults write se.lagbok.Lagbok simuleratDatum 2027-07-01
 defaults delete se.lagbok.Lagbok simuleratDatum
 ```
 
-**Uppdatera lagar** (längst ned i lagkolumnen, eller i menyn Lagbok) hämtar metadata från
+**Uppdatera lagar och rättsfall** (längst ned i lagkolumnen, eller i menyn Lagbok) hämtar metadata från
 Riksdagens öppna data och laddar bara ned och tolkar de lagar som har ändrats. Tolkningen
 görs av en Swift-version av `tools/lagbok.py` (`LagTolkare.swift`, `LagHTML.swift`). De nya
 filerna sparas i `~/Library/Application Support/Lagbok/Laws` och används så länge de är minst

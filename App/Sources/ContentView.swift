@@ -182,7 +182,7 @@ private struct UpdateFooter: View {
             switch model.updateState {
             case .idle:
                 if let date = model.lawsGenerated {
-                    Text("Lagtext per \(date)")
+                    Text("Uppdaterad \(date)")
                         .font(Theme.serifItalic(11.5))
                         .foregroundStyle(Theme.muted)
                 }
@@ -200,21 +200,22 @@ private struct UpdateFooter: View {
                 Text(message.text)
                     .font(Theme.serifItalic(11.5))
                     .foregroundStyle(Theme.ink)
-                    .lineLimit(2)
+                    .lineLimit(3)
                     .onTapGesture { model.dismissUpdateMessage() }
                     .help(message.detail + "\n\nKlicka för att dölja.")
             }
             Button {
                 model.updateLaws()
             } label: {
-                Label("Uppdatera lagar", systemImage: "arrow.clockwise")
+                Label("Uppdatera lagar och rättsfall", systemImage: "arrow.clockwise")
                     .font(Theme.smallCaps(13.5))
                     .tracking(0.4)
                     .foregroundStyle(model.isUpdating ? Theme.muted : Theme.ink)
+                    .fixedSize(horizontal: false, vertical: true)
             }
             .buttonStyle(.plain)
             .disabled(model.isUpdating)
-            .help("Hämta ändringar från Riksdagens öppna data")
+            .help("Hämta ändrade lagar från Riksdagens öppna data och nya NJA-avgöranden från Domstolsverket")
         }
         .padding(.horizontal, 14)
         .padding(.bottom, 12)

@@ -20,7 +20,7 @@ struct LagbokApp: App {
                                        ut: URL(fileURLWithPath: args[i + 3]),
                                        idag: args[i + 4]))
         }
-        // Lagbok --uppdatera-rattsfall <katalog> <datum>: som "Uppdatera lagar", men bara rättsfallen
+        // Lagbok --uppdatera-rattsfall <katalog> <datum>: som "Uppdatera lagar och rättsfall", men bara rättsfallen
         // och direkt i <katalog>. För test.
         if let i = args.firstIndex(of: "--uppdatera-rattsfall"), args.count > i + 2 {
             let katalog = URL(fileURLWithPath: args[i + 1]), idag = args[i + 2]
@@ -71,7 +71,7 @@ struct LagbokCommands: Commands {
 
     var body: some Commands {
         CommandGroup(after: .appInfo) {
-            Button("Uppdatera lagar…") { model.updateLaws() }
+            Button("Uppdatera lagar och rättsfall…") { model.updateLaws() }
                 .disabled(model.isUpdating)
             Button("Hämta om alla lagar") { model.updateLaws(force: true) }
                 .disabled(model.isUpdating)

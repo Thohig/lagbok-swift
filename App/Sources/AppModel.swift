@@ -146,19 +146,28 @@ final class AppModel {
             details.append(r.nyaRattsfall == 0 ? "Rättsfall: inga nya" : "Rättsfall: \(r.nyaRattsfall) nya i NJA")
         }
         let detail = details.joined(separator: "\n")
-        let nyaFall = r.nyaRattsfall == 0 ? "" : (r.nyaRattsfall == 1 ? " 1 nytt rättsfall." : " \(r.nyaRattsfall) nya rättsfall.")
+
+        let lagar: String
         if !r.failed.isEmpty {
-            return .failed(UpdateMessage(text: "\(antal(r.failed.count)) kunde inte uppdateras.", detail: detail))
-        }
-        if !r.repealed.isEmpty {
+            lagar = "\(antal(r.failed.count)) kunde inte uppdateras."
+        } else if !r.repealed.isEmpty {
             let upphävda = r.repealed.map(\.name).joined(separator: ", ")
-            let text = r.repealed.count == 1 ? "\(upphävda) är upphävd." : "\(antal(r.repealed.count)) är upphävda."
-            return .done(UpdateMessage(text: text, detail: detail))
+            lagar = r.repealed.count == 1 ? "\(upphävda) är upphävd." : "\(antal(r.repealed.count)) är upphävda."
+        } else if r.updated.isEmpty {
+            lagar = "Lagarna är aktuella."
+        } else {
+            lagar = "\(antal(r.updated.count)) uppdaterade."
         }
-        if r.updated.isEmpty {
-            return .done(UpdateMessage(text: "Alla lagar är aktuella." + nyaFall, detail: detail))
+        let rattsfall: String
+        if r.rattsfallFel != nil {
+            rattsfall = "Rättsfallen kunde inte hämtas."
+        } else if r.nyaRattsfall == 0 {
+            rattsfall = "Inga nya rättsfall."
+        } else {
+            rattsfall = r.nyaRattsfall == 1 ? "1 nytt rättsfall." : "\(r.nyaRattsfall) nya rättsfall."
         }
-        return .done(UpdateMessage(text: "\(antal(r.updated.count)) uppdaterade." + nyaFall, detail: detail))
+        let message = UpdateMessage(text: "\(lagar) \(rattsfall)", detail: detail)
+        return r.failed.isEmpty && r.rattsfallFel == nil ? .done(message) : .failed(message)
     }
 
     func dismissUpdateMessage() {

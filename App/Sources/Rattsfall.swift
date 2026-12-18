@@ -2,7 +2,7 @@ import Foundation
 
 // Swift-version av tools/rattsfall.py: straffrättsliga NJA-avgöranden från 2011 och framåt.
 // Python-skriptet är facit. `Lagbok --bygg-rattsfall` jämförs mot dess utdata i
-// tools/test_swift_paritet.py. I appen används koden av "Uppdatera lagar".
+// tools/test_swift_paritet.py. I appen används koden av "Uppdatera lagar och rättsfall".
 
 enum Rattsfall {
     static let api = "https://rattspraxis.etjanst.domstol.se/api/v1"
