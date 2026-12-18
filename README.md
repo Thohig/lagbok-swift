@@ -14,6 +14,38 @@ python3 -m venv .venv && .venv/bin/pip install -r tools/requirements-dev.txt
 Utdata: `data/{id}.json` (struktur), `App/Resources/Laws/{id}.html` och `index.json`.
 Vilken lydelse som är gällande avgörs vid byggtillfället (`--as-of ÅÅÅÅ-MM-DD`).
 
+## Lagar i appen
+
+34 lagar för straffrätt och processrätt, grupperade i lagkolumnen: balkar och grundlag,
+straffrätt, unga och påföljder, process och tvångsmedel samt internationellt och migration.
+Listan finns i `LAGLISTA` i `tools/lagbok.py` (id, kortnamn, grupp). En ny lag läggs till där
+och byggs med `tools/lagbok.py`; kontrollera den med testerna i `tools/test_lagbok.py`, som
+bland annat letar efter dubbla ankare och trasiga länkar i varje lag.
+
+Tolkaren klarar även:
+
+- lagar utan kapitel – paragraferna läggs i ett osynligt kapitel (`lagtext-p3`) och
+  listas var för sig i innehållskolumnen, grupperade under mellanrubrikerna,
+- kapitelnummer ensamt på en rad med rubriken på nästa (`22 kap.` / `Tribunalvittnen`),
+- avdelningar som `AVDELNING I. INLEDANDE BESTÄMMELSER` (offentlighets- och sekretesslagen),
+- omtryck (regeringsformen): texten som gäller vid byggdatumet används, och lagen byggs om
+  vid första uppdateringen efter omtryckets datum (`byggOm` i index.json),
+- bilagor; för Europakonventionen tas bara den svenska översättningen med, uppdelad i
+  artiklar (`art6`, `p4-art2`) med avdelningar och protokoll i sidopanelen.
+
+## Färgschema, upphävda lagar och senaste ändringar
+
+- **Färgschema** (Innehåll → Färgschema, eller Inställningar): Klassisk följer systemets
+  ljusa och mörka läge; Oxblod och Koppar är alltid mörka. Valet sätts som `data-tema` på
+  sidan och styr variablerna i `lagbok.css`, och fönstrets färger kommer från `Theme.swift`.
+- **Upphävda lagar**: fälten `upphavd` och `upphnr` i Riksdagens metadata förs in som
+  `upphävd`/`upphävdGenom` i index.json, både när lagfilerna byggs och vid **Uppdatera lagar**.
+  Lagen markeras i lagkolumnen ("† Upphävd" eller "† Upphävs …"); texten behålls som den var.
+- **Senaste ändringar** (klockknappen i verktygsfältet): de tio senaste ändrings-SFS:erna
+  med vilka paragrafer de ändrar eller upphäver, ikraftträdande och övergångsbestämmelser,
+  hämtat ur `Lag (…)`-hänvisningarna och övergångsbestämmelserna i texten. En sammanfattning
+  i sak finns inte i Riksdagens data.
+
 ## Bygga appen
 
 Öppna `Lagbok.xcodeproj` i Xcode, eller:
@@ -24,7 +56,7 @@ open build/DerivedData/Build/Products/Debug/Lagbok.app
 ```
 
 Kortkommandon: ⌘F sök i lagen, ⌘G / ⇧⌘G nästa/föregående träff, ⌘+ / ⌘− / ⌘0 textstorlek,
-⌘[ tillbaka, ⌥⌘1–3 byt lag.
+⌘[ tillbaka, ⌥⌘1–9 de nio första lagarna.
 
 ## Gällande lydelse och uppdatering
 

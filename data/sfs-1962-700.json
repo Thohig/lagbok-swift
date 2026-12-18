@@ -39,7 +39,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1994:458",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -59,7 +60,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1994:458",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -78,7 +80,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -87,7 +90,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -106,7 +110,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1988:942",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -126,7 +131,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -135,7 +141,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -157,7 +164,8 @@
          "giltigFrån": null,
          "giltigTill": "2031-09-10",
          "ändradGenom": "2026:1528",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -166,7 +174,8 @@
          "giltigFrån": "2031-09-10",
          "giltigTill": null,
          "ändradGenom": "2026:1555",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -194,7 +203,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:118",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -219,14 +229,16 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "text": "Behörighetens omfattning",
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "1",
@@ -242,7 +254,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:1014",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -255,7 +268,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "2",
@@ -275,7 +289,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:1014",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -288,14 +303,16 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "text": "Allmänna grunder för behörighet",
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "3",
@@ -315,7 +332,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:667",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -328,7 +346,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "4",
@@ -353,7 +372,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:667",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -366,7 +386,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "5",
@@ -391,7 +412,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:950",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -404,7 +426,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "6",
@@ -417,7 +440,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:1014",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -430,7 +454,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "7",
@@ -452,7 +477,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:1014",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -478,7 +504,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:1014",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -491,14 +518,16 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "text": "Utländsk dom som hinder för svensk domstols behörighet",
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "9",
@@ -517,7 +546,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:1014",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -530,7 +560,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "10",
@@ -543,7 +574,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:1014",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -556,7 +588,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "11",
@@ -570,7 +603,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:1014",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -583,14 +617,16 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "text": "Folkrättsliga begränsningar",
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "12",
@@ -603,7 +639,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:1014",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -616,7 +653,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "13",
@@ -630,7 +668,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:1014",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -668,7 +707,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2019:805",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -689,7 +729,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -710,7 +751,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -740,7 +782,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1998:393",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -762,7 +805,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -787,7 +831,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -811,7 +856,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2001:348",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -832,7 +878,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -853,7 +900,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1991:679",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -874,7 +922,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:332",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -894,7 +943,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2003:408",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -926,7 +976,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2009:396",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -954,7 +1005,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2018:601",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -977,7 +1029,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2018:601",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -999,7 +1052,8 @@
          "giltigFrån": "2027-01-01",
          "giltigTill": null,
          "ändradGenom": "2026:1976",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1021,7 +1075,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2002:436",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1049,7 +1104,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:852",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1074,7 +1130,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2023:257",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1100,7 +1157,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:852",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1141,7 +1199,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:852",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1164,7 +1223,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:950",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1187,7 +1247,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:950",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1212,7 +1273,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:852",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1231,7 +1293,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:962",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1252,7 +1315,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:962",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1276,7 +1340,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2023:257",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1303,7 +1368,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:661",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1328,7 +1394,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:366",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1349,7 +1416,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2016:485",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1377,7 +1445,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:1136",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1397,7 +1466,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1418,7 +1488,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:1136",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1441,7 +1512,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:225",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1464,7 +1536,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:852",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1483,7 +1556,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2012:280",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1504,7 +1578,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1525,7 +1600,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1975:239",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1546,7 +1622,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:366",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1566,7 +1643,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1588,7 +1666,8 @@
          "giltigFrån": null,
          "giltigTill": "2027-01-01",
          "ändradGenom": "2026:950",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -1597,7 +1676,8 @@
          "giltigFrån": "2027-01-01",
          "giltigTill": null,
          "ändradGenom": "2026:1976",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1616,7 +1696,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:661",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1648,7 +1729,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1670,7 +1752,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:1136",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1691,7 +1774,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1712,7 +1796,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1736,7 +1821,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2018:540",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1772,7 +1858,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1795,7 +1882,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2018:618",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1818,7 +1906,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1043",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1841,7 +1930,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2018:618",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1869,7 +1959,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1891,7 +1982,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2018:618",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1914,7 +2006,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:586",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1938,7 +2031,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1043",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1962,7 +2056,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1043",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -1986,7 +2081,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:586",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2010,7 +2106,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1043",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2033,7 +2130,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2053,7 +2151,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:586",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2076,7 +2175,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:586",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2098,7 +2198,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2018:618",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2118,7 +2219,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1043",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2138,7 +2240,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:586",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2170,7 +2273,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1994:1119",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2201,7 +2305,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2006:274",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2220,7 +2325,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2245,7 +2351,8 @@
          "giltigFrån": null,
          "giltigTill": "2027-01-01",
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -2258,7 +2365,8 @@
          "giltigFrån": "2027-01-01",
          "giltigTill": null,
          "ändradGenom": "2026:1604",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2279,7 +2387,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2006:274",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2298,7 +2407,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1973:648",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2329,7 +2439,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2350,7 +2461,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2381,7 +2493,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2403,7 +2516,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:35",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2431,7 +2545,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2023:257",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2456,7 +2571,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:332",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2478,7 +2594,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2500,7 +2617,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2522,7 +2640,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2544,7 +2663,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2575,7 +2695,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2594,7 +2715,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:35",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2618,7 +2740,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:35",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2650,7 +2773,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:123",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2672,7 +2796,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2699,7 +2824,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2720,7 +2846,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2761,7 +2888,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2783,7 +2911,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:1110",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2806,7 +2935,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2023:257",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2831,7 +2961,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2859,7 +2990,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2882,7 +3014,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2908,7 +3041,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:638",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2938,7 +3072,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1970:414",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2961,7 +3096,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -2983,7 +3119,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3005,7 +3142,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:1269",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3025,7 +3163,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:443",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3056,7 +3195,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3077,7 +3217,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3099,7 +3240,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3121,7 +3263,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3145,7 +3288,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3168,7 +3312,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3189,7 +3334,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3210,7 +3356,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3231,7 +3378,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3250,7 +3398,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2012:301",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3271,7 +3420,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3293,7 +3443,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3315,7 +3466,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3336,7 +3488,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2016:508",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3357,7 +3510,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3390,7 +3544,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3415,7 +3570,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3436,7 +3592,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2005:242",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3458,7 +3615,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:965",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3479,7 +3637,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2005:242",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3500,7 +3659,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2016:508",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3520,7 +3680,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:43",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3540,7 +3701,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:216",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3571,7 +3733,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3592,7 +3755,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3613,7 +3777,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3633,7 +3798,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3654,7 +3820,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3675,7 +3842,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2016:508",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3694,7 +3862,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3726,7 +3895,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1993:207",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3748,7 +3918,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2009:396",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3771,7 +3942,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2023:257",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3793,7 +3965,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3815,7 +3988,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2009:396",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3845,7 +4019,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2018:165",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3872,7 +4047,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2009:396",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3896,7 +4072,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2019:1162",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3922,7 +4099,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1990:416",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3944,7 +4122,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2009:396",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3966,7 +4145,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -3996,7 +4176,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1998:809",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4017,7 +4198,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4036,7 +4218,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1998:809",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4055,7 +4238,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2023:257",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4090,7 +4274,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:425",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4112,7 +4297,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:425",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4134,7 +4320,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4157,7 +4344,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:425",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4178,7 +4366,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:425",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4201,7 +4390,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:425",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4224,7 +4414,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2016:348",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4247,7 +4438,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:425",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4269,7 +4461,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:425",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4290,7 +4483,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:425",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4311,7 +4505,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:425",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4332,7 +4527,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:425",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4351,7 +4547,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2016:508",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4386,7 +4583,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4409,7 +4607,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4430,7 +4629,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4452,7 +4652,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4472,7 +4673,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1975:1292",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4495,7 +4697,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2009:1281",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4519,7 +4722,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4543,7 +4747,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:792",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4568,7 +4773,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:792",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4592,7 +4798,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4613,7 +4820,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4634,7 +4842,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:425",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4658,7 +4867,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:425",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4682,7 +4892,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:425",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4705,7 +4916,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:425",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4726,7 +4938,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2013:425",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4745,7 +4958,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4777,7 +4991,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4798,7 +5013,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4817,7 +5033,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4839,7 +5056,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2009:1281",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4863,7 +5081,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4885,7 +5104,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4908,7 +5128,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2009:396",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4941,7 +5162,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:340",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4966,7 +5188,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2018:540",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -4988,7 +5211,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:607",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5021,7 +5245,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2020:173",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5045,7 +5270,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2010:399",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5064,7 +5290,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2010:1881",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5087,7 +5314,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2023:839",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5108,7 +5336,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1970:225",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5129,7 +5358,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1998:1444",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5154,7 +5384,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:116",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5196,7 +5427,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2014:615",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5218,7 +5450,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1991:240",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5239,7 +5472,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:607",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5292,7 +5526,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:579",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5320,7 +5555,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:579",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5342,7 +5578,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:579",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5363,7 +5600,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:579",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5390,7 +5628,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:579",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5409,7 +5648,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:579",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5439,7 +5679,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2012:301",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5461,7 +5702,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5487,7 +5729,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:792",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5515,7 +5758,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:792",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5546,7 +5790,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:924",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5575,7 +5820,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:924",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5598,7 +5844,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1981:827",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5629,7 +5876,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1999:792",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5650,7 +5898,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:924",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5690,7 +5939,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2009:396",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5711,7 +5961,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1974:565",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5730,7 +5981,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5751,7 +6003,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5772,7 +6025,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5791,7 +6045,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5812,7 +6067,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2016:508",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5831,7 +6087,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1974:565",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5863,7 +6120,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2009:396",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5884,7 +6142,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5905,7 +6164,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2009:396",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5927,7 +6187,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1976:509",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5949,7 +6210,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1519",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5971,7 +6233,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2009:396",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -5994,7 +6257,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1519",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6016,7 +6280,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1519",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6039,7 +6304,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1519",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6061,7 +6327,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1519",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6083,7 +6350,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1519",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6104,7 +6372,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1519",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6126,7 +6395,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1519",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6146,7 +6416,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1519",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6168,7 +6439,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1519",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6189,7 +6461,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1970:225",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6208,7 +6481,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2020:16",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6229,7 +6503,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1519",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6251,7 +6526,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1519",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6270,7 +6546,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1519",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6290,7 +6567,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2014:383",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6326,7 +6604,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1420",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6353,7 +6632,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1420",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6377,7 +6657,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6399,7 +6680,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2019:839",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6428,7 +6710,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2019:839",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6550,7 +6833,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6569,7 +6853,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6593,7 +6878,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2010:308",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6615,7 +6901,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6634,7 +6921,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6655,7 +6943,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6679,7 +6968,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:924",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6702,7 +6992,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6723,7 +7014,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6744,7 +7036,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6765,7 +7058,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6786,7 +7080,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6807,7 +7102,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6829,7 +7125,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6851,7 +7148,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:924",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6870,7 +7168,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6960,7 +7259,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -6981,7 +7281,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7011,7 +7312,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7032,7 +7334,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7052,7 +7355,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7088,7 +7392,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:1014",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7112,7 +7417,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:1014",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7134,7 +7440,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2021:1015",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7156,7 +7463,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2016:508",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -7167,7 +7475,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2016:509",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7195,7 +7504,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7215,7 +7525,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7234,7 +7545,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1986:645",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7339,7 +7651,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:93",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7366,7 +7679,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:94",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7385,7 +7699,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:94",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7407,7 +7722,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:94",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7430,7 +7746,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:94",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7454,7 +7771,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2016:508",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7473,7 +7791,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:94",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7508,7 +7827,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1994:458",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7532,7 +7852,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:1063",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7551,7 +7872,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1994:458",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7571,7 +7893,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1994:458",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7590,7 +7913,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:712",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7609,7 +7933,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:1063",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7628,7 +7953,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1994:458",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7647,7 +7973,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1994:458",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7666,7 +7993,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1994:458",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7704,7 +8032,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1993:201",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7725,7 +8054,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2006:574",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7744,7 +8074,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2006:574",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7764,7 +8095,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1991:240",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7785,7 +8117,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1991:240",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7806,7 +8139,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2006:574",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7825,7 +8159,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1991:240",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7845,7 +8180,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2025:1414",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -7856,7 +8192,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7875,7 +8212,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1991:240",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7900,7 +8238,8 @@
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "1",
@@ -7915,7 +8254,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -7924,7 +8264,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7946,7 +8287,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7965,7 +8307,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -7974,7 +8317,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -7995,7 +8339,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8014,7 +8359,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8027,7 +8373,8 @@
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "4",
@@ -8040,7 +8387,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2018:1253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -8051,7 +8399,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8070,7 +8419,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8091,7 +8441,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8110,7 +8461,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8129,7 +8481,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8142,7 +8495,8 @@
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "5",
@@ -8156,7 +8510,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2025:1054",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -8166,7 +8521,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8179,7 +8535,8 @@
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "6",
@@ -8197,7 +8554,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2025:1414",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -8211,7 +8569,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2025:1415",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -8225,7 +8584,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2025:1416",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -8240,7 +8600,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8265,7 +8626,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:516",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8286,7 +8648,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:1414",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8310,7 +8673,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2025:1414",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -8324,7 +8688,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8343,7 +8708,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2018:1253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8356,7 +8722,8 @@
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "10",
@@ -8370,7 +8737,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:1414",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8390,7 +8758,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2019:464",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8411,7 +8780,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:1414",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8431,7 +8801,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2019:464",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8451,7 +8822,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2019:464",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8470,7 +8842,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2019:464",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8490,7 +8863,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2019:464",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8522,7 +8896,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:924",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8542,7 +8917,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:924",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8562,7 +8938,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2019:464",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8583,7 +8960,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2019:464",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8602,7 +8980,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2019:464",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8615,7 +8994,8 @@
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "21",
@@ -8628,7 +9008,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:1414",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8649,7 +9030,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:930",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8668,7 +9050,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:1414",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8698,7 +9081,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2026:516",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -8709,7 +9093,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8740,7 +9125,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1988:942",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8759,7 +9145,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1991:240",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8780,7 +9167,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1998:604",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8800,7 +9188,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8820,7 +9209,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2005:967",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8841,7 +9231,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1987:761",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8865,7 +9256,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2016:491",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8884,7 +9276,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8909,7 +9302,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "1",
@@ -8922,7 +9316,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8941,7 +9336,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8962,7 +9358,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -8975,7 +9372,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "4",
@@ -8989,7 +9387,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9009,7 +9408,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9030,7 +9430,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9054,7 +9455,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9073,7 +9475,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9096,7 +9499,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9127,7 +9531,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1988:942",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9146,7 +9551,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1991:240",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9167,7 +9573,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:249",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9188,7 +9595,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:924",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9207,7 +9615,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1983:240",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9228,7 +9637,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:249",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9247,7 +9657,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:249",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9267,7 +9678,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:249",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9297,7 +9709,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2019:464",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9316,7 +9729,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2019:464",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9336,7 +9750,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:249",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9356,7 +9771,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:249",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9376,7 +9792,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2020:373",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9395,7 +9812,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9418,7 +9836,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:930",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9443,7 +9862,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "1",
@@ -9461,7 +9881,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9474,7 +9895,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "2",
@@ -9487,7 +9909,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9506,7 +9929,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9527,7 +9951,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9540,14 +9965,16 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "text": "Utgångspunkter för straffmätningen",
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "5",
@@ -9560,7 +9987,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9573,7 +10001,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "6",
@@ -9587,7 +10016,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9617,7 +10047,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9642,7 +10073,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9667,7 +10099,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9686,7 +10119,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9699,7 +10133,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "11",
@@ -9719,7 +10154,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9743,7 +10179,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9764,7 +10201,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9784,7 +10222,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9797,7 +10236,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "15",
@@ -9810,7 +10250,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9832,7 +10273,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9854,7 +10296,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9867,7 +10310,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "18",
@@ -9880,7 +10324,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9900,7 +10345,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9919,7 +10365,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9940,7 +10387,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9953,7 +10401,8 @@
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "22",
@@ -9966,7 +10415,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -9998,7 +10448,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2010:370",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10028,7 +10479,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10053,7 +10505,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1318",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10078,7 +10531,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2010:370",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10101,7 +10555,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:924",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10129,7 +10584,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:1016",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10150,7 +10606,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:792",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10169,7 +10626,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:792",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10189,7 +10647,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1528",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10224,7 +10683,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10243,7 +10703,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1988:942",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10264,7 +10725,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2016:491",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10284,7 +10746,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:792",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10303,7 +10766,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:516",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10328,7 +10792,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10348,7 +10813,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1998:604",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10367,7 +10833,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2017:442",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10391,7 +10858,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1998:604",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10410,7 +10878,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1988:942",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10429,7 +10898,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1988:942",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10449,14 +10919,16 @@
        "giltigFrån": null,
        "giltigTill": "regeringen bestämmer",
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "text": "Om påföljder för lagöverträdare med en allvarlig psykisk störning",
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       }
      ],
      "giltigFrån": null,
@@ -10494,7 +10966,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2001:457",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10515,7 +10988,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "1991:1138",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -10526,7 +11000,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10551,7 +11026,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": true,
@@ -10570,7 +11046,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10589,7 +11066,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10609,14 +11087,16 @@
        "giltigFrån": null,
        "giltigTill": "regeringen bestämmer",
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "text": "Om påföljder för unga lagöverträdare",
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       }
      ],
      "giltigFrån": null,
@@ -10637,7 +11117,8 @@
          "giltigFrån": null,
          "giltigTill": "2027-01-01",
          "ändradGenom": "2026:1528",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -10648,7 +11129,8 @@
          "giltigFrån": "2027-01-01",
          "giltigTill": "2027-01-02",
          "ändradGenom": "2026:1605",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -10659,7 +11141,8 @@
          "giltigFrån": "2027-01-02",
          "giltigTill": null,
          "ändradGenom": "2026:1640",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10680,7 +11163,8 @@
          "giltigFrån": null,
          "giltigTill": "2027-01-01",
          "ändradGenom": "2026:1528",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -10691,7 +11175,8 @@
          "giltigFrån": "2027-01-01",
          "giltigTill": "2027-01-02",
          "ändradGenom": "2026:1605",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -10703,7 +11188,8 @@
          "giltigFrån": "2027-01-02",
          "giltigTill": null,
          "ändradGenom": "2026:1640",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10722,7 +11208,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1528",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10743,7 +11230,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:1103",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10766,7 +11254,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:1528",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10785,7 +11274,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10807,7 +11297,8 @@
          "giltigFrån": null,
          "giltigTill": "2027-01-02",
          "ändradGenom": "2026:1528",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -10819,7 +11310,8 @@
          "giltigFrån": "2027-01-02",
          "giltigTill": null,
          "ändradGenom": "2026:1640",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10839,7 +11331,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": true,
@@ -10878,7 +11371,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10898,7 +11392,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10918,7 +11413,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10939,7 +11435,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10958,7 +11455,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -10977,7 +11475,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11000,7 +11499,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11021,7 +11521,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11042,7 +11543,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11063,7 +11565,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11082,7 +11585,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11101,7 +11605,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11135,7 +11640,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2026:516",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -11147,7 +11653,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11160,14 +11667,16 @@
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "text": "Ny påföljd för ett nyupptäckt brott",
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "2",
@@ -11180,7 +11689,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2016:491",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11193,7 +11703,8 @@
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "3",
@@ -11207,7 +11718,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2026:516",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -11217,7 +11729,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11230,7 +11743,8 @@
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "4",
@@ -11245,7 +11759,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2019:464",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -11255,7 +11770,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11268,7 +11784,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "4 a",
@@ -11285,7 +11802,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11304,7 +11822,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11323,7 +11842,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11336,7 +11856,8 @@
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "5",
@@ -11356,7 +11877,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11369,7 +11891,8 @@
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "6",
@@ -11383,7 +11906,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2026:516",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -11393,7 +11917,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11412,7 +11937,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2016:491",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11432,7 +11958,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11445,7 +11972,8 @@
        "giltigFrån": "regeringen bestämmer",
        "giltigTill": null,
        "gällande": false,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "9",
@@ -11462,7 +11990,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11483,7 +12012,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11504,7 +12034,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11592,7 +12123,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "1",
@@ -11606,7 +12138,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:151",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11619,7 +12152,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "2",
@@ -11638,7 +12172,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:151",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11657,7 +12192,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:151",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11670,7 +12206,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "4",
@@ -11686,7 +12223,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:151",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11699,7 +12237,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "5",
@@ -11713,7 +12252,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:151",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11749,7 +12289,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:962",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11762,7 +12303,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "7",
@@ -11777,7 +12319,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": null,
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -11788,7 +12331,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11817,7 +12361,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:151",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11830,7 +12375,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "10",
@@ -11850,7 +12396,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2025:962",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11875,7 +12422,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "1",
@@ -11888,7 +12436,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11907,7 +12456,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11920,14 +12470,16 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "text": "Förverkande av brottsvinster och kostnadsersättning",
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "3",
@@ -11940,7 +12492,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11961,7 +12514,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -11974,7 +12528,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "5",
@@ -11988,7 +12543,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12015,7 +12571,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12034,7 +12591,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12047,7 +12605,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "8",
@@ -12060,7 +12619,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12073,7 +12633,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "9",
@@ -12087,7 +12648,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12112,7 +12674,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12131,7 +12694,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12144,7 +12708,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "12",
@@ -12160,7 +12725,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12173,7 +12739,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "13",
@@ -12186,7 +12753,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12206,7 +12774,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12227,7 +12796,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12246,7 +12816,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12259,7 +12830,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "17",
@@ -12273,7 +12845,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12286,7 +12859,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "18",
@@ -12299,7 +12873,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12312,7 +12887,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "19",
@@ -12326,7 +12902,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12345,7 +12922,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12358,7 +12936,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "21",
@@ -12372,7 +12951,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12391,7 +12971,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12404,7 +12985,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "23",
@@ -12427,7 +13009,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12448,7 +13031,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12469,7 +13053,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12494,7 +13079,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12516,7 +13102,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12529,7 +13116,8 @@
        "giltigFrån": null,
        "giltigTill": null,
        "gällande": true,
-       "typ": "rubrik"
+       "typ": "rubrik",
+       "id": null
       },
       {
        "nummer": "28",
@@ -12542,7 +13130,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12561,7 +13150,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12584,7 +13174,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12603,7 +13194,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2024:783",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12636,7 +13228,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1983:240",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12659,7 +13252,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2022:632",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12679,7 +13273,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2010:612",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12708,7 +13303,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2010:612",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12727,7 +13323,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2010:612",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12746,7 +13343,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2025:1414",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -12755,7 +13353,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12783,7 +13382,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "1996:1623",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12802,7 +13402,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:249",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12822,7 +13423,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2025:1414",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -12832,7 +13434,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12865,7 +13468,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2026:516",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12884,7 +13488,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2006:891",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12904,7 +13509,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2018:1253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12925,7 +13531,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2021:249",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -12936,7 +13543,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12957,7 +13565,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12978,7 +13587,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -12998,7 +13608,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2016:491",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13017,7 +13628,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "1981:211",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -13026,7 +13638,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13046,7 +13659,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -13056,7 +13670,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13085,7 +13700,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2022:930",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -13095,7 +13711,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13117,7 +13734,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2026:253",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13136,7 +13754,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2022:930",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -13145,7 +13764,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13164,7 +13784,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2019:464",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13192,7 +13813,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2019:464",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -13201,7 +13823,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13220,7 +13843,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2005:967",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13240,7 +13864,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2021:249",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13260,7 +13885,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2005:967",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13279,7 +13905,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2005:967",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13298,7 +13925,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2005:967",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13317,7 +13945,8 @@
          "giltigFrån": null,
          "giltigTill": null,
          "ändradGenom": "2009:776",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13336,7 +13965,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2021:249",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -13345,7 +13975,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13364,7 +13995,8 @@
          "giltigFrån": null,
          "giltigTill": "regeringen bestämmer",
          "ändradGenom": "2026:1528",
-         "gällande": true
+         "gällande": true,
+         "ändradForm": null
         },
         {
          "stycken": [
@@ -13373,7 +14005,8 @@
          "giltigFrån": "regeringen bestämmer",
          "giltigTill": null,
          "ändradGenom": "2026:1654",
-         "gällande": false
+         "gällande": false,
+         "ändradForm": null
         }
        ],
        "upphävd": false,
@@ -13828,5 +14461,9 @@
    ]
   }
  ],
- "gällandeDatum": "2026-12-18"
+ "gällandeDatum": "2026-12-18",
+ "bilaga": [],
+ "omtryckDatum": null,
+ "upphävd": null,
+ "upphävdGenom": null
 }

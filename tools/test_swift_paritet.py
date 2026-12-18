@@ -22,8 +22,9 @@ def test_swift_tolkaren_ger_samma_utdata(tmp_path):
                    check=True, capture_output=True, timeout=120)
     poster = []
     for dok_id, kortnamn in lagbok.LAGAR.items():
-        text, _ = lagbok.hämta(dok_id)
+        text, meta = lagbok.hämta(dok_id)
         lag = lagbok.tolka(dok_id, text, kortnamn, DATUM)
+        lag.upphävd, lag.upphävdGenom = lagbok.upphävande(meta)
         assert (swift_ut / f"{dok_id}.html").read_text(encoding="utf-8") == lagbok.till_html(lag), dok_id
         poster.append(lagbok.index_post(lag))
     swift_index = json.loads((swift_ut / "index.json").read_text(encoding="utf-8"))

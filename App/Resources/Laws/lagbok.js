@@ -175,6 +175,9 @@
 
   function text(a, b) {
     if (!a) return "";
+    if (!a.kap && !b.kap) { // lag utan kapitel
+      return a === b ? a.p + " §" : a.p + "–" + b.p + " §§";
+    }
     if (a === b) return a.kap + " kap. " + a.p + " §";
     if (a.kap === b.kap) return a.kap + " kap. " + a.p + "–" + b.p + " §§";
     return a.kap + " kap. " + a.p + " § – " + b.kap + " kap. " + b.p + " §";

@@ -10,6 +10,8 @@
   --rule-strong: #1e1e1c;
   --link-line: #a89c80;
   --mark: rgba(160, 130, 60, 0.16);
+  --accent: var(--ink);       /* paragrafnummer och kapitelnummer */
+  --rubrik-font: inherit;     /* lagens titel, avdelnings- och kapitelrubriker */
   --base-size: 17px;
   --head-h: 2.4rem;
   color-scheme: light dark;
@@ -26,6 +28,33 @@
     --link-line: #6f6655;
     --mark: rgba(230, 200, 130, 0.14);
   }
+}
+
+/* Färgschemat Oxblod: mörkrött band med guldtryck. Gäller i både ljust och mörkt läge. */
+html[data-tema="oxblod"] {
+  --ink: #eedfc8;
+  --muted: #a88d7c;
+  --paper: #2a1515;
+  --rule: #4f2a24;
+  --rule-strong: #a88d7c;
+  --link-line: #7a5440;
+  --mark: rgba(207, 164, 86, 0.2);
+  --accent: #cfa456;
+  --rubrik-font: "Big Caslon", "Baskerville", Georgia, serif;
+  color-scheme: dark;
+}
+
+/* Färgschemat Koppar: nästan svart papper med kopparröda detaljer. */
+html[data-tema="koppar"] {
+  --ink: #e6dfd3;
+  --muted: #948b80;
+  --paper: #171615;
+  --rule: #36312c;
+  --rule-strong: #948b80;
+  --link-line: #6d5444;
+  --mark: rgba(196, 122, 72, 0.2);
+  --accent: #c47a48;
+  color-scheme: dark;
 }
 
 html {
@@ -123,6 +152,9 @@ a.extern { text-decoration-style: dotted; text-decoration-thickness: 1px; }
 }
 
 /* --- Avdelningar och kapitel ----------------------------------------- */
+
+h1, .avdrubrik, .kaprubrik, .bilagerubrik, h2.bilaga-rubrik { font-family: var(--rubrik-font); }
+.kapnr, .pnr { color: var(--accent); }
 
 .avdrubrik {
   margin: 3.5em 0 0;
@@ -280,6 +312,36 @@ details.kapitelinnehall > summary {
   font-feature-settings: "lnum";
 }
 .overgangspost p { font-size: 0.92rem; }
+
+/* --- Lagar utan kapitel och bilagor ----------------------------------- */
+
+.kapitel.lagtext { margin-top: 2em; }
+p.omtryck { font-style: italic; }
+
+.bilaga { margin-top: 4em; }
+.bilagerubrik,
+h2.bilaga-rubrik {
+  text-align: center;
+  font-weight: normal;
+  font-size: 1.05rem;
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  margin: 2.6em 0 1em;
+}
+.bilaga > .meta { text-align: center; }
+h3.bilaga-rubrik { margin-top: 2.2em; }
+.bilaga > p { text-align: justify; }
+.artikel {
+  margin: 0 0 1.1em;
+  text-align: justify;
+}
+.artrubrik {
+  margin: 1.4em 0 0.4em;
+  font-size: 1rem;
+  font-weight: normal;
+}
+.artrubrik .pnr { float: none; margin-right: 0.5em; }
+.arttitel { font-style: italic; }
 
 /* --- Markering vid hopp ----------------------------------------------- */
 

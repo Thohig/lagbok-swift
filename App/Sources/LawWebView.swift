@@ -11,6 +11,8 @@ struct LawWebView: NSViewRepresentable {
     let scrollRequest: ScrollRequest?
     let findRequest: FindRequest?
     let fontSize: Double
+    /// Färgschema, sätts som data-tema på sidan ("klassisk", "oxblod", "koppar").
+    let tema: String
     let onLagbokLink: (URL) -> Void
     let onInternalAnchor: (String) -> Void
     let onFindResult: (Bool) -> Void
@@ -43,10 +45,11 @@ struct LawWebView: NSViewRepresentable {
         private var handledScrollToken: UUID?
         private var handledFindToken: UUID?
         private var appliedFontSize: Double?
+        private var appliedTema: String?
 
         func update(_ webView: WKWebView, with view: LawWebView) {
             parent = view
-            installFontScript(in: webView, size: view.fontSize)
+            installFontScript(in: webView, size: view.fontSize, tema: view.tema)
 
             if loadedLawID != view.law.id || loadedVersion != view.contentVersion {
                 load(view.law, in: webView, request: view.scrollRequest)
@@ -57,6 +60,11 @@ struct LawWebView: NSViewRepresentable {
                 } else {
                     pendingAnchor = request.anchor
                 }
+            }
+
+            if isLoaded, appliedTema != view.tema {
+                appliedTema = view.tema
+                webView.evaluateJavaScript("document.documentElement.dataset.tema = '\(view.tema)'")
             }
 
             if isLoaded, appliedFontSize != view.fontSize {
@@ -84,18 +92,20 @@ struct LawWebView: NSViewRepresentable {
 
         // MARK: Textstorlek
 
-        private var installedScriptSize: Double?
+        private var installedScriptKey: String?
 
         /// Sätter textstorleken redan innan sidan ritas, så att den inte hoppar vid laddning.
-        private func installFontScript(in webView: WKWebView, size: Double) {
-            guard installedScriptSize != size else { return }
-            installedScriptSize = size
+        private func installFontScript(in webView: WKWebView, size: Double, tema: String) {
+            let key = "\(size)|\(tema)"
+            guard installedScriptKey != key else { return }
+            installedScriptKey = key
             let controller = webView.configuration.userContentController
             controller.removeAllUserScripts()
             // Dagens datum skickas med så att lagbok.js och kapitellistan alltid är överens
             // (och så att ett simulerat datum, se Validity.today, gäller även lagtexten).
             let source = """
             document.documentElement.style.setProperty('--base-size', '\(Int(size))px');
+            document.documentElement.dataset.tema = '\(tema)';
             window.lagbokIdag = '\(Validity.today())';
             """
             controller.addUserScript(WKUserScript(source: source, injectionTime: .atDocumentStart, forMainFrameOnly: true))
@@ -156,6 +166,7 @@ struct LawWebView: NSViewRepresentable {
         func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
             isLoaded = true
             guard let parent else { return }
+            appliedTema = parent.tema // satt av användarskriptet redan vid laddning
             applyFontSize(parent.fontSize, in: webView)
             scroll(webView, to: pendingAnchor)
             pendingAnchor = nil

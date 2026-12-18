@@ -1,0 +1,1420 @@
+{
+ "id": "sfs-1994-1219",
+ "titel": "Lag (1994:1219) om den europeiska konventionen angående skydd för de mänskliga rättigheterna och de grundläggande friheterna",
+ "kortnamn": "Europakonventionen",
+ "sfsNr": "1994:1219",
+ "metadata": {
+  "sfsNr": "1994:1219",
+  "departement": "Justitiedepartementet L6",
+  "utfärdad": "1994-05-05",
+  "omtryck": "SFS 1998:712",
+  "ändrad": "t.o.m. SFS 2025:93",
+  "källa": "Regeringskansliet / Lagrummet",
+  "ändradTom": "2025:93"
+ },
+ "avdelningar": [
+  {
+   "nummer": null,
+   "rubrik": null,
+   "id": null,
+   "kapitel": [
+    {
+     "nummer": "",
+     "id": "lagtext",
+     "rubrik": "",
+     "rubrikLydelser": [],
+     "giltigFrån": null,
+     "giltigTill": null,
+     "ändradGenom": null,
+     "gällande": true,
+     "innehåll": [
+      {
+       "nummer": "1",
+       "id": "lagtext-p1",
+       "lydelser": [
+        {
+         "stycken": [
+          "Som lag här i landet ska gälla den europeiska konventionen den 4 november 1950 angående skydd för de mänskliga rättigheterna och de grundläggande friheterna",
+          "- med de ändringar som gjorts genom ändringsprotokollen nr 11, 14 och 15 till konventionen, och",
+          "- med de tillägg som gjorts genom tilläggsprotokollen nr 1, 4, 6, 7, 13 och 16 till konventionen.",
+          "Konventionens och tilläggsprotokollens engelska och franska originaltexter, efter de ändringar och tillägg som nämns i första stycket, finns tillsammans med en svensk översättning intagna som en bilaga till denna lag."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2024:1077",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "övergångsbestämmelser": [
+  {
+   "sfs": "1998:712",
+   "stycken": [
+    "1. Denna lag träder i kraft den 1 november 1998.",
+    "2. I fråga om klagomål som har tagits upp till prövning av den europeiska kommissionen för de mänskliga rättigheterna före ikraftträdandet tillämpas äldre föreskrifter till och med den 31 oktober 1999 enligt artikel 5 i tilläggsprotokoll nr 11."
+   ]
+  }
+ ],
+ "gällandeDatum": "2026-12-18",
+ "bilaga": [
+  {
+   "typ": "rubrik",
+   "nivå": 2,
+   "id": "konventionen",
+   "text": "Europeiska konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna"
+  },
+  {
+   "typ": "text",
+   "text": "Undertecknade regeringar, som är medlemmar av Europarådet,"
+  },
+  {
+   "typ": "text",
+   "text": "som beaktar den allmänna förklaring om de mänskliga rättigheterna som antagits av Förenta nationernas generalförsamling den 10 december 1948,"
+  },
+  {
+   "typ": "text",
+   "text": "som beaktar att denna förklaring syftar till att trygga ett universellt och verksamt erkännande och iakttagande av de rättigheter som där angetts,"
+  },
+  {
+   "typ": "text",
+   "text": "som beaktar att Europarådets syfte är att uppnå en fastare enhet mellan dess medlemmar och att ett av medlen att fullfölja detta syfte är att bevara och utveckla de mänskliga rättigheterna och de grundläggande friheterna,"
+  },
+  {
+   "typ": "text",
+   "text": "som bekräftar sin djupa tro på de grundläggande friheterna som utgör själva grundvalen för rättvisa och fred i världen och som bäst bevaras, å ena sidan, genom verklig politisk demokrati samt, å den andra, genom en gemensam grundsyn på och respekt för de mänskliga rättigheterna, på vilka de förlitar sig,"
+  },
+  {
+   "typ": "text",
+   "text": "samt såsom regeringar i europeiska stater vilka besjälas av samma anda och äger ett gemensamt arv i sina politiska traditioner, sina ideal, sin frihet och sin grundläggande rättsuppfattning och är beslutna att vidta de första åtgärderna ägnade att åstadkomma en kollektiv garanti för vissa av de rättigheter som angetts i den allmänna förklaringen,"
+  },
+  {
+   "typ": "text",
+   "text": "som bekräftar att de höga fördragsslutande parterna, i enlighet med subsidiaritetsprincipen, bär det primära ansvaret för att säkerställa skyddet av de rättigheter och friheter som anges i denna konvention och protokollen till denna, och då har en bedömningsmarginal som är underställd den prövningsrätt som tillkommer Europeiska domstolen för de mänskliga rättigheterna upprättad genom denna konvention,"
+  },
+  {
+   "typ": "text",
+   "text": "har kommit överens om följande."
+  },
+  {
+   "typ": "artikel",
+   "nummer": "1",
+   "id": "art1",
+   "titel": "Skyldighet att respektera de mänskliga rättigheterna",
+   "stycken": [
+    "De höga fördragsslutande parterna skall garantera var och en, som befinner sig under deras jurisdiktion, de fri- och rättigheter som anges i avdelning I i denna konvention."
+   ]
+  },
+  {
+   "typ": "rubrik",
+   "nivå": 3,
+   "id": "avdI",
+   "text": "Avdelning I – Rättigheter och friheter"
+  },
+  {
+   "typ": "artikel",
+   "nummer": "2",
+   "id": "art2",
+   "titel": "Rätt till livet",
+   "stycken": [
+    "1. Envars rätt till livet skall skyddas genom lag. Ingen skall avsiktligen berövas livet utom för att verkställa domstols dom i de fall då han dömts för brott som enligt lag är belagt med sådant straff.",
+    "2. Ingen skall anses ha berövats livet i strid med denna artikel, när detta är en följd av våld som var absolut nödvändigt",
+    "a) för att försvara någon mot olaglig våldsgärning,",
+    "b) för att verkställa en laglig arrestering eller för att hindra någon som lagligen är berövad friheten att undkomma,",
+    "c) för att i laglig ordning stävja upplopp eller uppror."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "3",
+   "id": "art3",
+   "titel": "Förbud mot tortyr",
+   "stycken": [
+    "Ingen får utsättas för tortyr eller omänsklig eller förnedrande behandling eller bestraffning."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "4",
+   "id": "art4",
+   "titel": "Förbud mot slaveri och tvångsarbete",
+   "stycken": [
+    "1. Ingen får hållas i slaveri eller träldom.",
+    "2. Ingen får tvingas att utföra tvångsarbete eller annat påtvingat arbete.",
+    "3. Med \"tvångsarbete eller annat påtvingat arbete\" enligt denna artikel förstås inte",
+    "a) arbete som vanligtvis utkrävs av den som är frihetsberövad i enlighet med bestämmelserna i artikel 5 i denna konvention eller som är villkorligt frigiven från sådant frihetsberövande,",
+    "b) tjänstgöring av militär art eller, i länder där samvetsbetänkligheter mot sådan tjänstgöring beaktas, tjänstgöring som i dessa fall utkrävs i stället för militär värnpliktstjänstgöring,",
+    "c) tjänstgöring som utkrävs när nödläge eller olycka hotar samhällets existens eller välfärd,",
+    "d) arbete eller tjänstgöring som ingår i de normala medborgerliga skyldigheterna."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "5",
+   "id": "art5",
+   "titel": "Rätt till frihet och säkerhet",
+   "stycken": [
+    "1. Var och en har rätt till frihet och personlig säkerhet. Ingen får berövas friheten utom i följande fall och i den ordning som lagen föreskriver",
+    "a) när någon är lagligen berövad friheten efter fällande dom av behörig domstol,",
+    "b) när någon är lagligen arresterad eller på annat sätt berövad friheten, antingen därför att han underlåtit att uppfylla en domstols lagligen meddelade föreläggande eller i syfte att säkerställa ett fullgörande av någon i lag föreskriven skyldighet,",
+    "c) när någon är lagligen arresterad eller på annat sätt berövad friheten för att ställas inför behörig rättslig myndighet såsom skäligen misstänkt för att ha begått ett brott, eller när det skäligen anses nödvändigt att hindra honom från att begå ett brott eller att undkomma efter att ha gjort detta,",
+    "d) när en underårig genom ett lagligen meddelat beslut är berövad friheten för att undergå skyddsuppfostran eller för att inställas inför behörig rättslig myndighet,",
+    "e) när någon är lagligen berövad friheten för att förhindra spridning av smittosam sjukdom eller därför att han är psykiskt sjuk, alkoholmissbrukare, missbrukare av droger eller lösdrivare,",
+    "f) när någon är lagligen arresterad eller på annat sätt berövad friheten för att förhindra att han obehörigen reser in i landet eller som ett led i ett förfarande som rör hans utvisning eller utlämning.",
+    "2. Var och en som arresteras skall utan dröjsmål och på ett språk som han förstår underrättas om skälen för åtgärden och om varje anklagelse mot honom.",
+    "3. Var och en som är arresterad eller på annat sätt berövad friheten i enlighet med vad som sagts under punkt 1 c skall utan dröjsmål ställas inför domare eller annan ämbetsman, som enligt lag får fullgöra dömande uppgifter, och skall vara berättigad till rättegång inom skälig tid eller till frigivning i avvaktan på rättegång. För frigivning får krävas att garantier ställs för att den som friges inställer sig till rättegången.",
+    "4. Var och en som berövas friheten genom arrestering eller på annat sätt skall ha rätt att påfordra att domstol snabbt prövar lagligheten av frihetsberövandet och beslutar att frige honom, om frihetsberövandet inte är lagligt.",
+    "5. Var och en som arresterats eller på annat vis berövats friheten i strid med bestämmelserna i denna artikel skall ha rätt till skadestånd."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "6",
+   "id": "art6",
+   "titel": "Rätt till en rättvis rättegång",
+   "stycken": [
+    "1. Var och en skall, vid prövningen av hans civila rättigheter och skyldigheter eller av en anklagelse mot honom för brott, vara berättigad till en rättvis och offentlig förhandling inom skälig tid och inför en oavhängig och opartisk domstol, som upprättats enligt lag. Domen skall avkunnas offentligt, men pressen och allmänheten får utestängas från förhandlingen eller en del därav av hänsyn till den allmänna moralen, den allmänna ordningen eller den nationella säkerheten i ett demokratiskt samhälle, eller då minderårigas intressen eller skyddet för parternas privatliv så kräver eller, i den mån domstolen finner det strängt nödvändigt, under särskilda omständigheter när offentlighet skulle skada rättvisans intresse.",
+    "2. Var och en som blivit anklagad för brott skall betraktas som oskyldig till dess hans skuld lagligen fastställts.",
+    "3. Var och en som blivit anklagad för brott har följande minimirättigheter",
+    "a) att utan dröjsmål, på ett språk som han förstår och i detalj, underrättas om innebörden av och grunden för anklagelsen mot honom,",
+    "b) att få tillräcklig tid och möjlighet att förbereda sitt försvar,",
+    "c) att försvara sig personligen eller genom rättegångsbiträde som han själv utsett eller att, när han saknar tillräckliga medel för att betala ett rättegångsbiträde, erhålla ett sådant utan kostnad, om rättvisans intresse så fordrar,",
+    "d) att förhöra eller låta förhöra vittnen som åberopas mot honom samt att själv få vittnen inkallade och förhörda under samma förhållanden som vittnen åberopade mot honom,",
+    "e) att utan kostnad bistås av tolk, om han inte förstår eller talar det språk som begagnas i domstolen."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "7",
+   "id": "art7",
+   "titel": "Inget straff utan lag",
+   "stycken": [
+    "1. Ingen får fällas till ansvar för någon gärning eller underlåtenhet som vid den tidpunkt då den begicks inte utgjorde ett brott enligt nationell eller internationell rätt. Inte heller får ett strängare straff utmätas än som var tilllämpligt vid den tidpunkt då brottet begicks.",
+    "2. Denna artikel skall inte hindra lagföring och bestraffning av den som gjort sig skyldig till en handling eller underlåtenhet som då den begicks var brottslig enligt de allmänna rättsprinciper som erkänns av civiliserade stater."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "8",
+   "id": "art8",
+   "titel": "Rätt till skydd för privat- och familjeliv",
+   "stycken": [
+    "1. Var och en har rätt till respekt för sitt privat- och familjeliv, sitt hem och sin korrespondens.",
+    "2. Offentlig myndighet får inte inskränka åtnjutande av denna rättighet annat än med stöd av lag och om det i ett demokratiskt samhälle är nödvändigt med hänsyn till statens säkerhet, den allmänna säkerheten, landets ekonomiska välstånd eller till förebyggande av oordning eller brott eller till skydd för hälsa eller moral eller för andra personers fri- och rättigheter."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "9",
+   "id": "art9",
+   "titel": "Tankefrihet, samvetsfrihet och religionsfrihet",
+   "stycken": [
+    "1. Var och en har rätt till tankefrihet, samvetsfrihet och religionsfrihet; denna rätt innefattar frihet att byta religion eller tro och frihet att ensam eller i gemenskap med andra, offentligt eller enskilt, utöva sin religion eller tro genom gudstjänst, undervisning, sedvänjor och ritualer.",
+    "2. Friheten att utöva sin religion eller tro får endast underkastas sådana inskränkningar som är föreskrivna i lag och som i ett demokratiskt samhälle är nödvändiga med hänsyn till den allmänna säkerheten eller till skydd för allmän ordning, hälsa eller moral eller till skydd för andra personers fri- och rättigheter."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "10",
+   "id": "art10",
+   "titel": "Yttrandefrihet",
+   "stycken": [
+    "1. Var och en har rätt till yttrandefrihet. Denna rätt innefattar åsiktsfrihet samt frihet att ta emot och sprida uppgifter och tankar utan offentlig myndighets inblandning och oberoende av territoriella gränser. Denna artikel hindrar inte en stat att kräva tillstånd för radio-, televisions- eller biografföretag.",
+    "2. Eftersom utövandet av de nämnda friheterna medför ansvar och skyldigheter, får det underkastas sådana formföreskrifter, villkor, inskränkningar eller straffpåföljder som är föreskrivna i lag och som i ett demokratiskt samhälle är nödvändiga med hänsyn till statens säkerhet, till den territoriella integriteten eller den allmänna säkerheten, till förebyggande av oordning eller brott, till skydd för hälsa eller moral eller för annans goda namn och rykte eller rättigheter, för att förhindra att förtroliga underrättelser sprids eller för att upprätthålla domstolars auktoritet och opartiskhet."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "11",
+   "id": "art11",
+   "titel": "Frihet att delta i sammankomster och föreningsfrihet",
+   "stycken": [
+    "1. Var och en har rätt till frihet att delta i fredliga sammankomster samt till föreningsfrihet, inbegripet rätten att bilda och ansluta sig till fackföreningar för att skydda sina intressen.",
+    "2. Utövandet av dessa rättigheter får inte underkastas andra inskränkningar än sådana som är föreskrivna i lag och som i ett demokratiskt samhälle är nödvändiga med hänsyn till statens säkerhet eller den allmänna säkerheten, till förebyggande av oordning eller brott, till skydd för hälsa eller moral eller till skydd för andra personers fri- och rät-tigheter. Denna artikel hindrar inte att det för medlemmar av de väpnade styrkorna, polisen eller den statliga förvaltningen görs lagliga inskränkningar i utövandet av de nämnda rättigheterna."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "12",
+   "id": "art12",
+   "titel": "Rätt att ingå äktenskap",
+   "stycken": [
+    "Giftasvuxna män och kvinnor har rätt att ingå äktenskap och bilda familj i enlighet med de nationella lagar som reglerar utövandet av denna rättighet."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "13",
+   "id": "art13",
+   "titel": "Rätt till ett effektivt rättsmedel",
+   "stycken": [
+    "Var och en, vars i denna konvention angivna fri- och rättigheter kränkts, skall ha tillgång till ett effektivt rättsmedel inför en nationell myndighet och detta även om kränkningen förövats av någon under utövning av offentlig myndighet."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "14",
+   "id": "art14",
+   "titel": "Förbud mot diskriminering",
+   "stycken": [
+    "Åtnjutandet av de fri- och rättigheter som anges i denna konvention skall säkerställas utan någon åtskillnad såsom på grund av kön, ras, hudfärg, språk, religion, politisk eller annan åskådning, nationellt eller socialt ursprung, tillhörighet till nationell minoritet, förmögenhet, börd eller ställning i övrigt."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "15",
+   "id": "art15",
+   "titel": "Avvikelse från konventionsförpliktelse vid nödläge",
+   "stycken": [
+    "1. Under krig eller i annat allmänt nödläge som hotar nationens existens får en hög fördragsslutande part vidta åtgärder som innebär avvikelser från dess skyldigheter enligt denna konvention i den utsträckning som det är oundgängligen nödvändigt med hänsyn till situationens krav, under förutsättning att dessa åtgärder inte strider mot landets övriga förpliktelser enligt den internationella rätten.",
+    "2. Inga inskränkningar får med stöd av denna bestämmelse göras i artikel 2, utom i fråga om dödsfall till följd av lagliga krigshandlingar, eller i artiklarna 3, 4 (punkt 1) och 7.",
+    "3. En hög fördragsslutande part som begagnar sig av rät-ten att göra avvikelse från denna konvention skall hålla Europarådets generalsekreterare fullt underrättad om de åtgärder som vidtagits i sådant hänseende och om skälen för dessa. Den höga fördragsslutande parten skall också underrätta Europarådets generalsekreterare om när dessa åtgärder har upphört att gälla och konventionens bestämmelser åter blivit fullt tillämpliga."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "16",
+   "id": "art16",
+   "titel": "Inskränkningar i utlänningars politiska verksamhet",
+   "stycken": [
+    "Ingenting i artiklarna 10, 11 och 14 får anses hindra de höga fördragsslutande parterna från att införa inskränkningar i utlänningars politiska verksamhet."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "17",
+   "id": "art17",
+   "titel": "Förbud mot missbruk av rättigheter",
+   "stycken": [
+    "Ingenting i denna konvention får tolkas så att det medför en rätt för någon stat, grupp eller person att bedriva verksamhet eller utföra handling som syftar till att utplåna någon av de fri- och rättigheter som angetts i konventionen eller till att inskränka dem i större utsträckning än vad som medgetts där."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "18",
+   "id": "art18",
+   "titel": "Begränsning av användningen av inskränkningar i rättigheter",
+   "stycken": [
+    "De inskränkningar som medgetts enligt denna konvention beträffande de där upptagna fri- och rättigheterna får inte tillämpas annat än i de syften för vilka de medgetts."
+   ]
+  },
+  {
+   "typ": "rubrik",
+   "nivå": 3,
+   "id": "avdII",
+   "text": "Avdelning II – Europeiska domstolen för de mänskliga rättigheterna"
+  },
+  {
+   "typ": "artikel",
+   "nummer": "19",
+   "id": "art19",
+   "titel": "Upprättande av domstolen",
+   "stycken": [
+    "För att säkerställa att de förpliktelser fullgörs som de höga fördragsslutande parterna åtagit sig genom konventionen och protokollen till denna skall en europeisk domstol för de mänskliga rättigheterna upprättas, nedan kallad \"domstolen\". Den skall verka på permanent grundval."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "20",
+   "id": "art20",
+   "titel": "Antal ledamöter",
+   "stycken": [
+    "Domstolen skall bestå av lika många ledamöter som höga fördragsslutande parter."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "21",
+   "id": "art21",
+   "titel": "Villkor för ämbetet",
+   "stycken": [
+    "1. Domstolens ledamöter skall vara moraliskt oförvitliga och skall antingen uppfylla de villkor som erfordras för utnämning till högre domarebefattningar eller vara rättslärda med erkänd kompetens.",
+    "2. Kandidaterna ska vara yngre än 65 år den dag till vilken den parlamentariska församlingen har begärt in listan över tre kandidater, med anledning av artikel 22.",
+    "3. Ledamöterna skall tjänstgöra i sin personliga egenskap.",
+    "4. Under sin mandattid får ledamöterna inte åta sig uppdrag som är oförenliga med deras oavhängighet och opartiskhet eller med de krav som ett heltidsämbete ställer; alla frågor som rör tillämpningen av denna punkt skall avgöras av domstolen."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "22",
+   "id": "art22",
+   "titel": "Val av ledamöter",
+   "stycken": [
+    "Domstolens ledamöter väljs, en för varje hög fördragsslutande part, av den parlamentariska församlingen med en majoritet av antalet avgivna röster och från en lista över tre kandidater som nominerats av den höga fördragsslutande parten."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "23",
+   "id": "art23",
+   "titel": "Mandattid och entledigande",
+   "stycken": [
+    "1. Domstolens ledamöter väljs för en tid av nio år. De får inte omväljas.",
+    "2. Ledamöterna skall inneha sitt uppdrag till dess att de blir ersatta. De skall dock fullfölja handläggningen av mål som redan påbörjats.",
+    "3. En domstolsledamot får inte entledigas från sitt ämbete om inte de övriga ledamöterna med två tredjedels majoritet beslutar att domstolsledamoten inte längre uppfyller de uppställda villkoren."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "24",
+   "id": "art24",
+   "titel": "Kansli och rapportörer",
+   "stycken": [
+    "1. Domstolen skall ha ett kansli vars uppgifter och organisation skall fastställas i domstolens arbetsordning.",
+    "2. När domstolen består av en enskild domare, skall den biträdas av rapportörer, som skall fungera under domstolens ordförande. De skall ingå i domstolens kansli."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "25",
+   "id": "art25",
+   "titel": "Domstolen i plenum",
+   "stycken": [
+    "Domstolen i plenum skall",
+    "a) välja ordförande och en eller två vice ordförande för en treårsperiod; de får omväljas,",
+    "b) inrätta kamrar för en bestämd tid,",
+    "c) välja ordförande till domstolens kamrar; de får omväljas,",
+    "d) utfärda arbetsordning för domstolen,",
+    "e) välja kanslichef samt en eller flera ställföreträdare,",
+    "f) göra en framställning enligt artikel 26.2."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "26",
+   "id": "art26",
+   "titel": "Enskilda domare, kommittéer, kamrar och stor sammansättning (\"Grand Chamber\")",
+   "stycken": [
+    "1. Domstolen skall vid handläggningen av mål som förelagts den bestå av en enskild domare, kommittéer sammansatta av tre ledamöter, kamrar sammansatta av sju ledamöter och stor sammansättning med sjutton ledamöter. Domstolens kamrar skall tillsätta kommittéer för en bestämd tid.",
+    "2. Efter framställning av domstolen i plenum kan ministerkommittén genom enhälligt beslut och för en bestämd tid minska antalet ledamöter i kamrarna till fem.",
+    "3. Den som tjänstgör som enskild domare får inte handlägga ett klagomål mot den höga fördragsslutande part för vilken han eller hon har valts.",
+    "4. Den ledamot som valts för den höga fördragsslutande part som är part i ett mål skall sitta med som självskriven ledamot i kammaren och vid prövning av mål i stor sammansättning. Om det inte finns någon sådan ledamot eller om han eller hon inte kan delta, skall en person utsedd av domstolens ordförande från en lista som på förhand har överlämnats av den höga fördragsslutande parten delta som ledamot.",
+    "5. Domstolen i stor sammansättning skall även innefatta domstolens ordförande, vice ordförande, ordförande i kamrarna och andra ledamöter som utsetts enligt domstolens arbetsordning. När ett mål hänskjutits till domstolen i stor sammansättning enligt artikel 43, får ingen ledamot i den kammare som meddelat domen delta med undantag för kammarens ordförande och den ledamot som deltog för den höga fördragsslutande part som var part i målet."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "27",
+   "id": "art27",
+   "titel": "Enskilda domares behörighet",
+   "stycken": [
+    "1. En enskild domare får avvisa eller avskriva ett enskilt klagomål enligt artikel 34, om ett sådant beslut kan fattas utan ytterligare prövning.",
+    "2. Beslutet är slutgiltigt.",
+    "3. Om den enskilde domaren inte avvisar eller avskriver ett enskilt klagomål, skall han eller hon hänskjuta det till en kommitté eller till en kammare för vidare prövning."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "28",
+   "id": "art28",
+   "titel": "Kommittéernas behörighet",
+   "stycken": [
+    "1. Vad gäller ett enskilt klagomål enligt artikel 34 får en kommitté enhälligt",
+    "a) avvisa eller avskriva klagomålet, när beslut kan fattas utan ytterligare prövning, eller",
+    "b) ta upp klagomålet till prövning och samtidigt besluta dom, om den underliggande frågan i målet avseende tolkningen eller tillämpningen av konventionen eller protokollen till denna redan är föremål för domstolens väl befästa praxis.",
+    "2. Beslut och domar enligt punkt 1 är slutgiltiga.",
+    "3. Om den ledamot som valts för den höga fördragsslutande part som är part i ett mål inte är ledamot i kommittén, kan kommittén när som helst under förfarandet ge honom eller henne tillfälle att inta en av kommittéledamöternas platser med beaktande av alla relevanta omständigheter, däribland om den parten har bestridit tillämpningen av det förfarande som avses i punkt 1 b."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "29",
+   "id": "art29",
+   "titel": "Beslut av kamrar om upptagande av klagomål till prövning samt avgöranden i sak",
+   "stycken": [
+    "1. Om inget beslut har fattats enligt artikel 27 eller 28 eller ingen dom beslutats enligt artikel 28, skall en kammare bestämma om ett enskilt klagomål enligt artikel 34 skall tas upp till prövning, och om så är fallet avgöra målet i sak. Beslut om att ta upp ett enskilt klagomål till prövning får fattas särskilt.",
+    "2. En kammare skall besluta om att ta upp mellanstatliga klagomål enligt artikel 33 till prövning och i sådant fall avgöra målet i sak. Beslut om att ta upp ett klagomål till prövning skall fattas särskilt om inte domstolen i undantagsfall beslutar annat."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "30",
+   "id": "art30",
+   "titel": "Hänskjutande till domstolen i stor sammansättning",
+   "stycken": [
+    "Om ett pågående mål i en kammare ger upphov till en allvarlig fråga som rör tolkningen av konventionen eller protokollen till denna eller om avgörandet av en fråga i en kammare kan leda till ett resultat som strider mot en tidigare dom av domstolen, får kammaren när som helst, innan den meddelar sin dom, hänskjuta målet till domstolen i stor sammansättning."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "31",
+   "id": "art31",
+   "titel": "Behörighet för domstolen i stor sammansättning",
+   "stycken": [
+    "I stor sammansättning skall domstolen",
+    "a) avgöra klagomål som anförts enligt artikel 33 eller artikel 34 när en kammare har hänskjutit målet enligt artikel 30 eller när målet har hänskjutits till den enligt artikel 43,",
+    "b) besluta om frågor som hänskjutits till domstolen av ministerkommittén enligt artikel 46.4, och",
+    "c) behandla framställningar om rådgivande yttranden enligt artikel 47."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "32",
+   "id": "art32",
+   "titel": "Domstolens behörighet",
+   "stycken": [
+    "1. Domstolen är behörig i alla frågor som rör tolkningen och tillämpningen av konventionen och protokollen till denna vilka hänskjuts till den enligt artiklarna 33, 34, 46 och 47.",
+    "2. Om en tvist uppkommer rörande domstolens behörighet, skall domstolen avgöra frågan."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "33",
+   "id": "art33",
+   "titel": "Mellanstatliga mål",
+   "stycken": [
+    "En hög fördragsslutande part får till domstolen hänskjuta ett påstående om brott mot bestämmelserna i konventionen och i protokollen till denna begånget av en annan hög fördragsslutande part."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "34",
+   "id": "art34",
+   "titel": "Enskilda klagomål",
+   "stycken": [
+    "Domstolen får ta emot klagomål från enskilda personer, ickestatliga organisationer eller grupper av enskilda personer, som påstår sig av någon av de höga fördragsslutande parterna ha utsatts för en kränkning av någon av de i konventionen eller i protokollen till denna angivna rättigheterna. De höga fördragsslutande parterna förbinder sig att inte på något sätt förhindra ett effektivt utövande av denna klagorätt."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "35",
+   "id": "art35",
+   "titel": "Villkor för upptagande av mål till prövning",
+   "stycken": [
+    "1. Ett mål får anhängiggöras hos domstolen först när alla nationella rättsmedel har uttömts i enlighet med den internationella rättens allmänt erkända regler, och senast fyra månader från dagen för beslutet.",
+    "2. Domstolen får inte ta upp ett enskilt klagomål enligt artikel 34 till behandling som",
+    "a) är anonymt, eller",
+    "b) väsentligen innefattar samma omständigheter som redan prövats av domstolen eller redan hänskjutits till internationell undersökning eller reglering i annan form och som inte innehåller nya relevanta upplysningar.",
+    "3. Domstolen skall avvisa varje enskilt klagomål enligt artikel 34, om den anser att",
+    "a) klagomålet är oförenligt med bestämmelserna i denna konvention eller protokollen till denna, är uppenbart ogrundat eller utgör ett missbruk av rätten att klaga, eller",
+    "b) den klagande inte har lidit avsevärt men, såvida inte respekten för de mänskliga rättigheterna som de definieras i denna konvention eller protokollen till denna kräver sakprövning.",
+    "4. Domstolen skall avvisa varje klagomål som den inte anser sig behörig att pröva enligt denna artikel. Den får göra detta på vilket stadium som helst av förfarandet."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "36",
+   "id": "art36",
+   "titel": "Intervention av tredje part",
+   "stycken": [
+    "1. I alla mål inför en kammare eller inför domstolen i stor sammansättning skall en hög fördragsslutande part, vars medborgare är klagande, ha rätt att avge skriftliga yttranden och att delta i muntliga förhandlingar.",
+    "2. Domstolens ordförande får för att tillgodose intresset av en god rättskipning inbjuda varje hög fördragsslutande part, som inte är part i förfarandet, eller varje annan person som berörs än klaganden, att avge skriftliga yttranden eller delta i muntliga förhandlingar.",
+    "3. I alla mål inför en kammare eller inför domstolen i stor sammansättning får Europarådets kommissionär för mänskliga rättigheter avge skriftliga yttranden och delta i muntliga förhandlingar."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "37",
+   "id": "art37",
+   "titel": "Avskrivning av klagomål",
+   "stycken": [
+    "1. Domstolen får på varje stadium av förfarandet besluta att avskriva ett mål om omständigheterna leder till slutsatsen att",
+    "a) klaganden inte har för avsikt att fullfölja sitt klagomål, eller",
+    "b) frågan har lösts, eller",
+    "c) det av någon annan av domstolen konstaterad anledning inte längre är befogat att fortsätta prövningen av klagomålet.",
+    "Domstolen skall dock fortsätta prövningen av klagomålet om respekten för de mänskliga rättigheterna, sådana de definierats i denna konvention och i protokollen till denna, så kräver.",
+    "2. Domstolen får besluta att återuppta ett klagomål till behandling om den anser att omständigheterna föranleder en sådan åtgärd."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "38",
+   "id": "art38",
+   "titel": "Prövning av",
+   "stycken": [
+    "målet",
+    "Domstolen skall pröva målet tillsammans med parternas ombud och vid behov göra en utredning. De höga fördragsslutande parter som är parter i målet skall på alla sätt underlätta att utredningen kan ske effektivt."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "39",
+   "id": "art39",
+   "titel": "Förlikning",
+   "stycken": [
+    "1. Domstolen får på varje stadium av förfarandet ställa sig till parternas förfogande i syfte att nå en förlikning grundad på respekten för de mänskliga rättigheterna som de definieras i denna konvention och protokollen till denna.",
+    "2. Handläggningen enligt punkt 1 skall vara konfidentiell.",
+    "3. Om förlikning uppnås, skall domstolen avskriva målet genom ett beslut som endast skall uppta en kortfattad redogörelse för omständigheterna och för den lösning som nåtts.",
+    "4. Beslutet skall överlämnas till ministerkommittén, som skall övervaka att villkoren verkställs i den förlikning som anges i beslutet."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "40",
+   "id": "art40",
+   "titel": "Offentliga förhandlingar och tillgång till handlingar",
+   "stycken": [
+    "1. Förhandlingar skall vara offentliga om inte domstolen i undantagsfall beslutar annat.",
+    "2. Handlingar som givits in till kanslichefen skall vara tillgängliga för allmänheten om inte domstolens ordförande beslutar annat."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "41",
+   "id": "art41",
+   "titel": "Skälig gottgörelse",
+   "stycken": [
+    "Om domstolen finner att ett brott mot konventionen eller protokollen till denna ägt rum och om den berörda höga fördragsslutande partens nationella rätt endast till en del medger att gottgörelse lämnas, skall domstolen, om så anses nödvändigt, tillerkänna den förfördelade parten skälig gottgörelse."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "42",
+   "id": "art42",
+   "titel": "Kamrarnas domar",
+   "stycken": [
+    "Kamrarnas domar skall bli slutgiltiga i enlighet med bestämmelserna i artikel 44.2."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "43",
+   "id": "art43",
+   "titel": "Hänskjutande till domstolen i stor sammansättning",
+   "stycken": [
+    "1. Var och en av parterna i målet får inom en period av tre månader från den dag då kammaren meddelat dom i undantagsfall begära att målet skall hänskjutas till domstolen i stor sammansättning.",
+    "2. En panel med fem ledamöter av domstolen i stor sammansättning skall bevilja en sådan begäran om målet ger upphov till en allvarlig fråga som rör tolkningen eller tilllämpningen av konventionen eller protokollen till denna eller rör en allvarlig fråga av stor allmän betydelse.",
+    "3. Om panelen beviljar begäran, skall domstolen i stor sammansättning avgöra målet genom dom."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "44",
+   "id": "art44",
+   "titel": "Slutliga domar",
+   "stycken": [
+    "1. Dom som meddelas av domstolen i stor sammansättning är slutgiltig.",
+    "2. Dom som meddelas av en kammare blir slutgiltig",
+    "a) när parterna förklarar att de inte kommer att begära att målet hänskjuts till domstolen i stor sammansättning, eller",
+    "b) tre månader efter den dag då domen meddelades, om hänskjutande till domstolen i stor sammansättning inte har begärts, eller",
+    "c) när panelen i domstolen i stor sammansättning avslår en begäran om hänskjutande enligt artikel 43.",
+    "3. Den slutgiltiga domen skall offentliggöras."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "45",
+   "id": "art45",
+   "titel": "Skäl för domar och beslut",
+   "stycken": [
+    "1. Skäl skall anges för domar samt för beslut om att uppta ett mål till prövning eller avvisa det.",
+    "2. Om en dom helt eller delvis inte ger uttryck för ledamöternas enhälliga uppfattning, har varje ledamot rätt att avge sin särskilda mening."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "46",
+   "id": "art46",
+   "titel": "Bindande kraft och verkställighet av domar",
+   "stycken": [
+    "1. De höga fördragsslutande parterna förbinder sig att rätta sig efter domstolens slutgiltiga dom i varje mål där de är parter.",
+    "2. Domstolens slutgiltiga dom skall överlämnas till ministerkommittén, som skall övervaka att domen verkställs.",
+    "3. Om ministerkommittén finner att övervakningen av verkställandet av en slutgiltig dom hindras av ett problem i fråga om tolkning av domen, får den hänskjuta ärendet till domstolen för avgörande av tolkningsfrågan. Ett beslut om hänskjutande fordrar en majoritet av två tredjedelar av de företrädare som är berättigade att sitta med i kommittén.",
+    "4. Om ministerkommittén finner att en hög fördragsslutande part vägrar att rätta sig efter en slutgiltig dom i ett mål där den är part, får den, efter att ha formellt underrättat parten och genom ett beslut fattat med två tredjedels majoritet av de företrädare som är berättigade att sitta med i kommittén, till domstolen hänskjuta frågan om parten har brustit i att uppfylla sin skyldighet enligt punkt 1.",
+    "5. Om domstolen finner att punkt 1 har kränkts, skall den hänskjuta målet till ministerkommittén för bedömande av vilka åtgärder som skall vidtas. Om domstolen finner att punkt 1 inte har kränkts, skall den hänskjuta målet till ministerkommittén, som skall avsluta sin behandling av det."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "47",
+   "id": "art47",
+   "titel": "Rådgivande yttranden",
+   "stycken": [
+    "1. På begäran av ministerkommittén får domstolen avge rådgivande yttranden i rättsfrågor avseende tolkningen av konventionen och protokollen till denna.",
+    "2. Dessa yttranden får inte avse frågor om innehållet i eller omfattningen av de rättigheter och friheter som upptagits i avdelning I i konventionen och i protokollen till denna och inte heller någon annan fråga till vilken domstolen eller ministerkommittén kan ha att ta ställning till följd av ett sådant förfarande som kan komma att inledas enligt konventionen.",
+    "3. Ministerkommitténs beslut att begära ett rådgivande yttrande av domstolen fattas med en majoritet av de ledamöter som är berättigade att sitta med i kommittén."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "48",
+   "id": "art48",
+   "titel": "Domstolens behörighet att avge rådgivande yttranden",
+   "stycken": [
+    "Domstolen avgör om en begäran från ministerkommittén om ett rådgivande yttrande faller inom domstolens behörighet enligt artikel 47."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "49",
+   "id": "art49",
+   "titel": "Skäl för rådgivande yttranden",
+   "stycken": [
+    "1. Skäl skall anges för domstolens rådgivande yttranden.",
+    "2. Om ett yttrande helt eller delvis inte ger uttryck för ledamöternas enhälliga uppfattning, har varje ledamot rätt att avge sin särskilda mening.",
+    "3. Domstolens rådgivande yttranden skall överlämnas till ministerkommittén."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "50",
+   "id": "art50",
+   "titel": "Domstolens utgifter",
+   "stycken": [
+    "Domstolens utgifter skall bekostas av Europarådet."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "51",
+   "id": "art51",
+   "titel": "Privilegier och immunitet för domstolens ledamöter",
+   "stycken": [
+    "Domstolens ledamöter har under utövandet av sitt ämbete rätt till de privilegier och den immunitet som anges i artikel 40 i Europarådets stadga och i de avtal som ingåtts i enlighet med den artikeln."
+   ]
+  },
+  {
+   "typ": "rubrik",
+   "nivå": 3,
+   "id": "avdIII",
+   "text": "Avdelning III – Diverse bestämmelser"
+  },
+  {
+   "typ": "artikel",
+   "nummer": "52",
+   "id": "art52",
+   "titel": "Förfrågningar från generalsekreteraren",
+   "stycken": [
+    "På anmodan av Europarådets generalsekreterare skall varje hög fördragsslutande part tillhandahålla upplysningar om sätt på vilket dess inhemska lagstiftning säkerställer en effektiv tillämpning av bestämmelserna i denna konvention."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "53",
+   "id": "art53",
+   "titel": "Skydd för befintliga mänskliga rättigheter",
+   "stycken": [
+    "Ingenting i denna konvention får tolkas som en begränsning av eller en avvikelse från någon av de mänskliga rättigheter och grundläggande friheter som kan vara skyddade i de höga fördragsslutande parternas lagar eller i någon annan konvention i vilken de är parter."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "54",
+   "id": "art54",
+   "titel": "Ministerkommitténs befogenheter",
+   "stycken": [
+    "Ingenting i denna konvention skall inskränka de befogenheter som tillerkänts ministerkommittén genom Europarådets stadga."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "55",
+   "id": "art55",
+   "titel": "Avstående från reglering av tvister i annan ordning",
+   "stycken": [
+    "Om det inte finns en särskild överenskommelse, avstår de höga fördragsslutande parterna från att begagna sig av de fördrag, konventioner eller förklaringar som gäller mellan dem för att hänskjuta en tvist rörande tolkningen eller tillämpningen av denna konvention till reglering i annan ordning än vad som föreskrivs i konventionen."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "56",
+   "id": "art56",
+   "titel": "Territoriell tillämpning",
+   "stycken": [
+    "1. En stat får när den ratificerar, eller när som helst senare, genom en notifikation ställd till Europarådets generalsekreterare, förklara att denna konvention skall, med förbehåll för punkt 4 i denna artikel, tillämpas på alla eller något av de territorier för vilkas internationella förbindelser staten i fråga svarar.",
+    "2. Konventionen skall tillämpas på det eller de territorier som anges i notifikationen från den trettionde dagen efter det att Europarådets generalsekreterare mottagit notifikationen.",
+    "3. Inom de nämnda territorierna skall dock konventionens bestämmelser tillämpas med hänsyn till vad de lokala förhållandena kräver.",
+    "4. En stat, som avgett förklaring enligt punkt 1, kan när som helst därefter förklara att staten beträffande ett eller flera av de med förklaringen avsedda territorierna erkänner domstolens behörighet att ta emot klagomål från enskilda personer, icke-statliga organisationer eller grupper av enskilda personer i enlighet med artikel 34 i konventionen."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "57",
+   "id": "art57",
+   "titel": "Förbehåll",
+   "stycken": [
+    "1. Vid undertecknandet av denna konvention eller vid deponering av sitt ratifikationsinstrument kan en stat göra förbehåll med avseende på någon särskild bestämmelse i konventionen, i den mån en lag som då gäller inom statens territorium inte överensstämmer med bestämmelsen. Förbehåll av allmän karaktär tillåts inte enligt denna artikel.",
+    "2. Varje förbehåll som görs enligt denna artikel skall innehålla en kort redogörelse för lagen i fråga."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "58",
+   "id": "art58",
+   "titel": "Uppsägning",
+   "stycken": [
+    "1. En hög fördragsslutande part får inte säga upp denna konvention förrän efter utgången av fem år från dagen för dess ikraftträdande för parten och med iakttagande av en uppsägningstid om sex månader samt genom en notifikation, ställd till Europarådets generalsekreterare, som skall underrätta de övriga höga fördragsslutande parterna om detta.",
+    "2. En uppsägning får inte till följd att den ifrågavarande höga fördragsslutande parten blir löst från sina förpliktelser enligt denna konvention såvitt avser åtgärder som skulle kunna utgöra en kränkning av dessa förpliktelser och som kan ha utförts av parten före den dag då uppsägningen blev gällande.",
+    "3. En hög fördragsslutande part som upphör att vara medlem av Europarådet upphör på samma villkor att vara part i denna konvention.",
+    "4. Konventionen får sägas upp enligt bestämmelserna under punkterna 1-3 beträffande varje territorium för vilket den förklarats tillämplig enligt artikel 56."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "59",
+   "id": "art59",
+   "titel": "Undertecknande och ratifikation",
+   "stycken": [
+    "1. Denna konvention står öppen för undertecknande av medlemmarna i Europarådet. Den skall ratificeras. Ratifikationsinstrumenten skall deponeras hos Europarådets generalsekreterare.",
+    "2. Europeiska unionen får ansluta sig till denna konvention.",
+    "3. Konventionen träder i kraft när tio ratifikationsinstrument har deponerats.",
+    "4. För en stat som undertecknat och som senare ratificerar konventionen träder den i kraft den dag då ratifikationsinstrumentet deponeras.",
+    "5. Europarådets generalsekreterare skall underrätta alla medlemmar i Europarådet om konventionens ikraftträdande och om namnen på de höga fördragsslutande parter som har ratificerat den samt om senare deponering av ratifikationsinstrument.",
+    "Upprättad i Rom den 4 november 1950 på engelska och franska, vilka båda texter är lika giltiga, i ett enda exemplar, som skall vara deponerat i Europarådets arkiv. Generalsekreteraren skall sända bestyrkta kopior till var och en av de stater som undertecknat konventionen."
+   ]
+  },
+  {
+   "typ": "rubrik",
+   "nivå": 2,
+   "id": "protokoll1",
+   "text": "Tilläggsprotokoll till konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna"
+  },
+  {
+   "typ": "text",
+   "text": "Undertecknade regeringar, vilka är medlemmar av Europarådet,"
+  },
+  {
+   "typ": "text",
+   "text": "som är fast beslutna att vidta åtgärder för att gemensamt säkerställa vissa andra rättigheter och friheter än dem som redan finns upptagna i avdelning I i konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna, som undertecknades i Rom den 4 november 1950 (nedan kallad \"konventionen\"),"
+  },
+  {
+   "typ": "text",
+   "text": "har kommit överens om följande."
+  },
+  {
+   "typ": "artikel",
+   "nummer": "1",
+   "id": "p1-art1",
+   "titel": "Skydd för egendom",
+   "stycken": [
+    "Varje fysisk eller juridisk person skall ha rätt till respekt för sin egendom. Ingen får berövas sin egendom annat än i det allmännas intresse och under de förutsättningar som anges i lag och i folkrättens allmänna grundsatser.",
+    "Ovanstående bestämmelser inskränker dock inte en stats rätt att genomföra sådan lagstiftning som staten finner nödvändig för att reglera nyttjandet av egendom i överensstämmelse med det allmännas intresse eller för att säkerställa betalning av skatter eller andra pålagor eller av böter och viten."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "2",
+   "id": "p1-art2",
+   "titel": "Rätt till undervisning",
+   "stycken": [
+    "Ingen får förvägras rätten till undervisning. Vid utövandet av den verksamhet som staten kan ta på sig i fråga om utbildning och undervisning skall staten respektera föräldrarnas rätt att tillförsäkra sina barn sådan utbildning och undervisning som står i överensstämmelse med föräldrarnas religiösa och filosofiska övertygelse."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "3",
+   "id": "p1-art3",
+   "titel": "Rätt till fria val",
+   "stycken": [
+    "De höga fördragsslutande parterna förbinder sig att anordna fria och hemliga val med skäliga tidsintervaller under förhållanden som tillförsäkrar folket rätten att fritt ge uttryck åt sin mening beträffande sammansättningen av den lagstiftande församlingen."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "4",
+   "id": "p1-art4",
+   "titel": "Territoriell tillämpning",
+   "stycken": [
+    "En hög fördragsslutande part får vid tidpunkten för undertecknandet eller ratifikationen av detta protokoll eller när som helst därefter till Europarådets generalsekreterare överlämna en förklaring som anger i vilken utsträckning den höga fördragsslutande parten förbinder sig att tillämpa bestämmelserna i protokollet inom de territorier som anges i förklaringen och för vilkas internationella förbindelser den höga fördragsslutande parten svarar.",
+    "En hög fördragsslutande part som avgett förklaring enligt föregående stycke får när som helst avge en ny förklaring, som ändrar innehållet i en tidigare förklaring eller bringar tillämpningen av bestämmelserna i detta protokoll att upphöra inom ett visst territorium.",
+    "En förklaring som avgetts i enlighet med denna artikel skall anses ha avgetts i enlighet med artikel 56 punkt 1 i konventionen."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "5",
+   "id": "p1-art5",
+   "titel": "Förhållande till konventionen",
+   "stycken": [
+    "Mellan de höga fördragsslutande parterna skall artiklarna 1, 2, 3 och 4 i detta protokoll anses som tillägg till konventionen och samtliga bestämmelser i konventionen skall tillämpas i enlighet därmed."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "6",
+   "id": "p1-art6",
+   "titel": "Undertecknande och ratifikation",
+   "stycken": [
+    "Detta protokoll står öppet för undertecknande av de medlemmar av Europarådet som undertecknat konventionen; det skall ratificeras samtidigt med eller efter ratifikationen av konventionen. Protokollet träder i kraft när tio ratifikationsinstrument har deponerats. För en stat som undertecknat och som senare ratificerar protokollet träder det i kraft den dag då ratifikationsinstrumentet deponeras.",
+    "Ratifikationsinstrumenten skall deponeras hos Europarådets generalsekreterare, som skall underrätta alla medlemmar om namnen på dem som har ratificerat protokollet.",
+    "Upprättat i Paris den 20 mars 1952 på engelska och franska, vilka båda texter är lika giltiga, i ett enda exemplar som skall vara deponerat i Europarådets arkiv. Generalsekreteraren skall sända en bestyrkt kopia till varje regering som undertecknat protokollet."
+   ]
+  },
+  {
+   "typ": "rubrik",
+   "nivå": 2,
+   "id": "protokoll4",
+   "text": "Protokoll nr 4 till konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna, avseende erkännande av vissa andra rättigheter och friheter än dem som redan finns i konventionen och i dess första tilläggsprotokoll"
+  },
+  {
+   "typ": "text",
+   "text": "Undertecknade regeringar, vilka är medlemmar av Europarådet,"
+  },
+  {
+   "typ": "text",
+   "text": "som är fast beslutna att vidta åtgärder för att gemensamt säkerställa vissa andra rättigheter och friheter än dem som redan finns upptagna i avdelning I i konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna, som undertecknades i Rom den 4 november 1950 (nedan kallad \"konventionen\"), och i artiklarna 1-3 i det första tilläggsprotokollet, som undertecknades i Paris den 20 mars 1952,"
+  },
+  {
+   "typ": "text",
+   "text": "har kommit överens om följande."
+  },
+  {
+   "typ": "artikel",
+   "nummer": "1",
+   "id": "p4-art1",
+   "titel": "Förbud mot frihetsberövande på grund av skuldförbindelse",
+   "stycken": [
+    "Ingen får berövas friheten enbart på grund av oförmåga att uppfylla en avtalad förpliktelse."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "2",
+   "id": "p4-art2",
+   "titel": "Rätt att fritt röra sig",
+   "stycken": [
+    "1. Var och en som lagligen befinner sig inom en stats territorium har rätt att fritt röra sig där och att fritt välja sin bosättningsort.",
+    "2. Var och en är fri att lämna varje land, inbegripet sitt eget.",
+    "3. Utövandet av dessa rättigheter får inte underkastas andra inskränkningar än sådana som är angivna i lag och som i ett demokratiskt samhälle är nödvändiga av hänsyn till statens säkerhet eller den allmänna säkerheten, för att upprätthålla den allmänna ordningen eller förhindra brott eller för att skydda hälsa eller moral eller annans fri- och rättigheter.",
+    "4. De rättigheter som anges i punkt 1 får inom vissa bestämda områden också bli föremål för inskränkningar som är angivna i lag och som är försvarliga av hänsyn till det allmännas intresse i ett demokratiskt samhälle."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "3",
+   "id": "p4-art3",
+   "titel": "Förbud mot utvisning av medborgare",
+   "stycken": [
+    "1. Ingen får utvisas från den stat som han är medborgare i, vare sig genom individuella eller genom kollektiva åtgärder.",
+    "2. Ingen får förvägras rätten att resa in i den stat som han är medborgare i."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "4",
+   "id": "p4-art4",
+   "titel": "Förbud mot kollektiv utvisning av utlänningar",
+   "stycken": [
+    "Kollektiv utvisning av utlänningar är förbjuden."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "5",
+   "id": "p4-art5",
+   "titel": "Territoriell tillämpning",
+   "stycken": [
+    "1. En hög fördragsslutande part får vid tidpunkten för undertecknandet eller ratifikationen av detta protokoll, eller när som helst därefter, till Europarådets generalsekreterare överlämna en förklaring som anger i vilken utsträckning den förbinder sig att tillämpa bestämmelserna i protokollet inom de territorier som anges i förklaringen och för vilkas internationella förbindelser parten svarar.",
+    "2. En hög fördragsslutande part som avgett förklaring enligt föregående punkt får när som helst avge ny förklaring, som ändrar innehållet i en tidigare förklaring eller bringar tillämp-",
+    "ningen av bestämmelserna i detta protokoll att upphöra inom ett visst territorium.",
+    "3. En förklaring som avgetts enligt denna artikel skall anses ha avgetts i enlighet med artikel 56 punkt 1 i konventionen.",
+    "4. En stats territorium på vilket detta protokoll är tillämpligt till följd av denna stats ratifikation eller godkännande av protokollet, liksom varje territorium på vilket protokollet är tillämpligt till följd av en av samma stat avgiven förklaring i enlighet med denna artikel, skall anses som skilda territorier såvitt avser de hänvisningar till en stats territorium som görs i artiklarna 2 och 3.",
+    "5. En stat som har avgivit en förklaring enligt punkt 1 eller 2 i denna artikel får när som helst därefter förklara att staten beträffande ett eller flera av de med förklaringen avsedda territorierna erkänner domstolens behörighet att ta emot klagomål från enskilda personer, icke-statliga organisationer eller grupper av enskilda i enlighet med artikel 34 i konventionen vad avser alla eller någon av artiklarna 1-4 i detta protokoll."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "6",
+   "id": "p4-art6",
+   "titel": "Förhållande till konventionen",
+   "stycken": [
+    "Mellan de höga fördragsslutande parterna skall artiklarna 1-5 i detta protokoll anses som tillägg till konventionen och samtliga bestämmelser i konventionen skall tillämpas i enlighet därmed."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "7",
+   "id": "p4-art7",
+   "titel": "Undertecknande och ratifikation",
+   "stycken": [
+    "1. Detta protokoll står öppet för undertecknande av de medlemmar av Europarådet som undertecknat konventionen; det skall ratificeras samtidigt med eller efter ratifikationen av konventionen. Protokollet träder i kraft när fem ratifikationsinstrument har deponerats. För en stat som undertecknat och som senare ratificerar protokollet träder det i kraft den dag då ratifikationsinstrumentet deponeras.",
+    "2. Ratifikationsinstrumenten skall deponeras hos Europarådets generalsekreterare, som skall underrätta alla medlemmar om namnen på dem som har ratificerat protokollet.",
+    "Till bekräftelse härav har undertecknade, därtill vederbörligen befullmäktigade, undertecknat detta protokoll.",
+    "Upprättat i Strasbourg den 16 september 1963 på engelska och franska, vilka båda texter är lika giltiga, i ett enda exemplar som skall vara deponerat i Europarådets arkiv. Generalsekreteraren skall sända en bestyrkt kopia till varje stat som undertecknat protokollet."
+   ]
+  },
+  {
+   "typ": "rubrik",
+   "nivå": 2,
+   "id": "protokoll6",
+   "text": "Protokoll nr 6 till konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna, avseende avskaffande av dödsstraffet"
+  },
+  {
+   "typ": "text",
+   "text": "Europarådets medlemsstater, som undertecknat detta protokoll till den i Rom den 4 november 1950 undertecknade konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna (nedan kallad \"konventionen\"),"
+  },
+  {
+   "typ": "text",
+   "text": "som beaktar att den utveckling som skett i flera av Europarådets medlemsstater kännetecknas av en allmän tendens till avskaffande av dödsstraffet,"
+  },
+  {
+   "typ": "text",
+   "text": "har kommit överens om följande."
+  },
+  {
+   "typ": "artikel",
+   "nummer": "1",
+   "id": "p6-art1",
+   "titel": "Avskaffande av dödsstraffet",
+   "stycken": [
+    "Dödsstraffet skall vara avskaffat. Ingen får dömas till ett sådant straff eller avrättas."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "2",
+   "id": "p6-art2",
+   "titel": "Dödsstraff under krigstid",
+   "stycken": [
+    "En stat kan i sin lag föreskriva dödsstraff för handlingar som begåtts under krigstid eller under överhängande krigshot; ett sådant straff skall tillämpas endast i de fall som anges i lagen och i enlighet med dess föreskrifter. Staten skall underrätta Europarådets generalsekreterare om de ifrågavarande föreskrifterna i lagen."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "3",
+   "id": "p6-art3",
+   "titel": "Förbud mot avvikelser",
+   "stycken": [
+    "Avvikelser enligt artikel 15 i konventionen får inte ske från bestämmelserna i detta protokoll."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "4",
+   "id": "p6-art4",
+   "titel": "Förbud mot förbehåll",
+   "stycken": [
+    "Förbehåll enligt artikel 57 i konventionen får inte göras beträffande bestämmelserna i detta protokoll."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "5",
+   "id": "p6-art5",
+   "titel": "Territoriell tillämpning",
+   "stycken": [
+    "1. En stat kan vid tidpunkten för undertecknandet eller när den deponerar sitt ratifikations-, godtagande- eller godkännandeinstrument ange på vilket territorium eller vilka territorier detta protokoll skall vara tillämpligt.",
+    "2. En stat kan vid en senare tidpunkt, genom en förklaring ställd till Europarådets generalsekreterare, utsträcka tilllämpningen av detta protokoll till ett annat territorium som anges i förklaringen. Med avseende på ett sådant territorium träder protokollet i kraft den första dagen i den månad som följer efter den dag då generalsekreteraren mottog förklaringen.",
+    "3. En förklaring som avgetts i enlighet med de båda föregående punkterna kan, med avseende på ett territorium som har angetts i förklaringen, återkallas genom en underrättelse ställd till generalsekreteraren. Återkallelsen gäller från den första dagen i den månad som följer efter den dag då generalsekreteraren mottog underrättelsen."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "6",
+   "id": "p6-art6",
+   "titel": "Förhållande till konventionen",
+   "stycken": [
+    "Mellan de stater som är parter i konventionen skall artiklarna 1-5 i detta protokoll anses som tillägg till konventionen och samtliga bestämmelser i konventionen skall tillämpas i enlighet därmed."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "7",
+   "id": "p6-art7",
+   "titel": "Undertecknande och ratifikation",
+   "stycken": [
+    "Detta protokoll står öppet för undertecknande av de medlemsstater i Europarådet som har undertecknat konventionen. Det skall ratificeras, godtas eller godkännas. En medlemsstat får inte ratificera, godta eller godkänna detta protokoll om den inte samtidigt eller tidigare har ratificerat konventionen. Ratifikations-, godtagande- eller godkännandeinstrument skall deponeras hos Europarådets generalsekreterare."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "8",
+   "id": "p6-art8",
+   "titel": "Ikraftträdande",
+   "stycken": [
+    "1. Detta protokoll träder i kraft den första dagen i den månad som följer efter den dag då fem av Europarådets medlemsstater har uttryckt sitt samtycke till att vara bundna av protokollet i enlighet med bestämmelserna i artikel 7.",
+    "2. I förhållande till en medlemsstat som senare uttrycker sitt samtycke till att vara bunden av protokollet träder det i kraft den första dagen i den månad som följer efter den dag då ratifikations-, godtagande- eller godkännandeinstrumentet deponerades."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "9",
+   "id": "p6-art9",
+   "titel": "Depositariens uppgifter",
+   "stycken": [
+    "Europarådets generalsekreterare skall underrätta rådets medlemsstater om",
+    "a) undertecknande,",
+    "b) deponering av ratifikations-, godtagande- eller godkännandeinstrument,",
+    "c) dag för detta protokolls ikraftträdande enligt artiklarna 5 och 8,",
+    "d) andra åtgärder, notifikationer eller underrättelser som rör detta protokoll.",
+    "Till bekräftelse härav har undertecknade, därtill vederbörligen befullmäktigade, undertecknat detta protokoll.",
+    "Upprättat i Strasbourg den 28 april 1983 på engelska och franska, vilka båda texter är lika giltiga, i ett enda exemplar som skall deponeras i Europarådets arkiv. Europarådets generalsekreterare skall sända en bestyrkt kopia till varje medlemsstat i Europarådet."
+   ]
+  },
+  {
+   "typ": "rubrik",
+   "nivå": 2,
+   "id": "protokoll7",
+   "text": "Protokoll nr 7 till konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna"
+  },
+  {
+   "typ": "text",
+   "text": "Europarådets medlemsstater, som undertecknat detta protokoll,"
+  },
+  {
+   "typ": "text",
+   "text": "som är fast beslutna att vidta ytterligare åtgärder för att gemensamt säkerställa vissa rättigheter och friheter genom konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna undertecknad i Rom den 4 november 1950 (här nedan kallad \"konventionen\"),"
+  },
+  {
+   "typ": "text",
+   "text": "har kommit överens om följande."
+  },
+  {
+   "typ": "artikel",
+   "nummer": "1",
+   "id": "p7-art1",
+   "titel": "Rättssäkerhetsgarantier vid utvisning av utlänningar",
+   "stycken": [
+    "1. En utlänning som lagligen är bosatt på en stats territorium får inte utvisas därifrån utom efter ett i laga ordning fattat beslut och skall tillåtas att",
+    "a) framlägga skäl som talar mot utvisningen,",
+    "b) få sin sak omprövad och",
+    "c) för dessa ändamål företrädas genom ombud inför vederbörande myndighet eller inför en eller flera av denna myndighet utsedda personer.",
+    "2. En utlänning kan utvisas innan han utövar sina rättigheter enligt punkt 1.a, b och c i denna artikel, när utvisningen är nödvändig i den allmänna ordningens intresse eller motiveras av hänsyn till den nationella säkerheten."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "2",
+   "id": "p7-art2",
+   "titel": "Rätt till överklagande i brottmål",
+   "stycken": [
+    "1. Var och en som dömts av domstol för brottslig gärning skall ha rätt att få skuldfrågan eller påföljden omprövad av högre domstol. Utövandet av denna rätt, inbegripet grunderna för dess utövande, skall regleras i lag.",
+    "2. Undantag från denna rätt får göras i fråga om mindre grova gärningar, enligt föreskrift i lag, eller i de fall då vederbörande har dömts i första instans av den högsta domstolen eller har dömts efter det att en frikännande dom har överklagats."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "3",
+   "id": "p7-art3",
+   "titel": "Gottgörelse vid felaktig dom",
+   "stycken": [
+    "Har en lagakraftvunnen dom, varigenom någon dömts för brottslig gärning, senare upphävts, eller har nåd beviljats, på grund av en ny eller nyuppdagad omständighet, som styrkt att domen var felaktig, skall den som undergått straff till följd av domen gottgöras i enlighet med den berörda statens lag eller praxis, om det inte visas att det helt eller delvis berott på honom själv att den tidigare ej kända omständigheten inte blivit uppdagad i tid."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "4",
+   "id": "p7-art4",
+   "titel": "Rätt att inte bli lagförd eller straffad två gånger",
+   "stycken": [
+    "1. Ingen får lagföras eller straffas på nytt i en brottmålsrättegång i samma stat för ett brott för vilket han redan blivit slutligt frikänd eller dömd i enlighet med lagen och rättegångsordningen i denna stat.",
+    "2. Bestämmelserna i föregående punkt skall inte utgöra hinder mot att målet tas upp på nytt i enlighet med lagen och rättegångsordningen i den berörda staten, om det föreligger bevis om nya eller nyuppdagade omständigheter eller om ett grovt fel har begåtts i det tidigare rättegångsförfarandet, vilket kan ha påverkat utgången i målet.",
+    "3. Avvikelse får inte ske från denna artikel med stöd av artikel 15 i konventionen."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "5",
+   "id": "p7-art5",
+   "titel": "Likställdhet mellan makar",
+   "stycken": [
+    "Makar skall vara likställda i fråga om rättigheter och ansvar av privaträttslig natur inbördes samt i förhållande till sina barn, i fråga om äktenskapet, under äktenskapet och i händelse av dess upplösning. Denna artikel skall inte hindra staterna att vidta sådana åtgärder som är nödvändiga i barnens intresse."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "6",
+   "id": "p7-art6",
+   "titel": "Territoriell tillämpning",
+   "stycken": [
+    "1. En stat kan vid tidpunkten för undertecknandet eller när den deponerar sitt ratifikations-, godtagande- eller godkännandeinstrument ange på vilket territorium eller vilka territorier detta protokoll skall vara tillämpligt samt ange i vilken utsträckning den åtar sig att tillämpa protokollets bestämmelser på detta territorium eller dessa territorier.",
+    "2. En stat kan vid en senare tidpunkt, genom en förklaring ställd till Europarådets generalsekreterare, utsträcka tilllämpningen av detta protokoll till ett annat territorium som anges i förklaringen. Med avseende på ett sådant territorium träder protokollet i kraft den första dagen i den månad som följer efter utgången av en period på två månader från den dag då generalsekreteraren mottog förklaringen.",
+    "3. En förklaring som avgetts i enlighet med de båda föregående punkterna kan, med avseende på ett territorium som har angetts i förklaringen, återkallas eller ändras genom en underrättelse ställd till generalsekreteraren. Återkallelsen eller ändringen gäller från den första dagen i den månad som följer efter utgången av en period på två månader från den dag då generalsekreteraren mottog underrättelsen.",
+    "4. En förklaring som avgetts enligt denna artikel skall anses ha avgetts i enlighet med artikel 56, punkt 1 i konventionen.",
+    "5. En stats territorium, på vilket detta protokoll är tillämpligt till följd av denna stats ratifikation, godtagande eller godkännande, liksom varje territorium, på vilket protokollet är tillämpligt till följd av en av samma stat avgiven förklaring med stöd av denna artikel, får betraktas som särskilda territorier när det gäller hänvisningen i artikel 1 till en stats territorium.",
+    "6. En stat som har avgivit en förklaring enligt punkt 1 eller 2 i denna artikel får när som helst därefter förklara att staten beträffande ett eller flera av de med förklaringen avsedda territorierna erkänner domstolens behörighet att ta emot klagomål från enskilda personer, icke-statliga organisationer eller grupper av enskilda i enlighet med artikel 34 i konventionen vad avser artikel 1 till 5 i detta protokoll."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "7",
+   "id": "p7-art7",
+   "titel": "Förhållande till konventionen",
+   "stycken": [
+    "Mellan de stater som är parter i konventionen skall bestämmelserna i artiklarna 1-6 i detta protokoll anses som tillägg till konventionen och samtliga bestämmelser i konventionen skall tillämpas i enlighet därmed."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "8",
+   "id": "p7-art8",
+   "titel": "Undertecknande och ratifikation",
+   "stycken": [
+    "Detta protokoll står öppet för undertecknande av de medlemsstater i Europarådet som har undertecknat konventionen. Det skall ratificeras, godtas eller godkännas. En medlemsstat i Europarådet får inte ratificera, godta eller godkänna detta protokoll utan tidigare eller samtidig ratifikation av konventionen. Ratifikations-godtagande- eller godkännandeinstrumenten skall deponeras hos Europarådets generalsekreterare."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "9",
+   "id": "p7-art9",
+   "titel": "Ikraftträdande",
+   "stycken": [
+    "1. Detta protokoll träder i kraft den första dagen i den månad som följer efter utgången av en period på två månader efter den dag då sju av Europarådets medlemsstater har uttryckt sitt samtycke till att vara bundna av protokollet i enlighet med bestämmelserna i artikel 8.",
+    "2. I förhållande till en medlemsstat som senare uttrycker sitt samtycke till att vara bunden av protokollet träder detta i kraft den första dagen i den månad som följer efter utgången av en period på två månader efter dagen för deponeringen av ratifikations-, godtagande- eller godkännandeinstrumentet."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "10",
+   "id": "p7-art10",
+   "titel": "Depositariens uppgifter",
+   "stycken": [
+    "Europarådets generalsekreterare skall underrätta alla Europarådets medlemsstater om:",
+    "a) undertecknande,",
+    "b) deponering av ratifikations-, godtagande- eller godkännandeinstrument,",
+    "c) dag för detta protokolls ikraftträdande enligt artiklarna 6 och 9,",
+    "d) andra åtgärder, notifikationer eller förklaringar som rör detta protokoll.",
+    "Till bekräftelse härav har undertecknade, därtill vederbörligen befullmäktigade, undertecknat detta protokoll.",
+    "Upprättat i Strasbourg den 22 november 1984 på engelska och franska, vilka båda texter är lika giltiga, i ett enda exemplar som skall deponeras i Europarådets arkiv. Europarådets generalsekreterare skall sända en bestyrkt kopia till varje medlemsstat i Europarådet."
+   ]
+  },
+  {
+   "typ": "rubrik",
+   "nivå": 2,
+   "id": "protokoll13",
+   "text": "Protokoll nr 13 till konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna, avseende avskaffande av dödsstraffet under alla omständigheter"
+  },
+  {
+   "typ": "text",
+   "text": "Europarådets medlemsstater, som har undertecknat detta protokoll,"
+  },
+  {
+   "typ": "text",
+   "text": "som är övertygade om att allas rätt till liv är ett grundläggande värde i ett demokratiskt samhälle och att avskaffandet av dödsstraffet är nödvändigt för skyddet av denna rättighet och för det fulla erkännandet av alla människors inneboende värdighet,"
+  },
+  {
+   "typ": "text",
+   "text": "som önskar stärka det skydd av rätten till livet som garanteras av konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna, vilken undertecknades i Rom den 4 november 1950 (nedan kallad \"konventionen\"),"
+  },
+  {
+   "typ": "text",
+   "text": "som beaktar att protokoll nr 6 till konventionen om avskaffande av dödsstraffet, som undertecknades i Strasbourg den 28 april 1983, inte utesluter dödsstraff för handlingar som begåtts under krigstid eller under överhängande krigshot,"
+  },
+  {
+   "typ": "text",
+   "text": "som är fast beslutna att ta det avgörande steget för att avskaffa dödsstraffet under alla omständigheter,"
+  },
+  {
+   "typ": "text",
+   "text": "har kommit överens om följande."
+  },
+  {
+   "typ": "artikel",
+   "nummer": "1",
+   "id": "p13-art1",
+   "titel": "Avskaffande av dödsstraffet",
+   "stycken": [
+    "Dödsstraffet skall vara avskaffat. Ingen får dömas till ett sådant straff eller avrättas."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "2",
+   "id": "p13-art2",
+   "titel": "Förbud mot avvikelser",
+   "stycken": [
+    "Avvikelser enligt artikel 15 i konventionen får inte ske från bestämmelserna i detta protokoll."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "3",
+   "id": "p13-art3",
+   "titel": "Förbud mot förbehåll",
+   "stycken": [
+    "Förbehåll enligt artikel 57 i konventionen får inte göras beträffande bestämmelserna i detta protokoll."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "4",
+   "id": "p13-art4",
+   "titel": "Territoriell tillämpning",
+   "stycken": [
+    "1. En stat kan vid tidpunkten för undertecknandet eller när den deponerar sitt ratifikations-, godtagande- eller godkännandeinstrument ange på vilket territorium eller vilka territorier detta protokoll skall vara tillämpligt.",
+    "2. En stat kan vid en senare tidpunkt, genom en förklaring ställd till Europarådets generalsekreterare, utsträcka tillämpningen av detta protokoll till ett annat territorium som anges i förklaringen. Med avseende på ett sådant territorium träder protokollet i kraft den första dagen i den månad som följer efter utgången av en tid av tre månader räknat från den dag då generalsekreteraren mottog förklaringen.",
+    "3. En förklaring som avgetts i enlighet med de båda föregående punkterna kan, med avseende på ett territorium som har angetts i förklaringen, återkallas eller ändras genom en underrättelse ställd till generalsekreteraren. Återkallelsen eller ändringen gäller från den första dagen i den månad som följer efter utgången av en tid av tre månader räknat från den dag då generalsekreteraren mottog underrättelsen."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "5",
+   "id": "p13-art5",
+   "titel": "Förhållande till konventionen",
+   "stycken": [
+    "Mellan de stater som är parter i konventionen skall artiklarna 1-4 i detta protokoll anses som tillägg till konventionen och samtliga bestämmelser i konventionen skall tillämpas i enlighet därmed."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "6",
+   "id": "p13-art6",
+   "titel": "Undertecknande och ratifikation",
+   "stycken": [
+    "Detta protokoll står öppet för undertecknande av de medlemsstater i Europarådet som har undertecknat konventionen. Det skall ratificeras, godtas eller godkännas. En medlemsstat får inte ratificera, godta eller godkänna detta protokoll om den inte samtidigt eller tidigare har ratificerat konventionen. Ratifikations-, godtagande- eller godkännandeinstrument skall deponeras hos Europarådets generalsekreterare."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "7",
+   "id": "p13-art7",
+   "titel": "Ikraftträdande",
+   "stycken": [
+    "1. Detta protokoll träder i kraft den första dagen i den månad som följer efter utgången av en tid av tre månader räknat från den dag då tio av Europarådets medlemsstater har uttryckt sitt samtycke till att vara bundna av protokollet i enlighet med bestämmelserna i artikel 6.",
+    "2. I förhållande till en medlemsstat som senare uttrycker sitt samtycke till att vara bunden av protokollet träder det i kraft den första dagen i den månad som följer efter utgången av en tid av tre månader räknat från den dag då ratifikations-, godtagande- eller godkännandeinstrumentet deponerades."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "8",
+   "id": "p13-art8",
+   "titel": "Depositariens uppgifter",
+   "stycken": [
+    "Europarådets generalsekreterare skall underrätta alla Europarådets medlemsstater om",
+    "a) undertecknande,",
+    "b) deponering av ratifikations-, godtagande- eller godkännandeinstrument,",
+    "c) dag för detta protokolls ikraftträdande enligt artiklarna 4 och 7,",
+    "d) andra åtgärder, notifikationer eller underrättelser som rör detta protokoll.",
+    "Till bekräftelse härav har undertecknade, därtill vederbörligen befullmäktigade, undertecknat detta protokoll.",
+    "Upprättat i Vilnius den 3 maj 2002 på engelska och franska, vilka båda texter är lika giltiga, i ett enda exemplar som skall deponeras i Europarådets arkiv. Europarådets generalsekreterare skall överlämna en bestyrkt kopia till varje medlemsstat i Europarådet. Lag (2016:1358).",
+    "Europeiska konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna"
+   ]
+  },
+  {
+   "typ": "rubrik",
+   "nivå": 2,
+   "id": "protokoll16",
+   "text": "Protokoll nr 16 till konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna"
+  },
+  {
+   "typ": "text",
+   "text": "Strasbourg,"
+  },
+  {
+   "typ": "text",
+   "text": "Preambel"
+  },
+  {
+   "typ": "text",
+   "text": "Europarådets medlemsstater och övriga höga fördragsslutande parter till konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna, undertecknad i Rom den 4 november 1950 (nedan kallad konventionen), som har undertecknat detta protokoll, som beaktar bestämmelserna i konventionen, särskilt artikel 19 om upprättande av den europeiska domstolen för de mänskliga rättigheterna (nedan kallad domstolen), som anser att utvidgningen av domstolens behörighet till att ge rådgivande yttranden kommer att förstärka samverkan mellan domstolen och de nationella myndigheterna och därmed befästa genomförandet av konventionen i överensstämmelse med subsidiaritetsprincipen, som beaktar utlåtande nr 285 (2013), antaget av Europarådets parlamentariska församling den 28 juni 2013, har kommit överens om följande:"
+  },
+  {
+   "typ": "artikel",
+   "nummer": "1",
+   "id": "p16-art1",
+   "titel": "",
+   "stycken": [
+    "1. De högsta domstolarna i en hög fördragsslutande part, utsedda i enlighet med artikel 10, får begära att domstolen lämnar rådgivande yttranden om principiella frågor som rör tolkningen eller tillämpningen av de rättigheter och friheter som definieras i konventionen eller dess protokoll.",
+    "2. Den begärande domstolen får endast ansöka om ett rådgivande yttrande i samband med ett mål som är anhängigt vid domstolen.",
+    "3. Den begärande domstolen ska motivera sin begäran och uppge de relevanta rättsliga och faktiska omständigheterna i det anhängiga målet."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "2",
+   "id": "p16-art2",
+   "titel": "",
+   "stycken": [
+    "1. En panel med fem ledamöter av domstolen i stor sammansättning bestämmer om den ska godta en begäran om rådgivande yttrande med beaktande av artikel 1. Panelen ska motivera varje beslut om att inte godta en begäran.",
+    "2. Om panelen godtar begäran, ska domstolen i stor sammansättning lämna det rådgivande yttrandet.",
+    "3. Panelen och domstolen i stor sammansättning som avses i föregående stycken innefattar automatiskt den domare som valts för den höga fördragsslutande parten till vilken den begärande domstolen hör. Om det inte finns någon sådan domare eller om denne inte kan delta, ska en person utsedd av domstolens ordförande från en lista som på förhand har ingetts av denna part delta i egenskap av domare."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "3",
+   "id": "p16-art3",
+   "titel": "",
+   "stycken": [
+    "Europarådets kommissionär för mänskliga rättigheter och den höga fördragsslutande parten till vilken den begärande domstolen hör har rätt att lämna skriftliga yttranden och delta i muntliga förhandlingar. Domstolens ordförande får, för att tillgodose intresset av en god rättskipning, inbjuda varje annan hög fördragsslutande part eller person att också lämna skriftliga yttranden eller delta i muntliga förhandlingar."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "4",
+   "id": "p16-art4",
+   "titel": "",
+   "stycken": [
+    "1. Skäl ska anges för rådgivande yttranden.",
+    "2. Om det rådgivande yttrandet helt eller delvis inte ger uttryck för ledamöternas enhälliga uppfattning, har varje ledamot rätt att lämna sin särskilda mening.",
+    "3. Rådgivande yttranden överlämnas till den begärande domstolen och till den höga fördragsslutande parten till vilken domstolen hör.",
+    "4. Rådgivande yttranden ska offentliggöras."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "5",
+   "id": "p16-art5",
+   "titel": "",
+   "stycken": [
+    "Rådgivande yttranden är inte bindande."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "6",
+   "id": "p16-art6",
+   "titel": "",
+   "stycken": [
+    "Mellan de höga fördragsslutande parterna ska artiklarna 1 till 5 anses som tillägg till konventionen och samtliga bestämmelser i konventionen ska tilllämpas i enlighet därmed."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "7",
+   "id": "p16-art7",
+   "titel": "",
+   "stycken": [
+    "1. Detta protokoll står öppet för undertecknande av de höga fördragsslutande parterna till konventionen, vilka kan uttrycka sitt samtycke till att vara bundna genom",
+    "a) undertecknande utan förbehåll för ratifikation, godtagande eller godkännande, eller",
+    "b) undertecknande med förbehåll för ratifikation, godtagande eller godkännande följt av ratifikation, godtagande eller godkännande.",
+    "2. Ratifikations-, godtagande- eller godkännandeinstrumenten ska deponeras hos Europarådets generalsekreterare."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "8",
+   "id": "p16-art8",
+   "titel": "",
+   "stycken": [
+    "1. Detta protokoll träder i kraft den första dagen i den månad som följer efter utgången av en period om tre månader från den dag då tio höga fördragsslutande parter till konventionen har uttryckt sitt samtycke till att vara bundna av protokollet i enlighet med bestämmelserna i artikel 7.",
+    "2. I förhållande till varje hög fördragsslutande part som senare uttrycker sitt samtycke till att vara bunden av protokollet träder det i kraft den första dagen i den månad som följer efter utgången av en period av tre månader från den dag då parten uttryckte sitt samtycke till att vara bunden av protokollet i enlighet med bestämmelserna i artikel 7."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "9",
+   "id": "p16-art9",
+   "titel": "",
+   "stycken": [
+    "Förbehåll enligt artikel 57 i konventionen får inte göras beträffande bestämmelserna i detta protokoll."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "10",
+   "id": "p16-art10",
+   "titel": "",
+   "stycken": [
+    "Varje hög fördragsslutande part till konventionen ska, vid tidpunkten för undertecknandet eller vid deponeringen av sitt ratifikations-, godtagande- eller godkännandeinstrument, tillkännage, genom en förklaring ställd till Europarådets generalsekreterare, vilka domstolar den utser med anledning av artikel 1, första stycket, i detta protokoll. Denna förklaring kan ändras när som helst med samma förfarande."
+   ]
+  },
+  {
+   "typ": "artikel",
+   "nummer": "11",
+   "id": "p16-art11",
+   "titel": "",
+   "stycken": [
+    "Europarådets generalsekreterare ska underrätta Europarådets medlemsstater och de övriga höga fördragsslutande parterna till konventionen om",
+    "a) varje undertecknande,",
+    "b) deponeringen av varje ratifikations-, godtagande- eller godkännandeinstrument,",
+    "c) varje dag för detta protokolls ikraftträdande enligt artikel 8,",
+    "d) varje förklaring avgiven enligt artikel 10, och",
+    "e) varje annan handling, notifikation eller underrättelse som rör detta protokoll.",
+    "Till bekräftelse härav har undertecknade, därtill vederbörligen befullmäktigade, undertecknat detta protokoll. Lag (2024:1077)."
+   ]
+  }
+ ],
+ "omtryckDatum": null,
+ "upphävd": null,
+ "upphävdGenom": null
+}

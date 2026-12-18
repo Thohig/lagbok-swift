@@ -12,6 +12,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).parent))
 import lagbok as L  # noqa: E402
+import lagbok  # noqa: E402
 
 IDAG = "2026-12-18"
 BRB_RAW = L.RAW_DIR / "sfs-1962-700.text"
@@ -356,3 +357,104 @@ def test_hårda_mellanslag():
     assert L.hårda_mellanslag("enligt 17 § och 29 kap. 2 a §") == "enligt 17\u00a0§ och 29\u00a0kap. 2\u00a0a\u00a0§"
     # Attribut i taggar lämnas orörda
     assert L.hårda_mellanslag('<a title="3 §">x</a>') == '<a title="3 §">x</a>'
+
+
+# --- Fler lagar ---------------------------------------------------------------
+
+def _lag(dok_id, idag="2026-12-18"):
+    text, _ = lagbok.hämta(dok_id)
+    return lagbok.tolka(dok_id, text, lagbok.LAGAR[dok_id], idag)
+
+
+def _paragrafer(lag):
+    return [p for k in lag.alla_kapitel() for p in k.innehåll if isinstance(p, lagbok.Paragraf)]
+
+
+def test_lag_utan_kapitel():
+    lag = _lag("sfs-1968-64")  # narkotikastrafflagen
+    kapitel = list(lag.alla_kapitel())
+    assert [k.id for k in kapitel] == ["lagtext"]
+    ps = _paragrafer(lag)
+    assert ps[0].id == "lagtext-p1" and ps[0].brottsbeteckningar[:1] == ["Narkotikabrott"]
+    html = lagbok.till_html(lag)
+    assert '<h2 class="kaprubrik">' not in html
+
+
+def test_lag_utan_kapitel_paragrafer_i_index():
+    poster = lagbok.index_post(_lag("sfs-1957-668"))["kapitel"]  # utlämningslagen
+    assert poster[0]["visning"] == "1 §" and poster[0]["avdelning"] is None
+    p2 = next(p for p in poster if p["visning"] == "2 §")
+    assert p2["id"] == "lagtext-p2" and p2["avdelning"] == "Förutsättningar för utlämning"
+    assert p2["rubrik"] == "En svensk medborgare får inte utlämnas enligt denna lag."
+    assert "3 §" not in [p["visning"] for p in poster]  # upphävd
+    lång = next(p for p in poster if p["visning"] == "4 §")["rubrik"]
+    assert lång.endswith("…") and len(lång) <= 91
+    # brottsbeteckningen används när paragrafen har en
+    narkotika = lagbok.index_post(_lag("sfs-1968-64"))["kapitel"]
+    assert narkotika[0]["rubrik"] == "Narkotikabrott"
+
+
+def test_ensamt_kapitelnummer_med_rubrik_i_nasta_block():
+    utl = {k.id: k.rubrik for k in _lag("sfs-2005-716").alla_kapitel()}
+    assert utl["k21"] == "Tillfälligt skydd" and utl["k22"] == "Tribunalvittnen"
+    assert {k.id: k.rubrik for k in _lag("sfs-2010-610").alla_kapitel()}["k12a"] == "Avbrott i verkställigheten"
+
+
+def test_ateranvant_paragrafnummer():
+    k1 = next(k for k in _lag("sfs-2005-716").alla_kapitel() if k.id == "k1")
+    p3c = [p for p in k1.innehåll if isinstance(p, lagbok.Paragraf) and p.nummer == "3 c"]
+    assert len(p3c) == 1 and not p3c[0].upphävd
+    assert p3c[0].lydelser[0].stycken[0].startswith("I denna lag avses med")
+    assert not any(isinstance(e, dict) for e in k1.innehåll)
+
+
+def test_romerska_avdelningar():
+    avd = [a for a in _lag("sfs-2009-400").avdelningar if a.nummer]
+    assert [a.nummer for a in avd][:3] == ["Avdelning I", "Avdelning II", "Avdelning III"]
+    assert avd[0].rubrik == "Inledande bestämmelser"
+
+
+def test_omtryck_valjs_efter_datum():
+    före = _lag("sfs-1974-152", "2027-03-31")
+    efter = _lag("sfs-1974-152", "2027-04-01")
+    assert före.omtryckDatum == "2027-04-01" and efter.omtryckDatum is None
+    assert lagbok.index_post(före)["byggOm"] == "2027-04-01"
+    assert "ersätts av ett omtryck" in lagbok.till_html(före)
+
+
+def test_europakonventionen_artiklar():
+    lag = _lag("sfs-1994-1219")
+    artiklar = {el["id"]: el for el in lag.bilaga if el["typ"] == "artikel"}
+    assert artiklar["art6"]["titel"] == "Rätt till en rättvis rättegång"
+    assert artiklar["art1"]["titel"] == "Skyldighet att respektera de mänskliga rättigheterna"
+    assert "p4-art2" in artiklar and "p7-art4" in artiklar
+    # bara svenska texten
+    assert not any("Convention" in el.get("text", "") for el in lag.bilaga)
+    poster = [p["rubrik"] for p in lagbok.index_post(lag)["kapitel"]]
+    assert "Avdelning I – Rättigheter och friheter" in poster
+
+
+def test_forordning_som_andringshanvisning():
+    lyd = [l for p in _paragrafer(_lag("sfs-1947-948")) for l in p.lydelser if l.ändradGenom]
+    assert any(l.ändradForm == "Förordning" for l in lyd)
+    assert '<span class="andrad">Förordning (' in lagbok.till_html(_lag("sfs-1947-948"))
+
+
+@pytest.mark.parametrize("dok_id", list(lagbok.LAGAR))
+def test_alla_lagar_utan_dubbla_ankare_eller_trasiga_lankar(dok_id):
+    html_ = lagbok.till_html(_lag(dok_id))
+    ids = re.findall(r'\bid="([^"]+)"', html_)
+    assert len(ids) == len(set(ids))
+    assert {h for h in re.findall(r'href="#([^"]+)"', html_)} <= set(ids)
+    assert not any(isinstance(e, dict) for k in _lag(dok_id).alla_kapitel() for e in k.innehåll)
+
+
+def test_upphavande_ur_metadata():
+    meta = {"dokumentstatus": {"dokuppgift": {"uppgift": [
+        {"kod": "upphnr", "text": "SFS 2014:406"},
+        {"kod": "upphavd", "text": "2014-07-01 00:00:00"},
+        {"kod": "andrattillochmed", "text": "t.o.m. SFS 2009:397"},
+    ]}}}
+    assert lagbok.upphävande(meta) == ("2014-07-01", "2014:406")
+    assert lagbok.upphävande({"dokumentstatus": {"dokuppgift": {"uppgift": [{"kod": "artal", "text": "1962"}]}}}) == (None, None)
+    assert lagbok.upphävande({}) == (None, None)

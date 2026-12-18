@@ -10,8 +10,39 @@ enum LagBygge {
         let ändradTom: String?
     }
 
-    static func bygg(id: String, text: String, kortnamn: String, idag: String) -> Resultat {
+    /// Det appen behöver ur dokumentets metadata (dokumentstatus i {id}.json).
+    struct Metadata: Equatable {
+        var ändradTom: String?
+        var upphävd: String?
+        var upphävdGenom: String?
+
+        /// Som upphävande() i lagbok.py, plus "t.o.m. SFS …" ur subtitel.
+        init(json data: Data) {
+            guard let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+                  let status = json["dokumentstatus"] as? [String: Any] else { return }
+            if let subtitel = (status["dokument"] as? [String: Any])?["subtitel"] as? String {
+                ändradTom = PyRegex(#"(\d{4}:\d+)"#).search(subtitel)?.group(1)
+            }
+            let uppgiftsfält = (status["dokuppgift"] as? [String: Any])?["uppgift"]
+            let uppgifter = (uppgiftsfält as? [[String: Any]]) ?? ((uppgiftsfält as? [String: Any]).map { [$0] } ?? [])
+            var fält: [String: String] = [:]
+            for u in uppgifter {
+                if let kod = u["kod"] as? String { fält[kod] = ((u["text"] as? String) ?? "").strip }
+            }
+            let datum = String((fält["upphavd"] ?? "").prefix(10))
+            upphävd = datum.isEmpty ? nil : datum
+            let genom = PyRegex(#"^SFS\s*"#).sub(fält["upphnr"] ?? "") { _ in "" }
+            upphävdGenom = genom.isEmpty ? nil : genom
+        }
+
+        init() {}
+    }
+
+    static func bygg(id: String, text: String, kortnamn: String, grupp: String?, metadata: Metadata, idag: String) -> Resultat {
         let lag = tolka(dokId: id, text: text, kortnamn: kortnamn, idag: idag)
+        lag.grupp = grupp
+        lag.upphävd = metadata.upphävd
+        lag.upphävdGenom = metadata.upphävdGenom
         return Resultat(
             html: tillHTML(lag),
             indexPost: indexPost(lag),
@@ -39,7 +70,8 @@ enum LagBygge {
             for law in index.lagar {
                 let start = Date()
                 let text = try String(contentsOf: raw.appending(path: "\(law.id).text"), encoding: .utf8)
-                let r = bygg(id: law.id, text: text, kortnamn: law.kortnamn, idag: idag)
+                let meta = (try? Data(contentsOf: raw.appending(path: "\(law.id).json"))).map { Metadata(json: $0) } ?? Metadata()
+                let r = bygg(id: law.id, text: text, kortnamn: law.kortnamn, grupp: law.grupp, metadata: meta, idag: idag)
                 try r.html.write(to: ut.appending(path: "\(law.id).html"), atomically: true, encoding: .utf8)
                 poster.append(r.indexPost)
                 print("\(law.kortnamn): \(r.antalKapitel) kapitel, \(r.antalParagrafer) paragrafer, \(String(format: "%.2f", Date().timeIntervalSince(start))) s")

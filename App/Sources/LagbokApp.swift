@@ -65,6 +65,10 @@ struct LagbokCommands: Commands {
             Button("Normal textstorlek") { model.resetFontSize() }
                 .keyboardShortcut("0")
             Divider()
+            Picker("Färgschema", selection: Binding(get: { model.färgschema }, set: { model.färgschema = $0 })) {
+                ForEach(Färgschema.allCases) { Text($0.namn).tag($0) }
+            }
+            Divider()
         }
 
         CommandMenu("Gå") {
@@ -106,6 +110,15 @@ struct SettingsView: View {
                 }
             } footer: {
                 Text("Kortkommandon: ⌘+ större, ⌘− mindre, ⌘0 normal.")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+            }
+            Section {
+                Picker("Färgschema", selection: $model.färgschema) {
+                    ForEach(Färgschema.allCases) { Text($0.namn).tag($0) }
+                }
+            } footer: {
+                Text("Klassisk följer systemets ljusa och mörka läge. Oxblod och Koppar är alltid mörka.")
                     .font(.caption)
                     .foregroundStyle(.secondary)
             }

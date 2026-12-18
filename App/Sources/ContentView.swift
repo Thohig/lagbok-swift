@@ -7,12 +7,13 @@ struct ContentView: View {
         @Bindable var model = model
         NavigationSplitView(columnVisibility: $model.columnVisibility) {
             LawList()
+                .id(model.färgschema) // ritas om med det nya schemats färger
                 .navigationSplitViewColumnWidth(min: 160, ideal: 200, max: 260)
                 .toolbar(removing: .sidebarToggle) // ersatt av "Visa lagar" i menyn Innehåll (⌃⌘S)
         } content: {
             Group {
                 if let law = model.selectedLaw {
-                    ChapterList(law: law).id(law.id)
+                    ChapterList(law: law).id("\(law.id)|\(model.färgschema.rawValue)")
                 } else {
                     ContentUnavailableView("Välj en lag", systemImage: "books.vertical")
                 }
@@ -22,7 +23,7 @@ struct ContentView: View {
             LawDetail()
         }
         .foregroundStyle(Theme.ink)
-        .background(BookWindowStyle())
+        .background(BookWindowStyle(schema: model.färgschema))
         .hidingToolbarTitle()
         .alert(
             "Lagen finns inte i Lagbok",
@@ -48,12 +49,25 @@ private struct LawList: View {
     @Environment(AppModel.self) private var model
 
     var body: some View {
+        // Foten ligger under listan, inte som safeAreaInset: i sidopanelen räknades
+        // insatsen inte in i listans skrollhöjd, så de sista lagarna hamnade bakom foten.
+        VStack(spacing: 0) {
+            lawList
+            UpdateFooter()
+        }
+        .background(Theme.sidebarPaper)
+        .overlay {
+            if let error = model.loadError {
+                ContentUnavailableView("Inga lagar", systemImage: "exclamationmark.triangle", description: Text(error))
+            }
+        }
+        .navigationTitle("Lagbok")
+    }
+
+    private var lawList: some View {
         List(selection: Binding(get: { model.selectedLawID }, set: { model.selectLaw($0) })) {
             Section {
-                ForEach(model.laws) { law in
-                    LawRow(law: law)
-                        .tag(law.id)
-                }
+                EmptyView()
             } header: {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("Lagbok")
@@ -62,25 +76,40 @@ private struct LawList: View {
                     Rectangle()
                         .fill(Theme.ink)
                         .frame(width: 28, height: 0.5)
-                    Text("Lagar")
-                        .font(Theme.smallCaps(13))
-                        .tracking(0.8)
-                        .foregroundStyle(Theme.muted)
-                        .padding(.top, 10)
                 }
                 .padding(.bottom, 4)
+            }
+            ForEach(lawGroups, id: \.title) { group in
+                Section {
+                    ForEach(group.laws) { law in
+                        LawRow(law: law)
+                            .tag(law.id)
+                    }
+                } header: {
+                    Text(group.title)
+                        .font(Theme.smallCaps(12.5))
+                        .tracking(0.5)
+                        .foregroundStyle(Theme.muted)
+                        .padding(.top, 6)
+                }
             }
         }
         .listStyle(.sidebar)
         .scrollContentBackground(.hidden)
-        .background(Theme.sidebarPaper)
-        .safeAreaInset(edge: .bottom, spacing: 0) { UpdateFooter() }
-        .overlay {
-            if let error = model.loadError {
-                ContentUnavailableView("Inga lagar", systemImage: "exclamationmark.triangle", description: Text(error))
+    }
+
+    /// Lagarna i index-ordning, grupperade efter "grupp".
+    private var lawGroups: [(title: String, laws: [Law])] {
+        var groups: [(title: String, laws: [Law])] = []
+        for law in model.laws {
+            let title = law.grupp ?? "Lagar"
+            if let i = groups.firstIndex(where: { $0.title == title }) {
+                groups[i].laws.append(law)
+            } else {
+                groups.append((title, [law]))
             }
         }
-        .navigationTitle("Lagbok")
+        return groups
     }
 }
 
@@ -91,11 +120,18 @@ private struct LawRow: View {
         VStack(alignment: .leading, spacing: 1) {
             Text(law.kortnamn)
                 .font(Theme.serif(15))
-                .foregroundStyle(Theme.ink)
+                .foregroundStyle(law.arUpphavd ? Theme.muted : Theme.ink)
+                .strikethrough(law.arUpphavd, color: Theme.muted)
             Text("SFS \(law.sfsNr)")
                 .font(Theme.serifItalic(11.5))
                 .foregroundStyle(Theme.muted)
+            if law.upphavd != nil {
+                Text(law.arUpphavd ? "† Upphävd" : "† Upphävs \(law.upphavd ?? "")")
+                    .font(Theme.serifItalic(11.5))
+                    .foregroundStyle(Theme.accent)
+            }
         }
+        .help(law.upphavandeText ?? law.titel)
         .padding(.vertical, 3)
     }
 }
@@ -164,11 +200,17 @@ private struct ChapterList: View {
                 } header: {
                     VStack(spacing: 3) {
                         Text(law.kortnamn)
-                            .font(Theme.serif(19))
+                            .font(Theme.display(19))
                             .foregroundStyle(Theme.ink)
                         Text(law.andradTom.map { "SFS \(law.sfsNr) · ändrad t.o.m. \($0)" } ?? "SFS \(law.sfsNr)")
                             .font(Theme.serifItalic(11.5))
                             .foregroundStyle(Theme.muted)
+                        if let upphavande = law.upphavandeText {
+                            Text(upphavande)
+                                .font(Theme.serifItalic(11.5))
+                                .foregroundStyle(Theme.accent)
+                                .multilineTextAlignment(.center)
+                        }
                         Rectangle()
                             .fill(Theme.ink)
                             .frame(width: 28, height: 0.5)
@@ -195,7 +237,7 @@ private struct ChapterList: View {
                 }
             }
             .scrollContentBackground(.hidden)
-            .background(Theme.paper)
+            .background(Theme.listPaper)
             .onChange(of: model.selectedChapterID) { _, id in
                 if let id { withAnimation { proxy.scrollTo(id) } }
             }
@@ -225,10 +267,12 @@ private struct ChapterRow: View {
         let ink = Theme.ink
         let muted = Theme.muted
         HStack(alignment: .firstTextBaseline, spacing: 10) {
-            Text("\(chapter.nummer) kap.")
-                .font(Theme.serif(13))
-                .foregroundStyle(muted)
-                .frame(minWidth: 46, alignment: .trailing)
+            if !chapter.visning.isEmpty {
+                Text(chapter.visning)
+                    .font(Theme.serif(13))
+                    .foregroundStyle(muted)
+                    .frame(minWidth: 46, alignment: .trailing)
+            }
             VStack(alignment: .leading, spacing: 1) {
                 Text(chapter.rubrik)
                     .font(Theme.serif(14.5))
@@ -257,8 +301,10 @@ private struct ChapterRow: View {
 
 private struct LawDetail: View {
     @Environment(AppModel.self) private var model
+    @State private var showChanges = false
 
     var body: some View {
+        let _ = model.färgschema // ritas om när färgschemat byts
         if let law = model.selectedLaw {
             LawWebView(
                 law: law,
@@ -267,6 +313,7 @@ private struct LawDetail: View {
                 scrollRequest: model.scrollRequest,
                 findRequest: model.findRequest,
                 fontSize: model.fontSize,
+                tema: model.färgschema.rawValue,
                 onLagbokLink: { model.open($0) },
                 onInternalAnchor: { model.didNavigateWithinLaw(toAnchor: $0) },
                 onFindResult: { model.findMatched = $0 }
@@ -288,6 +335,19 @@ private struct LawDetail: View {
                 }
                 .bookToolbarItem()
                 ToolbarItem(placement: .primaryAction) {
+                    InkButton(systemImage: "clock.arrow.circlepath", label: "Senaste ändringar",
+                              help: "Senaste ändringar i \(law.kortnamn)") {
+                        showChanges.toggle()
+                    }
+                    .popover(isPresented: $showChanges, arrowEdge: .bottom) {
+                        ChangesView(law: law) { anchor in
+                            showChanges = false
+                            model.goToAnchor(anchor)
+                        }
+                    }
+                }
+                .bookToolbarItem()
+                ToolbarItem(placement: .primaryAction) {
                     InkButton(systemImage: "magnifyingglass", label: "Sök", help: "Sök i \(law.kortnamn) (⌘F)") {
                         model.showFind()
                     }
@@ -297,6 +357,101 @@ private struct LawDetail: View {
         } else {
             ContentUnavailableView("Ingen lag vald", systemImage: "text.book.closed")
         }
+    }
+}
+
+/// "Senaste ändringar": ändrings-SFS:erna med paragrafer och övergångsbestämmelser.
+private struct ChangesView: View {
+    let law: Law
+    let open: (String) -> Void
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            VStack(spacing: 3) {
+                Text("Senaste ändringar")
+                    .font(Theme.display(18))
+                Text(law.andradTom.map { "\(law.kortnamn) · ändrad t.o.m. SFS \($0)" } ?? law.kortnamn)
+                    .font(Theme.serifItalic(12))
+                    .foregroundStyle(Theme.muted)
+            }
+            .frame(maxWidth: .infinity)
+            .padding(.vertical, 12)
+            Rectangle().fill(Theme.rule).frame(height: 0.5)
+            if law.andringar.isEmpty {
+                Text("Inga ändringar hittades i lagtexten.")
+                    .font(Theme.serifItalic(14))
+                    .foregroundStyle(Theme.muted)
+                    .padding(20)
+            } else {
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 0) {
+                        ForEach(law.andringar) { a in
+                            entry(a)
+                            Rectangle().fill(Theme.rule).frame(height: 0.5)
+                        }
+                        Text("Ur ändringshänvisningarna och övergångsbestämmelserna i lagtexten. Riksdagens data innehåller ingen sammanfattning i sak; se förarbetena för det.")
+                            .font(Theme.serifItalic(11.5))
+                            .foregroundStyle(Theme.muted)
+                            .padding(16)
+                    }
+                }
+            }
+        }
+        .frame(width: 400)
+        .frame(maxHeight: 560)
+        .foregroundStyle(Theme.ink)
+        .background(Theme.paper)
+    }
+
+    private func entry(_ a: Amendment) -> some View {
+        VStack(alignment: .leading, spacing: 5) {
+            HStack(alignment: .firstTextBaseline) {
+                Text("SFS \(a.sfs)")
+                    .font(Theme.serif(15.5))
+                Spacer()
+                if a.kommande {
+                    Text("† Kommande")
+                        .font(Theme.serifItalic(12))
+                        .foregroundStyle(Theme.accent)
+                }
+            }
+            if let ikraft = a.ikraftText {
+                Text(ikraft)
+                    .font(Theme.serifItalic(12.5))
+                    .foregroundStyle(Theme.muted)
+            }
+            Text(a.sammanfattning)
+                .font(Theme.serif(14))
+                .fixedSize(horizontal: false, vertical: true)
+            if !a.paragrafer.isEmpty {
+                LazyVGrid(columns: [GridItem(.adaptive(minimum: 84), alignment: .leading)], alignment: .leading, spacing: 4) {
+                    ForEach(a.paragrafer.prefix(30), id: \.id) { p in
+                        Button { open(p.id) } label: {
+                            Text(p.text)
+                                .font(Theme.serif(12.5))
+                                .foregroundStyle(p.typ == "upphävd" ? Theme.muted : Theme.accent)
+                                .strikethrough(p.typ == "upphävd", color: Theme.muted)
+                                .underline(p.typ != "upphävd", color: Theme.rule)
+                        }
+                        .buttonStyle(.plain)
+                        .help(p.typ == "upphävd" ? "Upphävd" : (p.typ == "kommande" ? "Ny lydelse, ännu inte i kraft" : "Visa i lagtexten"))
+                    }
+                }
+                if a.paragrafer.count > 30 {
+                    Text("och \(a.paragrafer.count - 30) paragrafer till")
+                        .font(Theme.serifItalic(12))
+                        .foregroundStyle(Theme.muted)
+                }
+            }
+            ForEach(a.overgang, id: \.self) { stycke in
+                Text(stycke)
+                    .font(Theme.serifItalic(12.5))
+                    .foregroundStyle(Theme.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .padding(.horizontal, 16)
+        .padding(.vertical, 12)
     }
 }
 
@@ -342,6 +497,7 @@ private struct FindBar: View {
 
     var body: some View {
         @Bindable var model = model
+        let _ = model.färgschema
         HStack(spacing: 10) {
             Text("Sök")
                 .font(Theme.smallCaps(14))

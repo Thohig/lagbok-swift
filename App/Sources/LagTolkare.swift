@@ -122,6 +122,7 @@ final class Lydelse {
     var giltigTill: String?
     var ändradGenom: String?
     var gällande = false
+    var ändradForm: String?  // "Förordning" om inte "Lag"
 
     init(giltigFrån: String? = nil, giltigTill: String? = nil) {
         self.giltigFrån = giltigFrån
@@ -148,6 +149,7 @@ final class Rubrik {
     let giltigFrån: String?
     let giltigTill: String?
     var gällande = true
+    var id: String?  // ankare, bara i lagar utan kapitel
 
     init(_ text: String, _ giltigFrån: String? = nil, _ giltigTill: String? = nil) {
         self.text = text
@@ -203,15 +205,39 @@ final class Övergång {
     init(sfs: String) { self.sfs = sfs }
 }
 
+enum BilageElement {
+    case text(String)
+    case status(String)
+    case rubrik(nivå: Int, id: String, text: String)
+    case artikel(Artikel)
+}
+
+final class Artikel {
+    let nummer: String
+    let id: String
+    let titel: String
+    var stycken: [String] = []
+    init(nummer: String, id: String, titel: String) {
+        self.nummer = nummer
+        self.id = id
+        self.titel = titel
+    }
+}
+
 final class Lag {
     let id: String
     let titel: String
     let kortnamn: String
+    var grupp: String?
     let sfsNr: String
     let metadata: [String: String]
     var avdelningar: [Avdelning] = []
     var övergångsbestämmelser: [Övergång] = []
     let gällandeDatum: String
+    var bilaga: [BilageElement] = []
+    var omtryckDatum: String?  // ett omtryck ersätter texten detta datum
+    var upphävd: String?  // datum då hela lagen upphör, enligt Riksdagens metadata
+    var upphävdGenom: String?  // "2014:406"
 
     init(id: String, titel: String, kortnamn: String, sfsNr: String, metadata: [String: String], gällandeDatum: String) {
         self.id = id
@@ -227,16 +253,20 @@ final class Lag {
 
 // MARK: - Tolkning
 
-private enum RX {
+enum RX {
     static let NUM = #"\d+(?: [a-z](?![a-zåäö]))?"#
     static let avdelning = PyRegex(#"^[A-ZÅÄÖ]+ AVDELNINGEN$"#)
+    static let avdelningRomersk = PyRegex(#"^AVDELNING ([IVXLC]+)\.\s+(.*)$"#)
+    static let omtryckUt = PyRegex(#"^/Ersätts genom omtryck U:(.+)/$"#)
+    static let omtryckIn = PyRegex(#"^/Omtryck träder i kraft I:(.+)/$"#)
+    static let kapitelEnsamt = PyRegex("^(\(NUM)) kap\\.$")
     static let kapitel = PyRegex("^(\(NUM)) kap\\.\\s+(\\S.*)$")
     static let paragraf = PyRegex("^(\(NUM)) §(?:\\s+(.*))?$")
     static let paragrafDelad = PyRegex("^(\(NUM))\\s+(/.+/)\\s*$")
     static let markering = PyRegex(#"^/[^/]+/$"#)
     static let upphör = PyRegex(#"[Uu]pphör att gälla U:(.+?)(?: genom lag \((\d{4}:\d+)\)\.?)?/"#)
     static let träder = PyRegex(#"[Tt]räder i kraft I:(.+?)(?: genom lag \((\d{4}:\d+)\)\.?)?/"#)
-    static let lagSist = PyRegex(#"\s*Lag \((\d{4}:\d+)\)\.\s*$"#)
+    static let lagSist = PyRegex(#"\s*(Lag|Förordning|Kungörelse) \((\d{4}:\d+)\)\.\s*$"#)
     static let upphävd = PyRegex(
         #"^(?:har|Har) (?:up?phävts|upphört att gälla)"#
             + #"(?: (?:genom|enligt) (?:[Ll]ag|[Ff]örordning) \((\d{4}:\d+)\))?\.?\s*$"#
@@ -254,6 +284,10 @@ private enum RX {
     static let mm = PyRegex(#"\bm\. ?(m|fl)\.$"#)
     static let paragrafRestStart = PyRegex("[A-ZÅÄÖ\"”–-]")
     static let markeringOchText = PyRegex(#"^(/[^/]+/)\s*(.*)$"#)
+
+    static let artikel = PyRegex(#"^Artikel (\d+)(?:\s*-\s*(.*?))?\s*$"#)
+    static let protokoll = PyRegex(#"^(?:\S+\t)?((?:Tilläggsprotokoll|Protokoll nr (\d+)) till konventionen\b.*)$"#)
+    static let konvAvd = PyRegex(#"^AVDELNING ([IVX]+) - (.+)$"#)
 }
 
 struct NumNyckel: Comparable {
@@ -313,6 +347,16 @@ private struct Markeringar {
         if s.hasPrefix("/Kapitlet") { kapitlet = true }
         if s.hasPrefix("/Rubriken") { rubriken = true }
     }
+}
+
+private func skalaMarkeringarI(_ block: [String]) -> (Markeringar, [String]) {
+    var mk = Markeringar()
+    var i = 0
+    while i < block.count, RX.markering.match(block[i].strip) != nil {
+        mk.läs(block[i].strip)
+        i += 1
+    }
+    return (mk, Array(block[i...]))
 }
 
 /// Slår ihop hårt radbrutna rader till ett stycke.
@@ -385,6 +429,7 @@ final class Tolkare {
     let idag: String
     private let meta: [String: String]
     private let block: [[String]]
+    private var omtryckDatum: String?
 
     init(dokId: String, text: String, idag: String) {
         self.dokId = dokId
@@ -397,26 +442,38 @@ final class Tolkare {
             .components(separatedBy: "\n")
         let (meta, start) = tolkaHuvud(rader)
         self.meta = meta
-        self.block = delaBlock(Array(rader[min(start, rader.count)...]))
+        var kropp = Array(rader[min(start, rader.count)...])
+        // Omtryck: hela lagen finns två gånger, före och efter ett datum (regeringsformen).
+        if let ny = kropp.firstIndex(where: { RX.omtryckIn.match($0.strip) != nil }) {
+            let datum = normaliseraDatum(RX.omtryckIn.match(kropp[ny].strip)!.group(1)!)
+            if ärGällande(datum, nil, idag) {
+                kropp = Array(kropp[(ny + 1)...])
+            } else {
+                kropp = kropp[..<ny].filter { RX.omtryckUt.match($0.strip) == nil }
+                omtryckDatum = datum
+            }
+        }
+        self.block = delaBlock(kropp)
     }
 
     // -- klassificering av block -----------------------------------------------
 
-    private func skalaMarkeringar(_ block: [String]) -> (Markeringar, [String]) {
-        var mk = Markeringar()
-        var i = 0
-        while i < block.count, RX.markering.match(block[i].strip) != nil {
-            mk.läs(block[i].strip)
-            i += 1
-        }
-        return (mk, Array(block[i...]))
-    }
+    private func skalaMarkeringar(_ block: [String]) -> (Markeringar, [String]) { skalaMarkeringarI(block) }
 
     private func kapitelKandidat(_ rader: [String]) -> (String, String)? {
         guard let första = rader.first, let m = RX.kapitel.match(första.strip) else { return nil }
         let titel = fogaRader([m.group(2)!] + rader.dropFirst())
         if titel.contains("§") || RX.versal.match(titel) == nil || titel.pyLen > 200 { return nil }
         return (m.group(1)!, titel)
+    }
+
+    /// (nummer, titel) om blocket bara är "22 kap." och nästa block är en rubrik.
+    private func ensamtKapitel(_ idx: Int, _ rader: [String]) -> (String, String)? {
+        guard rader.count == 1, let m = RX.kapitelEnsamt.match(rader[0].strip) else { return nil }
+        guard idx + 1 < block.count else { return nil }
+        let nästa = block[idx + 1]
+        if RX.markering.match(nästa[0].strip) != nil || !rubrikform(nästa) { return nil }
+        return (m.group(1)!, fogaRader(nästa))
     }
 
     /// (nummer, rest-rader) om blocket inleder en paragraf.
@@ -450,8 +507,8 @@ final class Tolkare {
         if idx >= block.count { return true }
         let (mk, rader) = skalaMarkeringar(block[idx])
         if mk.finns || mk.kapitlet || mk.rubriken { return true }
-        if let f = rader.first, RX.avdelning.match(f.strip) != nil { return true }
-        return kapitelKandidat(rader) != nil || paragrafKandidat(rader) != nil
+        if let f = rader.first, RX.avdelning.match(f.strip) != nil || RX.avdelningRomersk.match(f.strip) != nil { return true }
+        return kapitelKandidat(rader) != nil || ensamtKapitel(idx, rader) != nil || paragrafKandidat(rader) != nil
     }
 
     private func ärRubrik(_ idx: Int, djup: Int = 0) -> Bool {
@@ -469,6 +526,7 @@ final class Tolkare {
         let titel = meta.removeValue(forKey: "titel") ?? ""
         let lag = Lag(id: dokId, titel: titel, kortnamn: kortnamn, sfsNr: meta["sfsNr"] ?? "",
                       metadata: meta, gällandeDatum: idag)
+        lag.omtryckDatum = omtryckDatum
         var avd = Avdelning(nummer: nil, rubrik: nil, id: nil)
         lag.avdelningar.append(avd)
         var kap: Kapitel?
@@ -484,9 +542,35 @@ final class Tolkare {
             break
         }
 
+        // Lag utan kapitel: paragraferna läggs i ett osynligt kapitel med id "lagtext".
+        let harKapitel = (0..<slut).contains { j in
+            let r = skalaMarkeringar(block[j]).1
+            return kapitelKandidat(r) != nil || ensamtKapitel(j, r) != nil
+        }
+        if !harKapitel {
+            let k = Kapitel(nummer: "", id: "lagtext", rubrik: "")
+            avd.kapitel.append(k)
+            kap = k
+        }
+
         var i = 0
         while i < slut {
             let (mk, rader) = skalaMarkeringar(block[i])
+
+            // Avdelning i formen "AVDELNING I. RUBRIK"
+            if let f = rader.first, let m = RX.avdelningRomersk.match(f.strip), rader.count <= 3 {
+                let titel = fogaRader([m.group(2)!] + rader.dropFirst())
+                let n = lag.avdelningar.filter { $0.nummer != nil }.count + 1
+                avd = Avdelning(nummer: "Avdelning \(m.group(1)!)", rubrik: titel.prefix(1) + titel.dropFirst().lowercased(), id: "avd\(n)")
+                if lag.avdelningar[0].kapitel.isEmpty && lag.avdelningar[0].nummer == nil {
+                    lag.avdelningar[0] = avd
+                } else {
+                    lag.avdelningar.append(avd)
+                }
+                kap = nil; par = nil; lyd = nil
+                i += 1
+                continue
+            }
 
             // Avdelning
             if let f = rader.first, RX.avdelning.match(f.strip) != nil, rader.count == 1 {
@@ -508,7 +592,13 @@ final class Tolkare {
             }
 
             // Kapitel
-            if let (nummer, kapTitel) = kapitelKandidat(rader) {
+            var hoppa = 1
+            var kk = kapitelKandidat(rader)
+            if kk == nil, let e = ensamtKapitel(i, rader) {
+                kk = e
+                hoppa = 2  // rubriken i nästa block hör till kapitlet
+            }
+            if let (nummer, kapTitel) = kk {
                 let nyckel = NumNyckel(nummer)
                 let förra = kap.map { NumNyckel($0.nummer) } ?? .ingen
                 if nyckel > förra || (nyckel == förra && (mk.kapitlet || mk.rubriken)) {
@@ -534,7 +624,7 @@ final class Tolkare {
                         kap = k
                     }
                     par = nil; lyd = nil
-                    i += 1
+                    i += hoppa
                     continue
                 }
             }
@@ -545,7 +635,7 @@ final class Tolkare {
                 let nyckel = NumNyckel(nummer)
                 // Senaste paragrafen i kapitlet, även om en mellanrubrik kommit emellan.
                 par = k.paragrafer.last
-                let förra = par.map { NumNyckel($0.nummer) } ?? .ingen
+                var förra = par.map { NumNyckel($0.nummer) } ?? .ingen
                 var pmk = Markeringar(från: mk.från, till: mk.till, lag: mk.lag)
                 while let r0 = rest.first?.strip, RX.markering.match(r0) == nil, r0.hasPrefix("/") {
                     // "/Träder i kraft …/ Text på samma rad"
@@ -557,6 +647,15 @@ final class Tolkare {
                 while let r0 = rest.first?.strip, RX.markering.match(r0) != nil {
                     pmk.läs(r0)
                     rest.removeFirst()
+                }
+                if let p = par, nyckel == förra, !pmk.finns, p.upphävd, p.lydelser.isEmpty, !rest.isEmpty,
+                   RX.upphävd.match(fogaRader(rest)) == nil {
+                    // Numret återanvänds: "3 c § Har upphävts …" följs av en ny 3 c §.
+                    if let idx = k.innehåll.firstIndex(where: { if case .paragraf(let x) = $0 { x === p } else { false } }) {
+                        k.innehåll.remove(at: idx)
+                    }
+                    par = k.paragrafer.last
+                    förra = par.map { NumNyckel($0.nummer) } ?? .ingen
                 }
                 let nyVersion = par != nil && nyckel == förra && pmk.finns
                 if par != nil, nyckel == förra, !pmk.finns, !rest.isEmpty, RX.upphävd.match(fogaRader(rest)) != nil {
@@ -607,7 +706,12 @@ final class Tolkare {
         // Övergångsbestämmelser
         var aktuell: Övergång?
         if slut + 1 < block.count {
-            for b in block[(slut + 1)...] {
+            var efter = Array(block[(slut + 1)...])
+            if let bIdx = efter.firstIndex(where: { $0.map(\.strip) == ["Bilaga"] }) {
+                lag.bilaga = tolkaBilaga(Array(efter[(bIdx + 1)...]), dokId: dokId)
+                efter = Array(efter[..<bIdx])
+            }
+            for b in efter {
                 if let m = RX.övergångSfs.match(b[0].strip) {
                     let ö = Övergång(sfs: m.group(1)!)
                     lag.övergångsbestämmelser.append(ö)
@@ -627,6 +731,13 @@ final class Tolkare {
 
     private func efterbearbeta(_ lag: Lag) {
         for kap in lag.allaKapitel {
+            if kap.nummer.isEmpty {  // lag utan kapitel: mellanrubrikerna blir ankare i sidopanelen
+                var n = 0
+                for case .rubrik(let r) in kap.innehåll {
+                    n += 1
+                    r.id = "\(kap.id)-r\(n)"
+                }
+            }
             kap.gällande = ärGällande(kap.giltigFrån, kap.giltigTill, idag)
             if !kap.rubrikLydelser.isEmpty {
                 for r in kap.rubrikLydelser { r.gällande = ärGällande(r.giltigFrån, r.giltigTill, idag) }
@@ -639,7 +750,8 @@ final class Tolkare {
                 case .paragraf(let p):
                     for l in p.lydelser {
                         if let sista = l.stycken.last, let m = RX.lagSist.search(sista) {
-                            l.ändradGenom = m.group(1)
+                            l.ändradGenom = m.group(2)
+                            l.ändradForm = m.group(1) == "Lag" ? nil : m.group(1)
                             l.stycken[l.stycken.count - 1] = (sista as NSString).substring(to: m.start).rstrip
                             if l.stycken.last!.isEmpty { l.stycken.removeLast() }
                         }
@@ -655,6 +767,68 @@ final class Tolkare {
             }
         }
     }
+}
+
+private let EKMR_SVENSK_START = "Europeiska konventionen om skydd för de mänskliga rättigheterna"
+
+/// Bilagan till en lag. Europakonventionen får artiklar; övriga blir stycken.
+private func tolkaBilaga(_ block0: [[String]], dokId: String) -> [BilageElement] {
+    var ut: [BilageElement] = []
+    var block = block0
+    var konvention = dokId == "sfs-1994-1219"
+    if konvention {
+        // Bara den svenska översättningen; engelska och franska originaltexter hoppas över.
+        if let start = block.firstIndex(where: { $0[0].strip.hasPrefix(EKMR_SVENSK_START) }) {
+            ut.append(.rubrik(nivå: 2, id: "konventionen", text: fogaRader(block[start])))
+            block = Array(block[(start + 1)...])
+        } else {
+            konvention = false
+        }
+    }
+    var prefix = ""
+    var artikel: Artikel?
+    for b in block {
+        let (mk, rader) = skalaMarkeringarI(b)
+        if mk.finns {
+            ut.append(.status(etikett(från: mk.från, till: mk.till)))
+            artikel = nil
+        }
+        guard let första = rader.first?.strip else { continue }
+        if konvention {
+            if let m = RX.konvAvd.match(första) {
+                let titel = fogaRader([m.group(2)!] + rader.dropFirst())
+                ut.append(.rubrik(nivå: 3, id: "\(prefix)avd\(m.group(1)!)", text: "Avdelning \(m.group(1)!) – " + pyCapitalize(titel)))
+                artikel = nil
+                continue
+            }
+            if let m = RX.protokoll.match(första) {
+                let nr = m.group(2) ?? "1"
+                prefix = "p\(nr)-"
+                ut.append(.rubrik(nivå: 2, id: "protokoll\(nr)", text: fogaRader([m.group(1)!] + rader.dropFirst())))
+                artikel = nil
+                continue
+            }
+            if let m = RX.artikel.match(första) {
+                let titelRader = ((m.group(2) ?? "").isEmpty ? [] : [m.group(2)!]) + rader.dropFirst()
+                let a = Artikel(nummer: m.group(1)!, id: "\(prefix)art\(m.group(1)!)", titel: fogaRader(titelRader))
+                ut.append(.artikel(a))
+                artikel = a
+                continue
+            }
+        }
+        let text = fogaRader(rader)
+        if let artikel {
+            artikel.stycken.append(text)
+        } else {
+            ut.append(.text(text))
+        }
+    }
+    return ut
+}
+
+/// Pythons str.capitalize()
+func pyCapitalize(_ s: String) -> String {
+    s.prefix(1).uppercased() + s.dropFirst().lowercased()
 }
 
 private let RE_BROTT = PyRegex(

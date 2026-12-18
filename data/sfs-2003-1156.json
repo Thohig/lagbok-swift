@@ -1,0 +1,1627 @@
+{
+ "id": "sfs-2003-1156",
+ "titel": "Lag (2003:1156) om överlämnande från Sverige enligt en europeisk arresteringsorder",
+ "kortnamn": "Lagen om europeisk arresteringsorder",
+ "sfsNr": "2003:1156",
+ "metadata": {
+  "sfsNr": "2003:1156",
+  "departement": "Justitiedepartementet BIRS",
+  "utfärdad": "2003-12-18",
+  "ändrad": "t.o.m. SFS 2026:1838",
+  "källa": "Regeringskansliet / Lagrummet",
+  "ändradTom": "2026:1838"
+ },
+ "avdelningar": [
+  {
+   "nummer": null,
+   "rubrik": null,
+   "id": null,
+   "kapitel": [
+    {
+     "nummer": "1",
+     "id": "k1",
+     "rubrik": "Allmänna bestämmelser",
+     "rubrikLydelser": [],
+     "giltigFrån": null,
+     "giltigTill": null,
+     "ändradGenom": null,
+     "gällande": true,
+     "innehåll": [
+      {
+       "nummer": "1",
+       "id": "k1-p1",
+       "lydelser": [
+        {
+         "stycken": [
+          "Denna lag innehåller bestämmelser för genomförande av rådets rambeslut 2002/584/RIF av den 13 juni 2002 om en europeisk arresteringsorder och överlämnande mellan medlemsstaterna, ändrat genom rådets rambeslut 2009/299/RIF. Lagen tillämpas inte i förhållande till en medlemsstat om Europeiska unionen genom ett särskilt beslut har avbrutit tillämpningen av rambeslutet i förhållande till den staten.",
+          "I detta kapitel finns allmänna bestämmelser om en arresteringsorder.",
+          "I 2 kap. finns bestämmelser om förutsättningar för överlämnande.",
+          "I 4 kap. finns bestämmelser om utredning och tvångsmedel vid det inledande förfarandet samt bestämmelser om att lagen i vissa fall inte ska tillämpas i förhållande till Danmark och Finland.",
+          "I 5 kap. finns bestämmelser om beslutsförfarandet vid överlämnande.",
+          "I 6 kap. finns bestämmelser om verkställighet av ett beslut om överlämnande och om beslut om bl.a. utvidgat överlämnande.",
+          "I 7 kap. finns bestämmelser om överförande av en frihetsberövande påföljd till Sverige.",
+          "I 8 kap. finns bestämmelser om återförande av personer som har överlämnats till Sverige och om tillstånd till transport genom Sverige."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2024:43",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "2",
+       "id": "k1-p2",
+       "lydelser": [
+        {
+         "stycken": [
+          "Regeringen meddelar närmare föreskrifter om tillämpningen av denna lag.",
+          "I fråga om utfärdande av en arresteringsorder och om överlämnande till Sverige finns särskilda bestämmelser."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "3",
+       "id": "k1-p3",
+       "lydelser": [
+        {
+         "stycken": [
+          "Med en arresteringsorder avses i denna lag ett rättsligt avgörande, utfärdat av en rättslig myndighet i en medlemsstat i Europeiska unionen, som innebär en begäran om att en rättslig myndighet i en annan sådan stat skall gripa och överlämna en eftersökt person för lagföring eller för verkställighet av en frihetsberövande påföljd."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "4",
+       "id": "k1-p4",
+       "lydelser": [
+        {
+         "stycken": [
+          "En arresteringsorder skall vara upprättad i enlighet med formuläret i bilagan till rambeslutet och innehålla uppgifter om",
+          "1. den eftersöktes identitet och nationalitet,",
+          "2. namn, adress, telefonnummer, telefaxnummer och e-postadress till den utfärdande myndigheten,",
+          "3. en verkställbar dom, ett häktningsbeslut eller ett motsvarande verkställbart beslut,",
+          "4. den brottsliga gärningen, med angivande av tid och plats för gärningen, en beskrivning av omständigheterna kring gärningen samt den eftersöktes delaktighet i gärningen,",
+          "5. brottsrubricering och om gärningen är sådan som anges i bilagan till denna lag,",
+          "6. straffskalan för gärningen eller, om arresteringsordern avser verkställighet av en frihetsberövande påföljd, den påföljd som har dömts ut, och",
+          "7. om möjligt andra rättsliga konsekvenser av gärningen."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      }
+     ]
+    },
+    {
+     "nummer": "2",
+     "id": "k2",
+     "rubrik": "Förutsättningar för överlämnande",
+     "rubrikLydelser": [],
+     "giltigFrån": null,
+     "giltigTill": null,
+     "ändradGenom": null,
+     "gällande": true,
+     "innehåll": [
+      {
+       "text": "Inledande bestämmelse",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "1",
+       "id": "k2-p1",
+       "lydelser": [
+        {
+         "stycken": [
+          "Den som eftersöks enligt en arresteringsorder och som anträffas i Sverige skall, om inte annat sägs i denna lag eller följer av någon annan lag, överlämnas till den utfärdande medlemsstaten. Överlämnande får ske för lagföring eller verkställighet av en frihetsberövande påföljd."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Strafftrösklar",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "2",
+       "id": "k2-p2",
+       "lydelser": [
+        {
+         "stycken": [
+          "Överlämnande får beviljas endast för en gärning",
+          "1. för vilken en frihetsberövande påföljd i ett år eller mer är föreskrivet enligt den utfärdande medlemsstatens lagstiftning, när överlämnandet avser lagföring, eller",
+          "2. för vilken en frihetsberövande påföljd i minst fyra månader har dömts ut, när överlämnandet avser verkställighet av en frihetsberövande påföljd.",
+          "För en gärning som legat till grund för ett utländskt beslut om övervakningsåtgärder enligt lagen (2015:485) om erkännande och uppföljning av beslut om övervakningsåtgärder inom Europeiska unionen ska första stycket 1 inte gälla, om",
+          "1. den eftersökte fanns i den andra staten när det utländska beslutet meddelades, och",
+          "2. uppföljningen pågår i Sverige när arresteringsordern utfärdas.",
+          "Om överlämnande beviljas för en gärning som avses i första eller andra stycket, får överlämnande beviljas även för någon annan gärning än sådana gärningar som anges i första stycket."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2024:43",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Hinder mot överlämnande",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "3",
+       "id": "k2-p3",
+       "lydelser": [
+        {
+         "stycken": [
+          "Överlämnande ska vägras om",
+          "1. en begäran, trots att den utfärdande myndigheten har getts tillfälle att lämna in en komplettering, till form eller innehåll är så bristfällig att den inte utan väsentlig olägenhet kan läggas till grund för en prövning av frågan om överlämnande,",
+          "2. den utfärdande myndigheten inte lämnar sådana garantier som enligt 2 kap. 7 § andra stycket krävs för att överlämnande ska få beviljas,",
+          "3. den eftersökte enligt 5 kap. 4 § ska överlämnas till en annan medlemsstat i Europeiska unionen, Island eller Norge,",
+          "4. den eftersökte ska utlämnas för brott eller om han eller hon ska överlämnas enligt lagen (2002:329) om samarbete med Internationella brottmålsdomstolen,",
+          "5. det enligt 2 kap. 13 § andra stycket brottsbalken skulle strida mot ett villkor som har ställts upp vid utlämning eller överlämnande till Sverige,",
+          "6. det skulle strida mot bestämmelser om immunitet och privilegier, eller",
+          "7. den europeiska arresteringsordern avser verkställighet av en frihetsberövande påföljd och det har beslutats enligt 6 § att påföljden ska verkställas i Sverige."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2024:43",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "4",
+       "id": "k2-p4",
+       "lydelser": [
+        {
+         "stycken": [
+          "Överlämnande ska vägras om",
+          "1. den eftersökte enligt 1 kap. 6 § brottsbalken inte hade kunnat dömas till påföljd för den aktuella gärningen,",
+          "2. det skulle strida mot den europeiska konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna eller de tilläggsprotokoll till konventionen som gäller som lag i Sverige,",
+          "3. gärningen omfattas av nåd eller ett annat beslut enligt 12 kap. 9 § regeringsformen, eller",
+          "4. gärningen har prövats genom en dom som fått laga kraft i en medlemsstat i Europeiska unionen och, vid en fällande dom, påföljden har avtjänats eller är under verkställighet eller inte längre kan verkställas enligt lagstiftningen i domslandet."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2026:1838",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "5",
+       "id": "k2-p5",
+       "lydelser": [
+        {
+         "stycken": [
+          "Överlämnande för en gärning får vägras om",
+          "1. det enligt 20 kap. 7 § rättegångsbalken eller motsvarande bestämmelse i annan lag har beslutats att inte åtala för gärningen,",
+          "2. gärningen har prövats genom en dom som fått laga kraft i en annan stat än en medlemsstat i Europeiska unionen och, vid en fällande dom, påföljden har avtjänats eller är under verkställighet eller inte längre kan verkställas enligt lagstiftningen i domslandet,",
+          "3. en förundersökning har inletts eller ett åtal har väckts i Sverige för gärningen,",
+          "4. gärningen har begåtts i Sverige och påföljd inte längre får dömas ut enligt svensk lag på grund av preskription, eller",
+          "5. den europeiska arresteringsordern avser verkställighet av en frihetsberövande påföljd som har dömts ut efter en förhandling där den eftersökte inte var personligen närvarande och den utfärdande myndigheten inte har bekräftat att något av villkoren i artikel 4a.1 i rambeslutet är uppfyllt."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2026:1838",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "5 a",
+       "id": "k2-p5a",
+       "lydelser": [
+        {
+         "stycken": [
+          "Överlämnande får vägras om den gärning som den europeiska arresteringsordern avser inte motsvarar brott enligt svensk lag.",
+          "Överlämnande får dock inte vägras för en gärning som har begåtts någon annanstans än i Sverige om det i arresteringsordern har angetts att gärningen finns angiven i bilagan till denna lag och det för gärningen enligt den utfärdande medlemsstatens lagstiftning är föreskrivet en frihetsberövande påföljd i tre år eller mer."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2024:43",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Verkställighet i Sverige av en frihetsberövande påföljd",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "6",
+       "id": "k2-p6",
+       "lydelser": [
+        {
+         "stycken": [
+          "Rätten får besluta att den frihetsberövande påföljd som den europeiska arresteringsordern avser ska verkställas i Sverige, om",
+          "1. den eftersökte är svensk medborgare eller bosatt i eller uppehåller sig i Sverige,",
+          "2. den eftersökte begär att påföljden ska verkställas i Sverige,",
+          "3. den eftersöktes sociala återanpassning underlättas om påföljden verkställs i Sverige, och",
+          "4. den utfärdande staten samtycker till att påföljden ska verkställas i Sverige."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2026:1838",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Särskilda villkor vid överlämnande",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "7",
+       "id": "k2-p7",
+       "lydelser": [
+        {
+         "stycken": [
+          "Rätten får besluta att den frihetsberövande påföljd som kan komma att dömas ut i den utfärdande medlemsstaten efter det att den eftersökte har överlämnats för lagföring ska verkställas i Sverige, om",
+          "1. den eftersökte är svensk medborgare eller bosatt i Sverige,",
+          "2. den eftersökte begär att påföljden ska verkställas i Sverige, och",
+          "3. den eftersöktes sociala återanpassning underlättas om påföljden verkställs i Sverige.",
+          "Beslutet ska villkoras av att den utfärdande myndigheten lämnar garantier för att den eftersökte återförs till Sverige för en sådan verkställighet.",
+          "Första och andra stycket gäller även om den europeiska arresteringsordern avser verkställighet av en frihetsberövande påföljd som har dömts ut efter en förhandling där den eftersökte inte var personligen närvarande och den utfärdande myndigheten har bekräftat att den eftersökte har rätt till en ny prövning efter det att han eller hon har överlämnats till den utfärdande medlemsstaten."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2024:43",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      }
+     ]
+    },
+    {
+     "nummer": "3",
+     "id": "k3",
+     "rubrik": "Kapitlet har upphävts genom lag (2024:43).",
+     "rubrikLydelser": [],
+     "giltigFrån": null,
+     "giltigTill": null,
+     "ändradGenom": null,
+     "gällande": true,
+     "innehåll": []
+    },
+    {
+     "nummer": "4",
+     "id": "k4",
+     "rubrik": "Det inledande förfarandet vid överlämnande",
+     "rubrikLydelser": [],
+     "giltigFrån": null,
+     "giltigTill": null,
+     "ändradGenom": null,
+     "gällande": true,
+     "innehåll": [
+      {
+       "text": "Hur ärendet inleds",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "1",
+       "id": "k4-p1",
+       "lydelser": [
+        {
+         "stycken": [
+          "En arresteringsorder får översändas genom Schengens informationssystem (SIS) eller genom ett annat system för eftersökning av personer som är misstänkta för brott.",
+          "Om det är känt att den som eftersöks enligt en arresteringsorder befinner sig på en viss plats i Sverige, får arresteringsordern skickas direkt till behörig åklagare. Detta skall ske skriftligen genom post, bud eller telefax. Efter överenskommelse i det enskilda fallet får dock översändandet ske på annat sätt.",
+          "Riksåklagaren bestämmer vilka åklagare som är behöriga att handlägga ärenden enligt denna lag."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "2",
+       "id": "k4-p2",
+       "lydelser": [
+        {
+         "stycken": [
+          "En arresteringsorder ska vara skriven på svenska, danska, norska eller engelska eller vara åtföljd av en översättning till något av dessa språk, och i övrigt till form och innehåll vara sådan som anges i 1 kap. 4 §.",
+          "En efterlysning som är registrerad i SIS, utan att åtföljas av en kopia av arresteringsordern, eller i ett annat system för eftersökning av personer och som gäller utlämning eller överlämnande till en medlemsstat i Europeiska unionen, ska jämställas med en arresteringsorder i avvaktan på att en sådan order översänds."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2010:382",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "2 a",
+       "id": "k4-p2a",
+       "lydelser": [
+        {
+         "stycken": [
+          "När en begäran till form eller innehåll är så bristfällig att den inte utan väsentlig olägenhet kan läggas till grund för en prövning av frågan om överlämnande, skall åklagaren ge den utfärdande myndigheten möjlighet att inom viss tid inkomma med komplettering."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2006:348",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Utredningen",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "3",
+       "id": "k4-p3",
+       "lydelser": [
+        {
+         "stycken": [
+          "Om en arresteringsorder har skickats direkt enligt 1 § eller om det på annat sätt framkommer att den som eftersöks enligt en arresteringsorder befinner sig på en viss plats i Sverige, ska åklagaren utreda om det finns förutsättningar för överlämnande från Sverige. När den som begärs överlämnad för lagföring är under arton år ska det dessutom utredas om lagföringen kan ske i Sverige.",
+          "Vid utredningen tillämpas bestämmelserna om förundersökning i brottmål, om inte annat sägs i denna lag.",
+          "Utredningen ska bedrivas skyndsamt. Den tidsfrist som kan komma att gälla för tingsrätten enligt 5 kap. 3 § ska beaktas vid utredningen.",
+          "Om den eftersökte skyddas av privilegier eller immunitet som riksdagen eller en svensk myndighet kan upphäva, ska åklagaren snarast möjligt begära att privilegierna eller immuniteten upphävs."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2026:1838",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "3 a",
+       "id": "k4-p3a",
+       "lydelser": [
+        {
+         "stycken": [
+          "För att lokalisera någon som är anhållen eller häktad enligt denna lag får AI-system för ansiktsigenkänning eller annan biometrisk fjärridentifiering i realtid användas i syfte att verkställa frihetsberövandet. Användningen får ske enligt 4 § 4 lagen (2026:806) om användning av AI-system för ansiktsigenkänning i realtid för brottsbekämpande ändamål. Vid sådan användning tillämpas bestämmelserna i den lagen med undantag för 7 § andra stycket."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2026:810",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Lagens tillämpning i förhållande till de nordiska staterna i vissa fall",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "4",
+       "id": "k4-p4",
+       "lydelser": [
+        {
+         "stycken": [
+          "En arresteringsorder utfärdad av en annan nordisk stat ska, om den eftersökte befinner sig i Sverige, betraktas som en nordisk arresteringsorder."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2011:1177",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Tvångsmedel",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "5",
+       "id": "k4-p5",
+       "lydelser": [
+        {
+         "stycken": [
+          "Åklagaren ska anhålla den eftersökte om det inte saknas risk för att denne avviker eller på annat sätt undandrar sig ett överlämnande. Ett anhållande ska även ske om det finns risk för att den eftersökte, genom att undanröja bevis eller på något annat sätt, försvårar utredningen av en gärning som omfattas av arresteringsordern.",
+          "Ett anhållande enligt första stycket får inte ske om det kan antas att förutsättningar för ett överlämnande saknas.",
+          "Den som inte har fyllt arton år får anhållas endast om det finns synnerliga skäl.",
+          "Om det finns skäl för anhållande enligt första-tredje styckena men det är tillräckligt att den eftersökte meddelas ett reseförbud eller att det föreskrivs en anmälningsskyldighet, ska en sådan åtgärd beslutas i stället för anhållande. I fall som avses i 24 kap. 4 § rättegångsbalken ska övervakning ersätta ett anhållande.",
+          "Om det finns skäl för anhållande enligt första-tredje styckena får en polisman, en tulltjänsteman eller en kustbevakningstjänsteman i brådskande fall gripa den eftersökte även utan ett anhållningsbeslut."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2024:742",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "6",
+       "id": "k4-p6",
+       "lydelser": [
+        {
+         "stycken": [
+          "När någon har gripits, anhållits, meddelats reseförbud eller anmälningsskyldighet tillämpas samma regler som vid motsvarande åtgärd under en svensk förundersökning. För sådana tvångsmedel gäller dock de förutsättningar som anges i 5 §. För rättens beslut om häktning gäller de förutsättningar som enligt 5 § gäller för anhållande. Vad som sägs i rättegångsbalken om tid för väckande av åtal skall inte tillämpas.",
+          "Ett beslut om anhållande eller häktning skall upphävas, om ett fortsatt frihetsberövande skulle vara oskäligt med hänsyn till den tid frihetsberövandet har pågått och den påföljd som har utdömts eller som kan komma att utdömas om den eftersökte döms för gärningen."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "7",
+       "id": "k4-p7",
+       "lydelser": [
+        {
+         "stycken": [
+          "Innehåller en arresteringsorder en ansökan om beslag tillämpas i denna del bestämmelserna i lagen (2000:562) om internationell rättslig hjälp i brottmål.",
+          "Om det påträffas sådana föremål som på grund av den uppgivna gärningen skulle kunna tas i beslag och överlämnas enligt 4 kap. 19 § lagen om internationell rättslig hjälp i brottmål, får föremålen även utan en särskild ansökan tas i beslag genom beslut av åklagaren eller den som griper den eftersökte. Har beslag skett tillämpas 4 kap. 16 § andra stycket den lagen.",
+          "I samband med att den eftersökte frihetsberövas får husrannsakan göras för att söka efter föremål som får tas i beslag. Ett förordnande om husrannsakan meddelas av åklagaren. Om det är fara i dröjsmål får en polisman, en tulltjänsteman eller en kustbevakningstjänsteman göra husrannsakan även utan ett sådant förordnande."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2024:742",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Offentlig försvarare",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "8",
+       "id": "k4-p8",
+       "lydelser": [
+        {
+         "stycken": [
+          "En offentlig försvarare ska förordnas om den eftersökte begär det, är under arton år eller i annat fall bedöms vara i behov av en försvarare.",
+          "Om ett överlämnande beviljas har den eftersökte rätt till biträde av en offentlig försvarare fram till dess att ett beslut om överlämnande har verkställts."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2019:177",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Samtycke och medgivande",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "9",
+       "id": "k4-p9",
+       "lydelser": [
+        {
+         "stycken": [
+          "Den eftersökte skall så snart det kan ske tillfrågas om han eller hon samtycker till överlämnande. I sådant fall skall den eftersökte också tillfrågas om han eller hon medger att i den utfärdande medlemsstaten lagföras eller straffas för gärningar som har begåtts före överlämnandet, men som inte omfattas av arresteringsordern. Den eftersökte skall upplysas om innebörden av att samtycke och medgivande lämnas.",
+          "En återkallelse av ett samtycke skall beaktas om den görs innan rätten har meddelat beslut i fråga om överlämnande. En återkallelse av ett medgivande som sägs i första stycket skall beaktas om den görs innan beslutet om överlämnande har verkställts."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      }
+     ]
+    },
+    {
+     "nummer": "5",
+     "id": "k5",
+     "rubrik": "Beslutsförfarandet vid överlämnande",
+     "rubrikLydelser": [],
+     "giltigFrån": null,
+     "giltigTill": null,
+     "ändradGenom": null,
+     "gällande": true,
+     "innehåll": [
+      {
+       "text": "Beslutande myndighet",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "1",
+       "id": "k5-p1",
+       "lydelser": [
+        {
+         "stycken": [
+          "Tingsrätten beslutar efter framställning av åklagaren i frågan om överlämnande.",
+          "Åklagaren får dock, innan han begärt rättens prövning, avslå en begäran om överlämnande med stöd av 2 kap. 3 § 1.",
+          "I fråga om tingsrättens behörighet tillämpas 19 kap. rättegångsbalken."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Rättens prövning",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "2",
+       "id": "k5-p2",
+       "lydelser": [
+        {
+         "stycken": [
+          "Vid rättens handläggning tillämpas reglerna om domstols handläggning i brottmål, om inte annat sägs i denna lag. Handläggningen ska ske med skyndsamhet.",
+          "Tingsrätten ska för prövningen av frågan om överlämnande hålla en förhandling. En förhandling behöver dock inte hållas om det är uppenbart att överlämnande inte ska beviljas, om den eftersökte samtycker till överlämnande eller om han eller hon begär att ärendet avgörs på handlingarna.",
+          "Till förhandlingen ska åklagaren och den eftersökte kallas. Är den eftersökte anhållen eller häktad ska han eller hon inställas."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2011:1177",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "3",
+       "id": "k5-p3",
+       "lydelser": [
+        {
+         "stycken": [
+          "Tingsrätten ska meddela beslut i fråga om överlämnande senast trettio dagar efter det att den eftersökte har gripits eller, när något gripande i ärendet inte har skett, senast trettio dagar efter det att den eftersökte har underrättats om innehållet i arresteringsordern.",
+          "Om den eftersökte samtycker till ett överlämnande, ska beslutet meddelas senast tio dagar efter det att samtycket har lämnats.",
+          "Om den eftersökte har skyddats av privilegier eller immunitet avseende rättsliga förfaranden eller verkställighet i Sverige, ska fristerna i första och andra styckena räknas från och med den dag tingsrätten har informerats om att privilegierna eller immuniteten upphört.",
+          "Om det finns särskilda skäl får tingsrätten meddela sitt beslut senare än vad som sägs i första eller andra stycket."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2026:1838",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Konkurrerande framställningar",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "4",
+       "id": "k5-p4",
+       "lydelser": [
+        {
+         "stycken": [
+          "Om två eller flera medlemsstater har utfärdat arresteringsorder eller en eller flera av dessa stater har utfärdat arresteringsorder samt en eller flera nordiska stater har utfärdat nordisk arresteringsorder beträffande samma person, ska ärendena prövas i ett sammanhang vid den tingsrätt som ska handlägga det först inkomna ärendet.",
+          "Inkommer en ny arresteringsorder efter rättens beslut om överlämnande men innan beslutet har vunnit laga kraft, får hovrätten eller, om ärendet överklagats dit, Högsta domstolen på yrkande av åklagaren besluta att tingsrätten ska pröva ärendena i ett sammanhang.",
+          "Prövningen av vilken av flera arresteringsorder som ska beviljas ska ske med särskild hänsyn till gärningarnas beskaffenhet och platsen där de ägt rum, de tidpunkter då varje arresteringsorder utfärdades samt om de avser lagföring eller verkställighet av en frihetsberövande påföljd."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2011:1177",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "5",
+       "id": "k5-p5",
+       "lydelser": [
+        {
+         "stycken": [
+          "Om det beträffande den eftersökte pågår ett ärende om utlämning för brott eller om överlämnande enligt lagen (2002:329) om samarbete med Internationella brottmålsdomstolen skall prövningen av frågan om överlämnande enligt denna lag anstå till dess beslut har meddelats i det andra ärendet."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Åtgärder före beslut om överlämnande",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "5 a",
+       "id": "k5-p5a",
+       "lydelser": [
+        {
+         "stycken": [
+          "Före ett beslut om överlämnande i fråga om en arresteringsorder som avser lagföring, ska rätten på begäran av den utfärdande myndigheten besluta att den eftersökte antingen",
+          "1. hörs av en åklagare enligt bestämmelserna om förundersökning i brottmål, om inte något annat följer av denna lag, eller",
+          "2. överförs tillfälligt till den utfärdande medlemsstaten på villkor att han eller hon ska återföras till Sverige för att närvara vid en förhandling som rör överlämnandet.",
+          "Ett förhör eller ett överförande av den eftersökte ska genomföras enligt villkor som fastställs i samförstånd med den utfärdande myndigheten.",
+          "En företrädare för den utfärdande medlemsstaten ska delta vid ett förhör enligt första stycket 1 och får med åklagarens samtycke ställa frågor direkt till den som hörs."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2026:1838",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "5 b",
+       "id": "k5-p5b",
+       "lydelser": [
+        {
+         "stycken": [
+          "Tingsrätten ska för prövningen av en begäran om tillfälligt överförande eller hörande i avvaktan på beslut om överlämnande hålla förhandling om den eftersökte begär det och det inte är uppenbart obehövligt.",
+          "Till förhandlingen ska åklagaren och den eftersökte kallas. Är den eftersökte anhållen eller häktad ska han eller hon inställas."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2026:1838",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "5 c",
+       "id": "k5-p5c",
+       "lydelser": [
+        {
+         "stycken": [
+          "Polismyndigheten ska biträda vid verkställighet av ett beslut om tillfälligt överförande. Om den som ska överföras är på fri fot får han eller hon, om det bedöms vara nödvändigt för att överförandet ska kunna genomföras, omhändertas och tas i förvar av Polismyndigheten, dock längst under 96 timmar."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2026:1838",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Andra frågor som tas upp i rättens beslut",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "6",
+       "id": "k5-p6",
+       "lydelser": [
+        {
+         "stycken": [
+          "Om garantier som avses i 2 kap. 7 § har lämnats av en utländsk myndighet, ska rätten i beslutet om överlämnande ange att ett villkor för överlämnandet är att garantierna kommer att uppfyllas.",
+          "Beslut i fråga om överlämnande av föremål som enligt 4 kap. 7 § har tagits i beslag ska om möjligt meddelas av rätten i samband med beslutet i fråga om överlämnande av den eftersökte."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2024:43",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "7",
+       "id": "k5-p7",
+       "lydelser": [
+        {
+         "stycken": [
+          "I beslut om att den eftersökte skall överlämnas skall rätten pröva om beslut om tvångsmedel skall gälla till dess beslutet om överlämnande har verkställts. Tingsrätten får besluta om tvångsmedel även efter ett beslut om att den eftersökte skall överlämnas."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Kostnader för offentlig försvarare",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "8",
+       "id": "k5-p8",
+       "lydelser": [
+        {
+         "stycken": [
+          "Kostnaderna för en offentlig försvarare skall stanna på staten."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Överklagande",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "9",
+       "id": "k5-p9",
+       "lydelser": [
+        {
+         "stycken": [
+          "Ett beslut att inte bevilja överlämnande i fall som avses i 2 kap. 3 § 7 får inte överklagas. Har den eftersökte samtyckt till överlämnande enligt 4 kap. 9 § får beslutet om överlämnande inte heller överklagas.",
+          "För att hovrätten ska pröva tingsrättens beslut krävs prövningstillstånd, om beslutet innebär att ärendet avgörs eller utgör ett sådant beslut som får överklagas endast i samband med överklagande av ett slutligt beslut."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2026:1838",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      }
+     ]
+    },
+    {
+     "nummer": "6",
+     "id": "k6",
+     "rubrik": "Verkställighet av beslut om överlämnande och efterföljande beslut",
+     "rubrikLydelser": [],
+     "giltigFrån": null,
+     "giltigTill": null,
+     "ändradGenom": null,
+     "gällande": true,
+     "innehåll": [
+      {
+       "text": "Verkställighet",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "1",
+       "id": "k6-p1",
+       "lydelser": [
+        {
+         "stycken": [
+          "Ett beslut om överlämnande ska verkställas inom tio dagar från det att beslutet har fått laga kraft. Verkställighet sker genom att den som ska överlämnas hämtas av den utfärdande medlemsstaten, om den utfärdande medlemsstaten inte har kommit överens med den verkställande medlemsstaten om något annat.",
+          "Rätten får i samband med beslutet om överlämnande bestämma att överlämnandet ska verkställas vid en viss senare tidpunkt",
+          "1. om den som ska överlämnas ska",
+          "a) avtjäna en påföljd som har dömts ut i Sverige för en annan gärning än den som beslutet om överlämnande avser, eller",
+          "b) lagföras i Sverige för en annan gärning än den som beslutet om överlämnande avser, eller avtjäna den påföljd som döms ut med anledning av lagföringen, eller",
+          "2. om det finns starka humanitära skäl.",
+          "I stället för att skjuta upp verkställigheten i fall som avses i andra stycket 1 får rätten besluta att överlämnandet till den utfärdande medlemsstaten ska ske på sådana villkor om återförande som fastställs i samförstånd med den utfärdande myndigheten."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2024:43",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "1 a",
+       "id": "k6-p1a",
+       "lydelser": [
+        {
+         "stycken": [
+          "På begäran av åklagare får rätten, efter sitt beslut enligt 1 § andra stycket 1, besluta att skjuta upp verkställigheten ytterligare en tid eller besluta om överlämnande enligt 1 § tredje stycket."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2024:43",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "2",
+       "id": "k6-p2",
+       "lydelser": [
+        {
+         "stycken": [
+          "Åklagaren kan efter samråd med den utfärdande myndigheten besluta att verkställigheten skall ske vid en viss senare tidpunkt än den som följer av 1 §",
+          "1. om omständigheter som ligger utanför de berörda staternas kontroll hindrar ett överlämnande, eller",
+          "2. om det efter rättens beslut om överlämnande har tillkommit starka humanitära skäl."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "3",
+       "id": "k6-p3",
+       "lydelser": [
+        {
+         "stycken": [
+          "Den som skall överlämnas och är underkastad tvångsmedel kan begära att en förhandling för prövning av tvångsmedelsfrågan skall äga rum i tingsrätten inom tre veckor från det att beslut i den frågan senast har meddelats."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "4",
+       "id": "k6-p4",
+       "lydelser": [
+        {
+         "stycken": [
+          "Om den som ska överlämnas avger en förklaring om att han eller hon avstår från överklagande och medger att beslutet om överlämnande får verkställas, får verkställighet ske även om beslutet inte har fått laga kraft. I fråga om en sådan förklaring tillämpas 11 § andra stycket samt 12 § och 13 § första stycket strafftidslagen (2018:1251)."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2018:1258",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "5",
+       "id": "k6-p5",
+       "lydelser": [
+        {
+         "stycken": [
+          "Polismyndigheten ska biträda vid verkställighet av ett beslut om överlämnande. Om den som ska överlämnas är på fri fot får han eller hon, om det bedöms vara nödvändigt för att överlämnandet ska kunna genomföras, omhändertas och tas i förvar av Polismyndigheten, dock längst under 96 timmar."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2024:43",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "6",
+       "id": "k6-p6",
+       "lydelser": [
+        {
+         "stycken": [
+          "Är den som skall överlämnas frihetsberövad och sker inte verkställigheten inom den tid som följer av 1 § eller, när åklagaren har fattat ett beslut enligt 2 §, inom tio dagar från den beslutade tidpunkten, skall han eller hon försättas på fri fot. Detsamma gäller om den utfärdande myndigheten återkallar arresteringsordern."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": null,
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "7",
+       "id": "k6-p7",
+       "lydelser": [
+        {
+         "stycken": [
+          "Den domstol som har meddelat ett beslut om överlämnande som fått laga kraft ska på begäran av åklagaren upphäva beslutet om den utfärdande myndigheten återkallar arresteringsordern."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2024:43",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Tillstånd till utvidgat överlämnande och vidareöverlämnande",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "8",
+       "id": "k6-p8",
+       "lydelser": [
+        {
+         "stycken": [
+          "Ett ärende prövas enligt 2, 4 eller 5 kap., om ett överlämnande har beviljats enligt denna lag och en rättslig myndighet i den medlemsstat dit överlämnandet har skett gör en framställning till åklagaren om tillstånd att",
+          "1. lagföra eller straffa den som har överlämnats även för gärningar som inte omfattades av överlämnandet, eller",
+          "2. till en annan medlemsstat i Europeiska unionen, Island eller Norge överlämna den som har överlämnats från Sverige.",
+          "Behörig tingsrätt är den som prövade frågan om överlämnande.",
+          "Det som i 2, 4 och 5 kap. sägs om tvångsmedel och frister ska inte tillämpas i de fall som avses i första stycket. Offentlig försvarare ska förordnas för den som har överlämnats. Den som har överlämnats ska ges tillfälle att yttra sig över framställningen. Tingsrätten prövar om det finns skäl att hålla en muntlig förhandling.",
+          "Ett beslut enligt första stycket ska fattas inom trettio dagar från det att åklagaren har tagit emot framställningen."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2026:1838",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Tillstånd till vidareutlämning",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "9",
+       "id": "k6-p9",
+       "lydelser": [
+        {
+         "stycken": [
+          "En framställning om rätt att till en stat utanför Europeiska unionen, Island eller Norge utlämna den som tidigare har överlämnats från Sverige till en medlemsstat i Europeiska unionen prövas av regeringen med tillämpning av 24 § lagen (1957:668) om utlämning för brott."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2011:1177",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      }
+     ]
+    },
+    {
+     "nummer": "7",
+     "id": "k7",
+     "rubrik": "Överförande av verkställighet av en frihetsberövande påföljd till Sverige",
+     "rubrikLydelser": [],
+     "giltigFrån": null,
+     "giltigTill": null,
+     "ändradGenom": null,
+     "gällande": true,
+     "innehåll": [
+      {
+       "nummer": "1",
+       "id": "k7-p1",
+       "lydelser": [
+        {
+         "stycken": [
+          "Om rätten med stöd av 2 kap. 6 § eller 7 § första stycket har beslutat att en frihetsberövande påföljd ska verkställas i Sverige, tillämpas lagen (2015:96) om erkännande och verkställighet av frihetsberövande påföljder inom Europeiska unionen, med undantag för 3 kap. 1-5 §§ den lagen. Vid tillämpning av 3 kap. 15 § den lagen krävs inte någon begäran från behörig myndighet i den andra staten för att tvångsmedel ska få användas.",
+          "Om rätten med stöd av 2 kap. 6 § har beslutat att den frihetsberövande påföljden ska verkställas i Sverige, får en fråga om häktning enligt 3 kap. 15 och 16 §§ lagen om erkännande och verkställighet av frihetsberövande påföljder inom Europeiska unionen tas upp på yrkande av åklagaren utan ett föregående beslut om anhållande.",
+          "Om rätten med stöd av 2 kap. 6 § har beslutat att en frihetsberövande påföljd ska verkställas i Sverige, ska en verkställbarhetsförklaring inte beslutas om den utfärdande medlemsstaten därefter motsätter sig att verkställigheten överförs."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2026:1838",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "2",
+       "id": "k7-p2",
+       "lydelser": [],
+       "upphävd": true,
+       "upphävdGenom": "2015:102",
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "3",
+       "id": "k7-p3",
+       "lydelser": [],
+       "upphävd": true,
+       "upphävdGenom": "2015:102",
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "4",
+       "id": "k7-p4",
+       "lydelser": [],
+       "upphävd": true,
+       "upphävdGenom": "2015:102",
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "5",
+       "id": "k7-p5",
+       "lydelser": [],
+       "upphävd": true,
+       "upphävdGenom": "2015:102",
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "6",
+       "id": "k7-p6",
+       "lydelser": [],
+       "upphävd": true,
+       "upphävdGenom": "2015:102",
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "7",
+       "id": "k7-p7",
+       "lydelser": [],
+       "upphävd": true,
+       "upphävdGenom": "2015:102",
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "nummer": "8",
+       "id": "k7-p8",
+       "lydelser": [],
+       "upphävd": true,
+       "upphävdGenom": "2015:102",
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      }
+     ]
+    },
+    {
+     "nummer": "8",
+     "id": "k8",
+     "rubrik": "Övriga bestämmelser",
+     "rubrikLydelser": [],
+     "giltigFrån": null,
+     "giltigTill": null,
+     "ändradGenom": null,
+     "gällande": true,
+     "innehåll": [
+      {
+       "text": "Återförande av en person som har överförts tillfälligt eller överlämnats till Sverige",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "1",
+       "id": "k8-p1",
+       "lydelser": [
+        {
+         "stycken": [
+          "Polismyndigheten ska ansvara för att återföra en person som",
+          "1. har överförts tillfälligt till Sverige i avvaktan på beslut om överlämnande, eller",
+          "2. har överlämnats till Sverige för att lagföras här på villkor att personen senare återförs till den andra staten.",
+          "Om den som ska återföras är på fri fot får han eller hon, om det bedöms vara nödvändigt för att återförandet ska kunna genomföras, omhändertas och tas i förvar av Polismyndigheten, dock längst under 96 timmar."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2026:1838",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Tillstånd till transport genom Sverige",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "2",
+       "id": "k8-p2",
+       "lydelser": [
+        {
+         "stycken": [
+          "Begärs tillstånd till transport genom Sverige av någon som överlämnas på grund av en arresteringsorder eller som utlämnas till en annan medlemsstat i Europeiska unionen, Island eller Norge ska Polismyndigheten bevilja sådant tillstånd och ange under vilka villkor transporten får ske.",
+          "Har tillstånd meddelats enligt första stycket får Polismyndigheten, om det är nödvändigt för att transporten ska kunna genomföras, omhänderta och ta i förvar den som överlämnas eller utlämnas, dock längst under 48 timmar.",
+          "Om en oplanerad mellanlandning sker i Sverige, får Polismyndigheten, om det är nödvändigt för att transporten ska kunna genomföras, omhänderta och ta i förvar den som överlämnas eller utlämnas, dock längst till dess en begäran om tillstånd till transport har prövats. Om tillstånd till transport inte begärs inom 96 timmar från landningen, ska personen omedelbart friges.",
+          "Om tillstånd meddelas, gäller därefter bestämmelserna i andra stycket. Tidsfristen ska räknas från det att tillstånd meddelats."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2014:641",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      },
+      {
+       "text": "Transport i Sverige",
+       "giltigFrån": null,
+       "giltigTill": null,
+       "gällande": true,
+       "typ": "rubrik",
+       "id": null
+      },
+      {
+       "nummer": "3",
+       "id": "k8-p3",
+       "lydelser": [
+        {
+         "stycken": [
+          "Om en svensk myndighet har utfärdat en europeisk arresteringsorder och den andra medlemsstaten har beslutat om ett tillfälligt överförande eller om ett överlämnande till Sverige, ska Polismyndigheten ansvara för transporten i Sverige."
+         ],
+         "giltigFrån": null,
+         "giltigTill": null,
+         "ändradGenom": "2026:1838",
+         "gällande": true,
+         "ändradForm": null
+        }
+       ],
+       "upphävd": false,
+       "upphävdGenom": null,
+       "brottsbeteckningar": [],
+       "typ": "paragraf"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "övergångsbestämmelser": [
+  {
+   "sfs": "2003:1156",
+   "stycken": [
+    "1. Denna lag träder i kraft den 1 januari 2004. Lagen skall dock inte tilllämpas i förhållande till en medlemsstat i Europeiska unionen som när ärendet inleds inte har genomfört rambeslutet om en europeisk arresteringsorder och överlämnande mellan medlemsstaterna.",
+    "2. Lagen tillämpas inte vid handläggningen av ett ärende om utlämning av den eftersökte till en medlemsstat i Europeiska unionen enligt lagen (1957:668) om utlämning för brott eller till Danmark eller Finland enligt lagen (1959:254) om utlämning för brott till Danmark, Finland, Island och Norge, om ärendet har inletts vid ikraftträdandet.",
+    "3. Har någon utlämnats från Sverige till en medlemsstat i Europeiska unionen och begärs tillstånd till en åtgärd som avses i 6 kap. 8 §, skall den bestämmelsen tillämpas. En sådan begäran prövas av Stockholms tingsrätt.",
+    "4. Har upphävts genom lag (2006:348)."
+   ]
+  },
+  {
+   "sfs": "2011:1177",
+   "stycken": [
+    "1. Denna lag träder i kraft den dag regeringen bestämmer. De nya bestämmelserna får sättas i kraft vid olika tidpunkter.",
+    "2. Äldre bestämmelser gäller för ärenden som har inletts före ikraftträdandet."
+   ]
+  },
+  {
+   "sfs": "2015:102",
+   "stycken": [
+    "1. Denna lag träder i kraft den 1 april 2015.",
+    "2. Äldre bestämmelser gäller för ärenden som inletts före ikraftträdandet.",
+    "3. Äldre bestämmelser tillämpas vid handläggningen av ett ärende i förhållande till en medlemsstat inom Europeiska unionen som när ärendet inleds inte har genomfört rådets rambeslut 2008/909/RIF av den 27 november 2008 om tillämpning av principen om ömsesidigt erkännande på brottmålsdomar avseende fängelse eller andra frihetsberövande åtgärder i syfte att verkställa dessa inom Europeiska unionen.",
+    "4. Äldre bestämmelser tillämpas i förhållande till en medlemsstat inom Europeiska unionen som avgett en förklaring enligt artikel 28.2 i rambeslut 2008/909/RIF av den 27 november 2008 om tillämpning av principen om ömsesidigt erkännande på brottmålsdomar avseende fängelse eller andra frihetsberövande åtgärder i syfte att verkställa dessa inom Europeiska unionen om att i förhållande till en dom som fått laga kraft före ett visst datum ska rambeslutet inte tillämpas."
+   ]
+  },
+  {
+   "sfs": "2018:1258",
+   "stycken": [
+    "1. Denna lag träder i kraft den 1 april 2019.",
+    "2. Bestämmelserna i 6 kap. 4 § i den äldre lydelsen gäller fortfarande för prövning av en förklaring som lämnats före ikraftträdandet."
+   ]
+  },
+  {
+   "sfs": "2024:43",
+   "stycken": [
+    "1. Denna lag träder i kraft den 1 mars 2024.",
+    "2. Äldre bestämmelser gäller för ärenden som har inletts före ikraftträdandet."
+   ]
+  }
+ ],
+ "gällandeDatum": "2026-12-18",
+ "bilaga": [
+  {
+   "typ": "text",
+   "text": "Gärningar som avses i 2 kap. 5 a § andra stycket i lagen:"
+  },
+  {
+   "typ": "text",
+   "text": "1. Deltagande i en kriminell organisation"
+  },
+  {
+   "typ": "text",
+   "text": "2. Terrorism"
+  },
+  {
+   "typ": "text",
+   "text": "3. Människohandel"
+  },
+  {
+   "typ": "text",
+   "text": "4. Sexuellt utnyttjande av barn samt barnpornografi"
+  },
+  {
+   "typ": "text",
+   "text": "5. Olaglig handel med narkotika och psykotropa ämnen"
+  },
+  {
+   "typ": "text",
+   "text": "6. Olaglig handel med vapen, ammunition och sprängämnen"
+  },
+  {
+   "typ": "text",
+   "text": "7. Korruption"
+  },
+  {
+   "typ": "text",
+   "text": "8. Bedrägeri, inbegripet bedrägeri som riktar sig mot Europeiska gemenskapernas ekonomiska intressen enligt konventionen av den 26 juli 1995 om skydd av Europeiska gemenskapernas finansiella intressen"
+  },
+  {
+   "typ": "text",
+   "text": "9. Penningtvätt10. Penningförfalskning, inklusive förfalskning av euron"
+  },
+  {
+   "typ": "text",
+   "text": "11. IT-brottslighet"
+  },
+  {
+   "typ": "text",
+   "text": "12. Miljöbrott, inbegripet olaglig handel med hotade djurarter, växtarter och växtsorter"
+  },
+  {
+   "typ": "text",
+   "text": "13. Hjälp till olovlig inresa och olovlig vistelse"
+  },
+  {
+   "typ": "text",
+   "text": "14. Mord och grov misshandel"
+  },
+  {
+   "typ": "text",
+   "text": "15. Olaglig handel med mänskliga organ och vävnader"
+  },
+  {
+   "typ": "text",
+   "text": "16. Människorov, olaga frihetsberövande och tagande av gisslan"
+  },
+  {
+   "typ": "text",
+   "text": "17. Rasism och främlingsfientlighet"
+  },
+  {
+   "typ": "text",
+   "text": "18. Organiserad stöld och väpnat rån"
+  },
+  {
+   "typ": "text",
+   "text": "19. Olaglig handel med kulturföremål, inbegripet antikviteter och konstverk"
+  },
+  {
+   "typ": "text",
+   "text": "20. Svindleri"
+  },
+  {
+   "typ": "text",
+   "text": "21. Beskyddarverksamhet och utpressning"
+  },
+  {
+   "typ": "text",
+   "text": "22. Förfalskning och piratkopiering"
+  },
+  {
+   "typ": "text",
+   "text": "23. Förfalskning av administrativa dokument och handel med sådana förfalskningar"
+  },
+  {
+   "typ": "text",
+   "text": "24. Förfalskning av betalningsmedel"
+  },
+  {
+   "typ": "text",
+   "text": "25. Olaglig handel med hormonsubstanser och andra tillväxtsubstanser"
+  },
+  {
+   "typ": "text",
+   "text": "26. Olaglig handel med nukleära och radioaktiva ämnen"
+  },
+  {
+   "typ": "text",
+   "text": "27. Handel med stulna fordon"
+  },
+  {
+   "typ": "text",
+   "text": "28. Våldtäkt"
+  },
+  {
+   "typ": "text",
+   "text": "29. Mordbrand"
+  },
+  {
+   "typ": "text",
+   "text": "30. Brott som omfattas av Internationella brottmålsdomstolens behörighet"
+  },
+  {
+   "typ": "text",
+   "text": "31. Kapning av flygplan eller fartyg"
+  },
+  {
+   "typ": "text",
+   "text": "32. Sabotage Lag (2024:43)."
+  }
+ ],
+ "omtryckDatum": null,
+ "upphävd": null,
+ "upphävdGenom": null
+}

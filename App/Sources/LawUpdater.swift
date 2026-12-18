@@ -45,6 +45,7 @@ enum LawUpdater {
         var updated: [(name: String, sfs: String?)] = []
         var unchanged: [String] = []
         var failed: [(name: String, reason: String)] = []
+        var repealed: [(name: String, text: String)] = []
     }
 
     enum UpdateError: LocalizedError {
@@ -77,15 +78,9 @@ enum LawUpdater {
         return data
     }
 
-    /// "t.o.m. SFS 2026:1976" i dokumentets metadata, utan att hämta hela texten.
-    private static func latestAmendment(_ id: String) async throws -> String? {
-        let data = try await fetch(id, "json")
-        guard let json = try JSONSerialization.jsonObject(with: data) as? [String: Any],
-              let status = json["dokumentstatus"] as? [String: Any],
-              let dokument = status["dokument"] as? [String: Any],
-              let subtitel = dokument["subtitel"] as? String
-        else { return nil }
-        return PyRegex(#"(\d{4}:\d+)"#).search(subtitel)?.group(1)
+    /// Dokumentets metadata ("t.o.m. SFS …", upphävande), utan att hämta hela texten.
+    private static func metadata(_ id: String) async throws -> LagBygge.Metadata {
+        LagBygge.Metadata(json: try await fetch(id, "json"))
     }
 
     /// Antal paragrafer i en befintlig HTML-fil, för rimlighetskontrollen.
@@ -104,13 +99,26 @@ enum LawUpdater {
     ) async throws -> Report {
         var report = Report()
         var built: [String: LagBygge.Resultat] = [:]
+        var repealed: [String: LagBygge.Metadata] = [:]
         let today = Validity.today()
 
         for law in laws {
             await progress("Kontrollerar \(law.kortnamn)…")
             do {
-                let latest = try await latestAmendment(law.id)
-                if !force, let latest, latest == law.andradTom {
+                let meta = try await metadata(law.id)
+                let nyttUpphävande = meta.upphävd != nil
+                    && (meta.upphävd != law.upphavd || meta.upphävdGenom != law.upphavdGenom)
+                if nyttUpphävande {
+                    // Lagen är upphävd (eller ska upphävas): texten behålls som den var,
+                    // och bara uppgiften om upphävandet förs in i index.json.
+                    repealed[law.id] = meta
+                    let datum = meta.upphävd ?? ""
+                    let verb = Validity.isInForce(from: nil, until: datum, on: today) ? "upphävs" : "upphävd"
+                    report.repealed.append((law.kortnamn, "\(verb) \(datum)" + (meta.upphävdGenom.map { " genom SFS \($0)" } ?? "")))
+                    continue
+                }
+                let omtryckDags = law.byggOm.map { Validity.isInForce(from: $0, until: nil, on: today) } ?? false
+                if !force, !omtryckDags, let latest = meta.ändradTom, latest == law.andradTom {
                     report.unchanged.append(law.kortnamn)
                     continue
                 }
@@ -120,7 +128,7 @@ enum LawUpdater {
 
                 await progress("Tolkar \(law.kortnamn)…")
                 let result = await Task.detached(priority: .userInitiated) {
-                    LagBygge.bygg(id: law.id, text: text, kortnamn: law.kortnamn, idag: today)
+                    LagBygge.bygg(id: law.id, text: text, kortnamn: law.kortnamn, grupp: law.grupp, metadata: meta, idag: today)
                 }.value
 
                 // Rimlighetskontroll: ett ändrat textformat hos Riksdagen får inte ge en trasig lag.
@@ -138,14 +146,20 @@ enum LawUpdater {
             }
         }
 
-        if !built.isEmpty {
+        if !built.isEmpty || !repealed.isEmpty {
             await progress("Sparar…")
-            try install(built, laws: laws, from: currentDirectory, today: today)
+            try install(built, repealed: repealed, laws: laws, from: currentDirectory, today: today)
         }
         return report
     }
 
-    private static func install(_ built: [String: LagBygge.Resultat], laws: [Law], from current: URL, today: String) throws {
+    private static func install(
+        _ built: [String: LagBygge.Resultat],
+        repealed: [String: LagBygge.Metadata],
+        laws: [Law],
+        from current: URL,
+        today: String
+    ) throws {
         let fm = FileManager.default
         let target = LawStore.updatedDirectory
         let staging = target.deletingLastPathComponent().appending(path: "Laws-ny", directoryHint: .isDirectory)
@@ -164,7 +178,13 @@ enum LawUpdater {
                 posts.append(result.indexPost)
             } else {
                 try fm.copyItem(at: current.appending(path: law.fil), to: staging.appending(path: law.fil))
-                if let old = oldPosts.first(where: { $0["id"] as? String == law.id }) { posts.append(old) }
+                if var old = oldPosts.first(where: { $0["id"] as? String == law.id }) {
+                    if let meta = repealed[law.id] {
+                        old["upphävd"] = meta.upphävd ?? NSNull()
+                        old["upphävdGenom"] = meta.upphävdGenom ?? NSNull()
+                    }
+                    posts.append(old)
+                }
             }
         }
         try LagBygge.indexJSON(genererad: today, poster: posts).write(to: staging.appending(path: "index.json"))

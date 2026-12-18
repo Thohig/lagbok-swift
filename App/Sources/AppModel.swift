@@ -58,9 +58,19 @@ final class AppModel {
         didSet { UserDefaults.standard.set(fontSize, forKey: "fontSize") }
     }
 
+    var färgschema: Färgschema {
+        didSet {
+            Theme.schema = färgschema
+            UserDefaults.standard.set(färgschema.rawValue, forKey: "färgschema")
+        }
+    }
+
     init() {
         let stored = UserDefaults.standard.double(forKey: "fontSize")
         fontSize = stored > 0 ? stored : Self.defaultFontSize
+        let schema = Färgschema(rawValue: UserDefaults.standard.string(forKey: "färgschema") ?? "") ?? .klassisk
+        färgschema = schema
+        Theme.schema = schema
 
         lawsDirectory = LawStore.activeDirectory()
         loadLaws()
@@ -96,7 +106,7 @@ final class AppModel {
                 let report = try await LawUpdater.run(laws: laws, currentDirectory: current, force: force) { [weak self] message in
                     self?.updateState = .running(message)
                 }
-                if !report.updated.isEmpty { reloadAfterUpdate() }
+                if !report.updated.isEmpty || !report.repealed.isEmpty { reloadAfterUpdate() }
                 updateState = Self.summary(report)
             } catch {
                 updateState = .failed(UpdateMessage(text: "Uppdateringen misslyckades.", detail: error.localizedDescription))
@@ -119,12 +129,18 @@ final class AppModel {
     private static func summary(_ r: LawUpdater.Report) -> UpdateState {
         func antal(_ n: Int) -> String { n == 1 ? "1 lag" : "\(n) lagar" }
         var details: [String] = []
+        details += r.repealed.map { "\($0.name): \($0.text)" }
         details += r.updated.map { u in u.sfs.map { "\(u.name): uppdaterad t.o.m. SFS \($0)" } ?? "\(u.name): uppdaterad" }
         details += r.unchanged.map { "\($0): oförändrad" }
         details += r.failed.map { "\($0.name): \($0.reason)" }
         let detail = details.joined(separator: "\n")
         if !r.failed.isEmpty {
             return .failed(UpdateMessage(text: "\(antal(r.failed.count)) kunde inte uppdateras.", detail: detail))
+        }
+        if !r.repealed.isEmpty {
+            let upphävda = r.repealed.map(\.name).joined(separator: ", ")
+            let text = r.repealed.count == 1 ? "\(upphävda) är upphävd." : "\(antal(r.repealed.count)) är upphävda."
+            return .done(UpdateMessage(text: text, detail: detail))
         }
         if r.updated.isEmpty {
             return .done(UpdateMessage(text: "Alla lagar är aktuella.", detail: detail))
@@ -159,6 +175,14 @@ final class AppModel {
         guard let id, let lawID = selectedLawID else { return }
         selectedChapterID = id
         scrollRequest = ScrollRequest(lawID: lawID, anchor: id)
+    }
+
+    /// Visar en paragraf i den valda lagen, t.ex. från "Senaste ändringar".
+    func goToAnchor(_ anchor: String) {
+        guard let law = selectedLaw else { return }
+        pushHistory()
+        if let chapter = law.chapterID(forAnchor: anchor) { selectedChapterID = chapter }
+        scrollRequest = ScrollRequest(lawID: law.id, anchor: anchor)
     }
 
     /// Webbvyn har följt en ankarlänk inom lagen: markera rätt kapitel utan att skrolla igen.
