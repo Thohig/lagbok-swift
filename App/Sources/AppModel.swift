@@ -1,6 +1,7 @@
 import AppKit
 import Foundation
 import Observation
+import SwiftUI
 
 @MainActor
 @Observable
@@ -8,14 +9,40 @@ final class AppModel {
     static let defaultFontSize = 17.0
     static let fontSizeRange = 11.0...32.0
 
-    let laws: [Law]
-    let lawsDirectory: URL
+    private(set) var laws: [Law] = []
+    private(set) var lawsDirectory: URL
     private(set) var loadError: String?
+    /// Byts när lagfilerna har uppdaterats, så att webbvyn laddar om.
+    private(set) var contentVersion = UUID()
+    /// Datum då lagarna senast byggdes (i appen eller vid en uppdatering).
+    private(set) var lawsGenerated: String?
+
+    // Uppdatering från Riksdagen
+    struct UpdateMessage: Equatable {
+        let text: String     // kort, för foten i lagkolumnen
+        let detail: String   // en rad per lag, som hjälptext
+    }
+
+    enum UpdateState: Equatable {
+        case idle
+        case running(String)
+        case done(UpdateMessage)
+        case failed(UpdateMessage)
+    }
+    private(set) var updateState = UpdateState.idle
+    var isUpdating: Bool { if case .running = updateState { true } else { false } }
 
     private(set) var selectedLawID: Law.ID?
     private(set) var selectedChapterID: Chapter.ID?
     private(set) var scrollRequest: ScrollRequest?
     private(set) var history: [Location] = []
+
+    /// Vilka kolumner som syns. Knappen för sidofältet är borttagen, så det styrs från menyn.
+    var columnVisibility = NavigationSplitViewVisibility.all
+
+    func toggleLawList() {
+        columnVisibility = columnVisibility == .all ? .doubleColumn : .all
+    }
 
     // Sökning
     var findVisible = false
@@ -31,24 +58,82 @@ final class AppModel {
         didSet { UserDefaults.standard.set(fontSize, forKey: "fontSize") }
     }
 
-    init(bundle: Bundle = .main) {
+    init() {
         let stored = UserDefaults.standard.double(forKey: "fontSize")
         fontSize = stored > 0 ? stored : Self.defaultFontSize
 
-        let dir = bundle.url(forResource: "Laws", withExtension: nil)
-            ?? bundle.bundleURL.appending(path: "Contents/Resources/Laws")
-        lawsDirectory = dir
-        do {
-            let data = try Data(contentsOf: dir.appending(path: "index.json"))
-            laws = try JSONDecoder().decode(LawIndex.self, from: data).lagar
-        } catch {
-            laws = []
-            loadError = "Kunde inte läsa index.json: \(error.localizedDescription)"
-        }
+        lawsDirectory = LawStore.activeDirectory()
+        loadLaws()
         selectedLawID = laws.first?.id
         if let first = laws.first {
             scrollRequest = ScrollRequest(lawID: first.id, anchor: nil)
         }
+    }
+
+    private func loadLaws() {
+        do {
+            let data = try Data(contentsOf: lawsDirectory.appending(path: "index.json"))
+            let index = try JSONDecoder().decode(LawIndex.self, from: data)
+            laws = index.lagar
+            lawsGenerated = index.genererad
+            loadError = nil
+        } catch {
+            laws = []
+            loadError = "Kunde inte läsa index.json: \(error.localizedDescription)"
+        }
+    }
+
+    // MARK: - Uppdatering
+
+    /// Hämtar ändrade lagar från Riksdagens öppna data och bygger om dem i appen.
+    func updateLaws(force: Bool = false) {
+        guard !isUpdating else { return }
+        updateState = .running("Ansluter till Riksdagen…")
+        let laws = self.laws
+        let current = lawsDirectory
+        Task {
+            do {
+                let report = try await LawUpdater.run(laws: laws, currentDirectory: current, force: force) { [weak self] message in
+                    self?.updateState = .running(message)
+                }
+                if !report.updated.isEmpty { reloadAfterUpdate() }
+                updateState = Self.summary(report)
+            } catch {
+                updateState = .failed(UpdateMessage(text: "Uppdateringen misslyckades.", detail: error.localizedDescription))
+            }
+        }
+    }
+
+    private func reloadAfterUpdate() {
+        lawsDirectory = LawStore.updatedDirectory
+        loadLaws()
+        contentVersion = UUID()
+        if let id = selectedLawID, law(withID: id) != nil {
+            scrollRequest = ScrollRequest(lawID: id, anchor: selectedChapterID)
+        } else {
+            selectedLawID = laws.first?.id
+            selectedChapterID = nil
+        }
+    }
+
+    private static func summary(_ r: LawUpdater.Report) -> UpdateState {
+        func antal(_ n: Int) -> String { n == 1 ? "1 lag" : "\(n) lagar" }
+        var details: [String] = []
+        details += r.updated.map { u in u.sfs.map { "\(u.name): uppdaterad t.o.m. SFS \($0)" } ?? "\(u.name): uppdaterad" }
+        details += r.unchanged.map { "\($0): oförändrad" }
+        details += r.failed.map { "\($0.name): \($0.reason)" }
+        let detail = details.joined(separator: "\n")
+        if !r.failed.isEmpty {
+            return .failed(UpdateMessage(text: "\(antal(r.failed.count)) kunde inte uppdateras.", detail: detail))
+        }
+        if r.updated.isEmpty {
+            return .done(UpdateMessage(text: "Alla lagar är aktuella.", detail: detail))
+        }
+        return .done(UpdateMessage(text: "\(antal(r.updated.count)) uppdaterade.", detail: detail))
+    }
+
+    func dismissUpdateMessage() {
+        if !isUpdating { updateState = .idle }
     }
 
     var selectedLaw: Law? {

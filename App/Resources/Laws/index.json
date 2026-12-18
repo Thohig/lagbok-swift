@@ -15,7 +15,10 @@
      "rubrik": "Om brott och brottspåföljder",
      "avdelning": "Allmänna bestämmelser",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k2",
@@ -23,7 +26,10 @@
      "rubrik": "Om svensk domstols behörighet",
      "avdelning": "Allmänna bestämmelser",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k3",
@@ -31,7 +37,10 @@
      "rubrik": "Om brott mot liv och hälsa",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k4",
@@ -39,7 +48,10 @@
      "rubrik": "Om brott mot frihet och frid",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k5",
@@ -47,7 +59,10 @@
      "rubrik": "Om ärekränkning",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k6",
@@ -55,7 +70,10 @@
      "rubrik": "Om sexualbrott",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k7",
@@ -63,7 +81,10 @@
      "rubrik": "Om brott mot familj",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k8",
@@ -71,7 +92,10 @@
      "rubrik": "Om stöld, rån och andra tillgreppsbrott",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k9",
@@ -79,7 +103,10 @@
      "rubrik": "Om bedrägeri och annan oredlighet",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k10",
@@ -87,7 +114,10 @@
      "rubrik": "Om förskingring, annan trolöshet och mutbrott",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k11",
@@ -95,7 +125,10 @@
      "rubrik": "Om brott mot borgenärer m.m.",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k12",
@@ -103,7 +136,10 @@
      "rubrik": "Om skadegörelsebrott",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k13",
@@ -111,7 +147,10 @@
      "rubrik": "Om allmänfarliga brott",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k14",
@@ -119,7 +158,10 @@
      "rubrik": "Om förfalskningsbrott",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k15",
@@ -127,7 +169,10 @@
      "rubrik": "Om mened, falskt åtal och annan osann utsaga",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k16",
@@ -135,7 +180,10 @@
      "rubrik": "Om brott mot allmän ordning",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k17",
@@ -143,7 +191,10 @@
      "rubrik": "Om brott mot allmän verksamhet m.m.",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k18",
@@ -151,7 +202,10 @@
      "rubrik": "Om högmålsbrott",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k19",
@@ -159,7 +213,10 @@
      "rubrik": "Om brott mot Sveriges säkerhet",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k20",
@@ -167,7 +224,10 @@
      "rubrik": "Om tjänstefel m.m.",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k21",
@@ -175,7 +235,10 @@
      "rubrik": "Om brott av krigsmän",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k22",
@@ -183,7 +246,10 @@
      "rubrik": "Om landsförräderi m. m.",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k23",
@@ -191,7 +257,10 @@
      "rubrik": "Om försök, förberedelse, stämpling och medverkan till brott",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k24",
@@ -199,7 +268,10 @@
      "rubrik": "Om allmänna grunder för ansvarsfrihet",
      "avdelning": "Om brotten",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k25",
@@ -207,7 +279,10 @@
      "rubrik": "Om böter m.m.",
      "avdelning": "Om påföljderna",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k26",
@@ -215,7 +290,10 @@
      "rubrik": "Om fängelse",
      "avdelning": "Om påföljderna",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k27",
@@ -223,7 +301,10 @@
      "rubrik": "Om villkorlig dom",
      "avdelning": "Om påföljderna",
      "status": "upphör",
-     "etikett": "Upphör att gälla: den dag regeringen bestämmer (2026:1654)"
+     "etikett": "Upphör att gälla: den dag regeringen bestämmer (2026:1654)",
+     "giltigFrån": null,
+     "giltigTill": "regeringen bestämmer",
+     "rubriker": []
     },
     {
      "id": "k27-ny",
@@ -231,7 +312,10 @@
      "rubrik": "Om tilläggssanktioner till villkorligt fängelse",
      "avdelning": "Om påföljderna",
      "status": "kommande",
-     "etikett": "Träder i kraft: den dag regeringen bestämmer"
+     "etikett": "Träder i kraft: den dag regeringen bestämmer",
+     "giltigFrån": "regeringen bestämmer",
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k28",
@@ -239,7 +323,10 @@
      "rubrik": "Om skyddstillsyn",
      "avdelning": "Om påföljderna",
      "status": "upphör",
-     "etikett": "Upphör att gälla: den dag regeringen bestämmer (2026:1654)"
+     "etikett": "Upphör att gälla: den dag regeringen bestämmer (2026:1654)",
+     "giltigFrån": null,
+     "giltigTill": "regeringen bestämmer",
+     "rubriker": []
     },
     {
      "id": "k28-ny",
@@ -247,7 +334,10 @@
      "rubrik": "Om bestämmande av straff",
      "avdelning": "Om påföljderna",
      "status": "kommande",
-     "etikett": "Träder i kraft: den dag regeringen bestämmer"
+     "etikett": "Träder i kraft: den dag regeringen bestämmer",
+     "giltigFrån": "regeringen bestämmer",
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k29",
@@ -255,7 +345,10 @@
      "rubrik": "Om straffmätning och påföljdseftergift",
      "avdelning": "Om påföljderna",
      "status": "upphör",
-     "etikett": "Upphör att gälla: den dag regeringen bestämmer (2026:1654)"
+     "etikett": "Upphör att gälla: den dag regeringen bestämmer (2026:1654)",
+     "giltigFrån": null,
+     "giltigTill": "regeringen bestämmer",
+     "rubriker": []
     },
     {
      "id": "k30",
@@ -263,7 +356,10 @@
      "rubrik": "Om val av påföljd",
      "avdelning": "Om påföljderna",
      "status": "upphör",
-     "etikett": "Upphör att gälla: den dag regeringen bestämmer (2026:1654)"
+     "etikett": "Upphör att gälla: den dag regeringen bestämmer (2026:1654)",
+     "giltigFrån": null,
+     "giltigTill": "regeringen bestämmer",
+     "rubriker": []
     },
     {
      "id": "k31",
@@ -271,7 +367,21 @@
      "rubrik": "Om överlämnande till särskild vård i vissa fall",
      "avdelning": "Om påföljderna",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [
+      {
+       "text": "Om överlämnande till särskild vård i vissa fall",
+       "giltigFrån": null,
+       "giltigTill": "regeringen bestämmer"
+      },
+      {
+       "text": "Om påföljder för lagöverträdare med en allvarlig psykisk störning",
+       "giltigFrån": "regeringen bestämmer",
+       "giltigTill": null
+      }
+     ]
     },
     {
      "id": "k32",
@@ -279,7 +389,21 @@
      "rubrik": "Om överlämnande till särskild vård för unga",
      "avdelning": "Om påföljderna",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": [
+      {
+       "text": "Om överlämnande till särskild vård för unga",
+       "giltigFrån": null,
+       "giltigTill": "regeringen bestämmer"
+      },
+      {
+       "text": "Om påföljder för unga lagöverträdare",
+       "giltigFrån": "regeringen bestämmer",
+       "giltigTill": null
+      }
+     ]
     },
     {
      "id": "k33",
@@ -287,7 +411,10 @@
      "rubrik": "Om säkerhetsförvaring",
      "avdelning": "Om påföljderna",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k34",
@@ -295,7 +422,10 @@
      "rubrik": "Ny påföljdsbestämning efter tidigare dom",
      "avdelning": "Om påföljderna",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k35",
@@ -303,7 +433,10 @@
      "rubrik": "Om preskription",
      "avdelning": "Om påföljderna",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k36",
@@ -311,7 +444,10 @@
      "rubrik": "Om förverkande av egendom och om företagsbot",
      "avdelning": "Om påföljderna",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k37",
@@ -319,7 +455,10 @@
      "rubrik": "Om nämnderna",
      "avdelning": "Om påföljderna",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k38",
@@ -327,7 +466,10 @@
      "rubrik": "Rättegångsbestämmelser m.m.",
      "avdelning": "Om påföljderna",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     }
    ]
   },
@@ -345,7 +487,10 @@
      "rubrik": "Om allmän underrätt",
      "avdelning": "Om domstolsväsendet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k2",
@@ -353,7 +498,10 @@
      "rubrik": "Om hovrätt",
      "avdelning": "Om domstolsväsendet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k3",
@@ -361,7 +509,10 @@
      "rubrik": "Om Högsta domstolen",
      "avdelning": "Om domstolsväsendet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k4",
@@ -369,7 +520,10 @@
      "rubrik": "Om domare",
      "avdelning": "Om domstolsväsendet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k5",
@@ -377,7 +531,10 @@
      "rubrik": "Om offentlighet och ordning m.m. vid domstol",
      "avdelning": "Om domstolsväsendet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k6",
@@ -385,7 +542,10 @@
      "rubrik": "Om registrering av uppgifter och handlingar",
      "avdelning": "Om domstolsväsendet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k7",
@@ -393,7 +553,10 @@
      "rubrik": "Om åklagare och om jäv mot anställda vid brottsbekämpande myndigheter",
      "avdelning": "Om domstolsväsendet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k8",
@@ -401,7 +564,10 @@
      "rubrik": "Om advokater",
      "avdelning": "Om domstolsväsendet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k9",
@@ -409,7 +575,10 @@
      "rubrik": "Om straff, vite och hämtning",
      "avdelning": "Om domstolsväsendet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k10",
@@ -417,7 +586,10 @@
      "rubrik": "Om laga domstol",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k11",
@@ -425,7 +597,10 @@
      "rubrik": "Om part och ställföreträdare",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k12",
@@ -433,7 +608,10 @@
      "rubrik": "Om rättegångsombud",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k13",
@@ -441,7 +619,10 @@
      "rubrik": "Om föremål för talan och talans väckande",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k14",
@@ -449,7 +630,10 @@
      "rubrik": "Om förening av mål och tredje mans deltagande i rättegång",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k15",
@@ -457,7 +641,10 @@
      "rubrik": "Om kvarstad m.m.",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k16",
@@ -465,7 +652,10 @@
      "rubrik": "Om omröstning",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k17",
@@ -473,7 +663,10 @@
      "rubrik": "Om dom och beslut",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k18",
@@ -481,7 +674,10 @@
      "rubrik": "Om rättegångskostnad",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k19",
@@ -489,7 +685,10 @@
      "rubrik": "Om laga domstol",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k20",
@@ -497,7 +696,10 @@
      "rubrik": "Om rätt till åtal och om målsägande",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k21",
@@ -505,7 +707,10 @@
      "rubrik": "Om den misstänkte och hans försvar",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k22",
@@ -513,7 +718,10 @@
      "rubrik": "Om enskilt anspråk i anledning av brott",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k23",
@@ -521,7 +729,10 @@
      "rubrik": "Om förundersökning",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k24",
@@ -529,7 +740,10 @@
      "rubrik": "Om häktning och anhållande",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k25",
@@ -537,7 +751,10 @@
      "rubrik": "Om reseförbud och anmälningsskyldighet",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k26",
@@ -545,7 +762,10 @@
      "rubrik": "Om kvarstad",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k27",
@@ -553,7 +773,10 @@
      "rubrik": "Om beslag, penningbeslag, kopiering, biometrisk autentisering och hemliga tvångsmedel",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k28",
@@ -561,7 +784,10 @@
      "rubrik": "Om husrannsakan, genomsökning på distans, kroppsvisitation, kroppsbesiktning och vissa andra åtgärder",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k29",
@@ -569,7 +795,10 @@
      "rubrik": "Om omröstning",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k30",
@@ -577,7 +806,10 @@
      "rubrik": "Om dom och beslut",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k31",
@@ -585,7 +817,10 @@
      "rubrik": "Om rättegångskostnad",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k32",
@@ -593,7 +828,10 @@
      "rubrik": "Om frister och laga förfall",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k33",
@@ -601,7 +839,10 @@
      "rubrik": "Om inlaga i rättegång och om delgivning",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k34",
@@ -609,7 +850,10 @@
      "rubrik": "Om rättegångshinder",
      "avdelning": "Om rättegången i allmänhet",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k35",
@@ -617,7 +861,10 @@
      "rubrik": "Om bevisning i allmänhet",
      "avdelning": "Om bevisning",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k36",
@@ -625,7 +872,10 @@
      "rubrik": "Om vittne",
      "avdelning": "Om bevisning",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k37",
@@ -633,7 +883,10 @@
      "rubrik": "Om förhör med part och med målsägande som inte för talan",
      "avdelning": "Om bevisning",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k38",
@@ -641,7 +894,10 @@
      "rubrik": "Om skriftligt bevis",
      "avdelning": "Om bevisning",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k39",
@@ -649,7 +905,10 @@
      "rubrik": "Om syn",
      "avdelning": "Om bevisning",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k40",
@@ -657,7 +916,10 @@
      "rubrik": "Om sakkunnig",
      "avdelning": "Om bevisning",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k41",
@@ -665,7 +927,10 @@
      "rubrik": "Om bevisning till framtida säkerhet",
      "avdelning": "Om bevisning",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k42",
@@ -673,7 +938,10 @@
      "rubrik": "Om stämning och förberedelse och om avgörande av mål utan huvudförhandling",
      "avdelning": "Om rättegången i underrätt",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k43",
@@ -681,7 +949,10 @@
      "rubrik": "Om huvudförhandling",
      "avdelning": "Om rättegången i underrätt",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k44",
@@ -689,7 +960,10 @@
      "rubrik": "Om parts utevaro m. m.",
      "avdelning": "Om rättegången i underrätt",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k45",
@@ -697,7 +971,10 @@
      "rubrik": "Om väckande av allmänt åtal, om förberedelse och om avgörande av mål utan huvudförhandling",
      "avdelning": "Om rättegången i underrätt",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k46",
@@ -705,7 +982,10 @@
      "rubrik": "Om huvudförhandling i mål, vari allmänt åtal föres",
      "avdelning": "Om rättegången i underrätt",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k47",
@@ -713,7 +993,10 @@
      "rubrik": "Om väckande av enskilt åtal och huvudförhandling i mål, vari sådant åtal föres",
      "avdelning": "Om rättegången i underrätt",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k48",
@@ -721,7 +1004,10 @@
      "rubrik": "Om strafföreläggande och föreläggande av ordningsbot",
      "avdelning": "Om rättegången i underrätt",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k49",
@@ -729,7 +1015,10 @@
      "rubrik": "Om rätten att överklaga en tingsrätts domar och beslut och om prövningstillstånd",
      "avdelning": "Om rättegången i hovrätt",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k50",
@@ -737,7 +1026,10 @@
      "rubrik": "Om överklagande av domar i tvistemål",
      "avdelning": "Om rättegången i hovrätt",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k51",
@@ -745,7 +1037,10 @@
      "rubrik": "Om överklagande av domar i brottmål",
      "avdelning": "Om rättegången i hovrätt",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k52",
@@ -753,7 +1048,10 @@
      "rubrik": "Om överklagande av beslut",
      "avdelning": "Om rättegången i hovrätt",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k53",
@@ -761,7 +1059,10 @@
      "rubrik": "Om mål som tas upp omedelbart",
      "avdelning": "Om rättegången i hovrätt",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k54",
@@ -769,7 +1070,10 @@
      "rubrik": "Om rätten att överklaga en hovrätts domar och beslut och om prövningstillstånd",
      "avdelning": "Om rättegången i Högsta domstolen",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k55",
@@ -777,7 +1081,10 @@
      "rubrik": "Om överklagande av domar",
      "avdelning": "Om rättegången i Högsta domstolen",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k56",
@@ -785,7 +1092,10 @@
      "rubrik": "Om överklagande av beslut och om hänskjutande av prejudikatfrågor",
      "avdelning": "Om rättegången i Högsta domstolen",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k57",
@@ -793,7 +1103,10 @@
      "rubrik": "Om mål som tas upp omedelbart",
      "avdelning": "Om rättegången i Högsta domstolen",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k58",
@@ -801,7 +1114,10 @@
      "rubrik": "Om resning och återställande av försutten tid",
      "avdelning": "Om särskilda rättsmedel",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k59",
@@ -809,7 +1125,10 @@
      "rubrik": "Om klagan över domvilla m.m.",
      "avdelning": "Om särskilda rättsmedel",
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     }
    ]
   },
@@ -827,7 +1146,10 @@
      "rubrik": "Lagens innehåll, vissa definitioner och allmänna bestämmelser",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k2",
@@ -835,7 +1157,10 @@
      "rubrik": "Villkor för att en utlänning ska få resa in i samt vistas och arbeta i Sverige samt bestämmelser om främlingspass och resedokument",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k3",
@@ -843,7 +1168,10 @@
      "rubrik": "Visering",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k3a",
@@ -851,7 +1179,10 @@
      "rubrik": "Uppehållsrätt för EES-medborgare m.fl.",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k3b",
@@ -859,7 +1190,10 @@
      "rubrik": "Kompletterande bestämmelser till utträdesavtalet mellan Förenade kungariket och EU",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k4",
@@ -867,7 +1201,10 @@
      "rubrik": "Internationellt skydd",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k5",
@@ -875,7 +1212,10 @@
      "rubrik": "Uppehållstillstånd",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k5a",
@@ -883,7 +1223,10 @@
      "rubrik": "Ställning som varaktigt bosatt i Sverige",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k5b",
@@ -891,7 +1234,10 @@
      "rubrik": "Uppehållstillstånd för forskning, studier inom högre utbildning, viss praktik, visst volontärarbete och au pair-arbete",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k6",
@@ -899,7 +1245,10 @@
      "rubrik": "Arbetstillstånd",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k6a",
@@ -907,7 +1256,10 @@
      "rubrik": "EU-blåkort",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k6b",
@@ -915,7 +1267,10 @@
      "rubrik": "Tillstånd för företagsintern förflyttning, ICT",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k6c",
@@ -923,7 +1278,10 @@
      "rubrik": "Tillstånd för säsongsarbete",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k7",
@@ -931,7 +1289,10 @@
      "rubrik": "Återkallelse av tillstånd",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k8",
@@ -939,7 +1300,10 @@
      "rubrik": "Avvisning och utvisning",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k8a",
@@ -947,7 +1311,10 @@
      "rubrik": "Utvisning på grund av brott",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k9",
@@ -955,7 +1322,10 @@
      "rubrik": "Kontroll- och tvångsåtgärder",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k9a",
@@ -963,7 +1333,10 @@
      "rubrik": "Anmälningsskyldighet och områdesbegränsning för vissa utlänningar",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k10",
@@ -971,7 +1344,10 @@
      "rubrik": "Uppsikt och förvar",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k10a",
@@ -979,7 +1355,10 @@
      "rubrik": "Verkställighet av beslut om uppsikt och förvar",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k11",
@@ -987,7 +1366,10 @@
      "rubrik": "Hur en utlänning som hålls i förvar skall behandlas",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k12",
@@ -995,7 +1377,10 @@
      "rubrik": "Verkställighet av beslut om avvisning och utvisning",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k13",
@@ -1003,7 +1388,10 @@
      "rubrik": "Handläggningen av ärenden hos förvaltningsmyndigheterna m.m.",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k14",
@@ -1011,7 +1399,10 @@
      "rubrik": "Överklagande av en förvaltningsmyndighets beslut",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k15",
@@ -1019,7 +1410,10 @@
      "rubrik": "Nöjdförklaring",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k16",
@@ -1027,7 +1421,10 @@
      "rubrik": "Migrationsdomstolar och Migrationsöverdomstolen",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k17",
@@ -1035,7 +1432,10 @@
      "rubrik": "Skyldighet att lämna uppgifter",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k18",
@@ -1043,7 +1443,10 @@
      "rubrik": "Offentligt biträde",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k19",
@@ -1051,7 +1454,10 @@
      "rubrik": "Kostnadsansvar",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k20",
@@ -1059,7 +1465,10 @@
      "rubrik": "Bestämmelser om straff m.m.",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k21",
@@ -1067,7 +1476,10 @@
      "rubrik": "Tillfälligt skydd",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     },
     {
      "id": "k23",
@@ -1075,7 +1487,10 @@
      "rubrik": "Särskilda bemyndiganden",
      "avdelning": null,
      "status": "gällande",
-     "etikett": null
+     "etikett": null,
+     "giltigFrån": null,
+     "giltigTill": null,
+     "rubriker": []
     }
    ]
   }

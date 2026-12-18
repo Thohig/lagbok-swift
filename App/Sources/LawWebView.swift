@@ -6,6 +6,8 @@ import WebKit
 struct LawWebView: NSViewRepresentable {
     let law: Law
     let lawsDirectory: URL
+    /// Byts när lagfilerna har uppdaterats, så att lagen laddas om.
+    let contentVersion: UUID
     let scrollRequest: ScrollRequest?
     let findRequest: FindRequest?
     let fontSize: Double
@@ -34,6 +36,7 @@ struct LawWebView: NSViewRepresentable {
     final class Coordinator: NSObject, WKNavigationDelegate {
         private var parent: LawWebView?
         private var loadedLawID: Law.ID?
+        private var loadedVersion: UUID?
         private var loadedFileURL: URL?
         private var isLoaded = false
         private var pendingAnchor: String?
@@ -45,7 +48,7 @@ struct LawWebView: NSViewRepresentable {
             parent = view
             installFontScript(in: webView, size: view.fontSize)
 
-            if loadedLawID != view.law.id {
+            if loadedLawID != view.law.id || loadedVersion != view.contentVersion {
                 load(view.law, in: webView, request: view.scrollRequest)
             } else if let request = view.scrollRequest, request.token != handledScrollToken, request.lawID == view.law.id {
                 handledScrollToken = request.token
@@ -69,6 +72,7 @@ struct LawWebView: NSViewRepresentable {
         private func load(_ law: Law, in webView: WKWebView, request: ScrollRequest?) {
             guard let parent else { return }
             loadedLawID = law.id
+            loadedVersion = parent.contentVersion
             isLoaded = false
             appliedFontSize = nil
             handledScrollToken = request?.token
@@ -88,7 +92,12 @@ struct LawWebView: NSViewRepresentable {
             installedScriptSize = size
             let controller = webView.configuration.userContentController
             controller.removeAllUserScripts()
-            let source = "document.documentElement.style.setProperty('--base-size', '\(Int(size))px');"
+            // Dagens datum skickas med så att lagbok.js och kapitellistan alltid är överens
+            // (och så att ett simulerat datum, se Validity.today, gäller även lagtexten).
+            let source = """
+            document.documentElement.style.setProperty('--base-size', '\(Int(size))px');
+            window.lagbokIdag = '\(Validity.today())';
+            """
             controller.addUserScript(WKUserScript(source: source, injectionTime: .atDocumentStart, forMainFrameOnly: true))
         }
 

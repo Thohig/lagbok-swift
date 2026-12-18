@@ -4,6 +4,17 @@ import SwiftUI
 struct LagbokApp: App {
     @State private var model = AppModel()
 
+    init() {
+        // Testläge: bygg HTML ur rådata med Swift-tolkaren och avsluta, för jämförelse
+        // med tools/lagbok.py. Lagbok --bygg-lagar <rådatamapp> <utmapp> <datum>
+        let args = CommandLine.arguments
+        if let i = args.firstIndex(of: "--bygg-lagar"), args.count > i + 3 {
+            exit(LagBygge.kommandorad(raw: URL(fileURLWithPath: args[i + 1]),
+                                      ut: URL(fileURLWithPath: args[i + 2]),
+                                      idag: args[i + 3]))
+        }
+    }
+
     var body: some Scene {
         Window("Lagbok", id: "main") {
             ContentView()
@@ -25,6 +36,13 @@ struct LagbokCommands: Commands {
     let model: AppModel
 
     var body: some Commands {
+        CommandGroup(after: .appInfo) {
+            Button("Uppdatera lagar…") { model.updateLaws() }
+                .disabled(model.isUpdating)
+            Button("Hämta om alla lagar") { model.updateLaws(force: true) }
+                .disabled(model.isUpdating)
+        }
+
         // Ersätter standardmenyn Sök så att ⌘F går till vår sökning i lagtexten.
         CommandGroup(replacing: .textEditing) {
             Button("Sök…") { model.showFind() }
@@ -36,6 +54,9 @@ struct LagbokCommands: Commands {
         }
 
         CommandGroup(after: .toolbar) {
+            Divider()
+            Button(model.columnVisibility == .all ? "Dölj lagar" : "Visa lagar") { model.toggleLawList() }
+                .keyboardShortcut("s", modifiers: [.command, .control])
             Divider()
             Button("Större text") { model.increaseFontSize() }
                 .keyboardShortcut("+")

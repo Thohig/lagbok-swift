@@ -16,6 +16,135 @@
     visa(decodeURIComponent(location.hash.slice(1)), false);
   }
 
+  // --- Gällande lydelse efter dagens datum ----------------------------------
+  // Sidan byggdes med en viss dag som "idag" (body[data-byggdatum]). Har ett
+  // datum i /Träder i kraft I:…/ eller /Upphör att gälla U:…/ passerats sedan
+  // dess byts vilken lydelse som visas öppen. Speglar är_gällande() i lagbok.py.
+
+  var REGERINGEN = "regeringen bestämmer";
+
+  function lokaltDatum(d) {
+    function två(n) { return (n < 10 ? "0" : "") + n; }
+    return d.getFullYear() + "-" + två(d.getMonth() + 1) + "-" + två(d.getDate());
+  }
+
+  function gäller(från, till, idag) {
+    if (från && (från === REGERINGEN || från > idag)) return false;
+    if (till && till !== REGERINGEN && till <= idag) return false;
+    return true;
+  }
+
+  function fmt(v) { return v === REGERINGEN ? "den dag regeringen bestämmer" : v; }
+
+  function el(tag, klass, text) {
+    var e = document.createElement(tag);
+    if (klass) e.className = klass;
+    if (text) e.textContent = text;
+    return e;
+  }
+
+  // <details class="lydelse"> → <div class="lydelse gallande">
+  function tillÖppen(d) {
+    var div = el("div", "lydelse gallande");
+    for (var k in d.dataset) div.dataset[k] = d.dataset[k];
+    var summary = d.querySelector(":scope > summary");
+    if (summary) div.dataset.etikett = summary.textContent;
+    if (d.dataset.till) div.appendChild(el("p", "status upphor", "Upphör att gälla: " + fmt(d.dataset.till)));
+    while (d.firstChild) {
+      if (d.firstChild.tagName === "SUMMARY") d.removeChild(d.firstChild);
+      else div.appendChild(d.firstChild);
+    }
+    d.replaceWith(div);
+    return div;
+  }
+
+  // <div class="lydelse gallande"> → <details class="lydelse …">
+  function tillHopfälld(div) {
+    var d = el("details", "lydelse " + (div.dataset.fran ? "kommande" : "upphord"));
+    for (var k in div.dataset) if (k !== "etikett") d.dataset[k] = div.dataset[k];
+    d.appendChild(el("summary", null, div.dataset.etikett || ""));
+    while (div.firstChild) {
+      var c = div.firstChild;
+      if (c.classList && c.classList.contains("status")) div.removeChild(c);
+      else d.appendChild(c);
+    }
+    div.replaceWith(d);
+    return d;
+  }
+
+  function uppdateraParagraf(p, kapGäller, idag) {
+    var lyd = Array.prototype.slice.call(p.querySelectorAll(":scope > .lydelse"));
+    if (lyd.length === 0) return;
+    var visas = lyd.map(function (l) {
+      return kapGäller
+        ? gäller(l.dataset.fran, l.dataset.till, idag)
+        : !l.dataset.fran && !l.dataset.till;
+    });
+    if (!kapGäller && visas.indexOf(true) < 0) {
+      visas = lyd.map(function (l) { return gäller(null, l.dataset.till, idag); });
+    }
+    var ändrad = false;
+    lyd = lyd.map(function (l, i) {
+      var öppen = l.tagName === "DIV";
+      if (visas[i] === öppen) return l;
+      ändrad = true;
+      return visas[i] ? tillÖppen(l) : tillHopfälld(l);
+    });
+    var notis = p.querySelector(":scope > .ej-ikraft");
+    if (notis) notis.hidden = visas.indexOf(true) >= 0;
+    if (!ändrad) return;
+    // Ordning: gällande lydelser först, sedan notisen, sedan övriga – var för sig i ursprunglig ordning.
+    lyd.sort(function (a, b) { return a.dataset.i - b.dataset.i; });
+    lyd.filter(function (l) { return l.tagName === "DIV"; }).forEach(function (l) { p.appendChild(l); });
+    if (notis) p.appendChild(notis);
+    lyd.filter(function (l) { return l.tagName === "DETAILS"; }).forEach(function (l) { p.appendChild(l); });
+  }
+
+  function uppdateraKapitel(sec, idag) {
+    var g = gäller(sec.dataset.fran, sec.dataset.till, idag);
+    var hölje = sec.querySelector(":scope > details.kapitelinnehall");
+    if (g && hölje) {
+      // Kapitlet har trätt i kraft: plocka fram innehållet
+      while (hölje.firstChild) {
+        if (hölje.firstChild.tagName === "SUMMARY") hölje.removeChild(hölje.firstChild);
+        else sec.insertBefore(hölje.firstChild, hölje);
+      }
+      hölje.remove();
+    } else if (!g && !hölje && (sec.dataset.fran || sec.dataset.till)) {
+      // Kapitlet har upphört: lägg innehållet i en hopfälld ruta
+      var d = el("details", "kapitelinnehall");
+      d.appendChild(el("summary", null, "Visa kapitlet (upphävt)"));
+      var flytta = [];
+      for (var c = sec.firstElementChild; c; c = c.nextElementSibling) {
+        if (!c.classList.contains("kaprubrik") && !c.classList.contains("status")) flytta.push(c);
+      }
+      flytta.forEach(function (c) { d.appendChild(c); });
+      sec.appendChild(d);
+    }
+    sec.classList.toggle("ej-gallande", !g);
+    var status = sec.querySelector(":scope > .kapitelstatus");
+    if (status) {
+      status.classList.toggle("kommande", !g);
+      status.classList.toggle("upphor", g);
+      // Ett kapitel som gäller och inte ska upphöra behöver ingen statusrad
+      status.hidden = g && !sec.dataset.till;
+    }
+    return g;
+  }
+
+  function tillämpaDatum(idag) {
+    var bygg = document.body.dataset.byggdatum;
+    document.querySelectorAll("section.kapitel").forEach(function (sec) {
+      var kapGäller = uppdateraKapitel(sec, idag);
+      sec.querySelectorAll(".paragraf").forEach(function (p) { uppdateraParagraf(p, kapGäller, idag); });
+      sec.querySelectorAll("h3[data-fran], h3[data-till]").forEach(function (h) {
+        h.classList.toggle("kommande", !gäller(h.dataset.fran, h.dataset.till, idag));
+      });
+    });
+    var meta = document.querySelector(".meta.gallande-datum");
+    if (meta && bygg !== idag) meta.textContent = "Gällande lydelse per " + idag + ". Källa: Riksdagens öppna data.";
+  }
+
   // --- Löpande sidhuvud: "3 kap. 1–2 §§" för de paragrafer som syns ---------
 
   var ref = null;
@@ -76,6 +205,7 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     ref = document.querySelector(".lop-ref");
+    tillämpaDatum(window.lagbokIdag || lokaltDatum(new Date()));
     mät();
     frånHash();
     window.addEventListener("scroll", schemalägg, { passive: true });
@@ -88,6 +218,8 @@
   // Anropas från appen: window.lagbok.scrollTo("k29-p2a")
   window.lagbok = {
     scrollTo: function (id) { return visa(id, false); },
+    // För test: visa lagen som den ser ut ett visst datum, t.ex. "2032-01-01"
+    visaPerDatum: function (datum) { tillämpaDatum(datum); mät(); },
     setFontSize: function (px) {
       document.documentElement.style.setProperty("--base-size", px + "px");
     },

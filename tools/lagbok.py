@@ -708,6 +708,16 @@ def etikett(lyd_eller_kap, lag_nr: Optional[str] = None) -> str:
     return s
 
 
+def giltighet_attr(från: Optional[str], till: Optional[str]) -> str:
+    """data-fran/data-till så att lagbok.js kan välja lydelse efter dagens datum."""
+    s = ""
+    if från:
+        s += f' data-fran="{html.escape(från)}"'
+    if till:
+        s += f' data-till="{html.escape(till)}"'
+    return s
+
+
 def html_stycken(stycken: list[str], kap_id: str, ankare: set[str]) -> str:
     out = []
     for s in stycken:
@@ -746,19 +756,23 @@ def html_paragraf(p: Paragraf, kap: Kapitel, ankare: set[str], idag: str) -> str
         visas = [l.giltigFrån is None and l.giltigTill is None for l in p.lydelser]
         if p.lydelser and not any(visas):
             visas = [är_gällande(None, l.giltigTill, idag) for l in p.lydelser]
-    gällande = [l for l, v in zip(p.lydelser, visas) if v]
-    övriga = [l for l, v in zip(p.lydelser, visas) if not v]
-    for lyd in gällande:
-        rader.append('<div class="lydelse gallande">')
+    numrerade = list(enumerate(p.lydelser))
+    gällande = [(i, l) for (i, l), v in zip(numrerade, visas) if v]
+    övriga = [(i, l) for (i, l), v in zip(numrerade, visas) if not v]
+    for i, lyd in gällande:
+        attr = giltighet_attr(lyd.giltigFrån, lyd.giltigTill)
+        rader.append(f'<div class="lydelse gallande" data-i="{i}"{attr} data-etikett="{html.escape(etikett(lyd, lyd.ändradGenom))}">')
         if lyd.giltigTill:
             rader.append(f'<p class="status upphor">{html.escape(etikett(Lydelse(giltigTill=lyd.giltigTill)))}</p>')
         rader.append(html_lydelse(lyd, kap_id, ankare))
         rader.append("</div>")
-    if p.lydelser and not gällande:
-        rader.append('<p class="status kommande">Paragrafen har ännu inte trätt i kraft.</p>')
-    for lyd in övriga:
+    if p.lydelser:
+        dold = "" if not gällande else " hidden"
+        rader.append(f'<p class="status kommande ej-ikraft"{dold}>Paragrafen har ännu inte trätt i kraft.</p>')
+    for i, lyd in övriga:
         klass = "kommande" if lyd.giltigFrån else "upphord"
-        rader.append(f'<details class="lydelse {klass}">')
+        attr = giltighet_attr(lyd.giltigFrån, lyd.giltigTill)
+        rader.append(f'<details class="lydelse {klass}" data-i="{i}"{attr}>')
         rader.append(f"<summary>{html.escape(etikett(lyd, lyd.ändradGenom))}</summary>")
         rader.append(html_lydelse(lyd, kap_id, ankare))
         rader.append("</details>")
@@ -769,7 +783,8 @@ def html_paragraf(p: Paragraf, kap: Kapitel, ankare: set[str], idag: str) -> str
 def html_kapitel(k: Kapitel, ankare: set[str], idag: str) -> str:
     rader = []
     klass = "kapitel" + ("" if k.gällande else " ej-gallande")
-    rader.append(f'<section class="{klass}" id="{k.id}">')
+    attr = giltighet_attr(k.giltigFrån, k.giltigTill)
+    rader.append(f'<section class="{klass}" id="{k.id}"{attr}>')
     rader.append(
         f'<h2 class="kaprubrik"><span class="kapnr">{k.nummer} kap.</span> '
         f'<span class="kaptitel">{html.escape(k.rubrik)}</span></h2>'
@@ -783,11 +798,12 @@ def html_kapitel(k: Kapitel, ankare: set[str], idag: str) -> str:
     body = []
     for el in k.innehåll:
         if isinstance(el, Rubrik):
+            attr = giltighet_attr(el.giltigFrån, el.giltigTill)
             if el.gällande:
                 status = f' <span class="status">{html.escape(etikett(el))}</span>' if el.giltigTill else ""
-                body.append(f"<h3>{html.escape(el.text)}{status}</h3>")
+                body.append(f"<h3{attr}>{html.escape(el.text)}{status}</h3>")
             else:
-                body.append(f'<h3 class="kommande">{html.escape(el.text)} <span class="status">{html.escape(etikett(el))}</span></h3>')
+                body.append(f'<h3 class="kommande"{attr}>{html.escape(el.text)} <span class="status">{html.escape(etikett(el))}</span></h3>')
         elif isinstance(el, Paragraf):
             body.append(html_paragraf(el, k, ankare, idag))
         elif isinstance(el, dict):
@@ -831,7 +847,7 @@ def till_html(lag: Lag) -> str:
         '<link rel="stylesheet" href="lagbok.css">',
         '<script src="lagbok.js" defer></script>',
         "</head>",
-        f'<body data-lag="{lag.id}">',
+        f'<body data-lag="{lag.id}" data-byggdatum="{lag.gällandeDatum}">',
         '<div class="lopande" aria-hidden="true">',
         f'<span class="lop-lag">{html.escape(lag.kortnamn)}</span>',
         '<span class="lop-ref"></span>',
@@ -841,7 +857,7 @@ def till_html(lag: Lag) -> str:
         '<header class="lagheader">',
         f"<h1>{html.escape(lag.titel)}</h1>",
         f'<p class="meta">{" · ".join(info)}</p>',
-        f'<p class="meta">Gällande lydelse per {lag.gällandeDatum}. Källa: Riksdagens öppna data.</p>',
+        f'<p class="meta gallande-datum">Gällande lydelse per {lag.gällandeDatum}. Källa: Riksdagens öppna data.</p>',
         "</header>",
     ]
     for avd in lag.avdelningar:
@@ -887,6 +903,12 @@ def index_post(lag: Lag) -> dict:
                     "avdelning": avd.rubrik,
                     "status": status,
                     "etikett": etikett(k, k.ändradGenom) or None,
+                    "giltigFrån": k.giltigFrån,
+                    "giltigTill": k.giltigTill,
+                    "rubriker": [
+                        {"text": r.text, "giltigFrån": r.giltigFrån, "giltigTill": r.giltigTill}
+                        for r in k.rubrikLydelser
+                    ],
                 }
             )
     return {

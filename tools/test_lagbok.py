@@ -263,8 +263,11 @@ def test_html_externa_lankar(brb_html):
 def test_html_lydelser(brb_html):
     i = brb_html.index('id="k26-p6"')
     avsnitt = brb_html[i : brb_html.index('id="k26-p6a"')]
-    assert avsnitt.count('<div class="lydelse gallande">') == 1
-    assert avsnitt.count('<details class="lydelse kommande">') == 3
+    assert avsnitt.count('<div class="lydelse gallande"') == 1
+    assert avsnitt.count('<details class="lydelse kommande"') == 3
+    # Giltighetstiderna följer med så att lagbok.js kan välja lydelse efter datum
+    assert '<div class="lydelse gallande" data-i="0" data-till="regeringen bestämmer"' in avsnitt
+    assert '<details class="lydelse kommande" data-i="3" data-fran="regeringen bestämmer">' in avsnitt
     assert "<summary>Träder i kraft: den dag regeringen bestämmer · Upphör att gälla: den dag regeringen bestämmer (2025:1415)</summary>" in avsnitt
     assert "<summary>Träder i kraft: den dag regeringen bestämmer (2026:1654)</summary>" in avsnitt
 

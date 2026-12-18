@@ -59,3 +59,15 @@ struct BookWindowStyle: NSViewRepresentable {
         window.toolbar?.showsBaselineSeparator = false
     }
 }
+
+extension View {
+    /// Ingen titeltext i verktygsfältet, inte heller när SwiftUI sätter titeln på nytt.
+    @ViewBuilder
+    func hidingToolbarTitle() -> some View {
+        if #available(macOS 15.0, *) {
+            toolbar(removing: .title)
+        } else {
+            self
+        }
+    }
+}

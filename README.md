@@ -25,3 +25,34 @@ open build/DerivedData/Build/Products/Debug/Lagbok.app
 
 Kortkommandon: ⌘F sök i lagen, ⌘G / ⇧⌘G nästa/föregående träff, ⌘+ / ⌘− / ⌘0 textstorlek,
 ⌘[ tillbaka, ⌥⌘1–3 byt lag.
+
+## Gällande lydelse och uppdatering
+
+Vilken lydelse som gäller avgörs när en lag visas, utifrån dagens datum. HTML-filerna
+har giltighetstiderna som `data-fran`/`data-till`, och `lagbok.js` byter lydelse när ett
+datum i `/Träder i kraft I:…/` eller `/Upphör att gälla U:…/` har passerats. Kapitellistan
+räknar på samma sätt (`Validity` i `Models.swift`).
+
+För att se appen som den ser ut ett annat datum:
+
+```bash
+defaults write se.lagbok.Lagbok simuleratDatum 2027-07-01
+defaults delete se.lagbok.Lagbok simuleratDatum
+```
+
+**Uppdatera lagar** (längst ned i lagkolumnen, eller i menyn Lagbok) hämtar metadata från
+Riksdagens öppna data och laddar bara ned och tolkar de lagar som har ändrats. Tolkningen
+görs av en Swift-version av `tools/lagbok.py` (`LagTolkare.swift`, `LagHTML.swift`). De nya
+filerna sparas i `~/Library/Application Support/Lagbok/Laws` och används så länge de är minst
+lika nya som filerna i appen. En lag som plötsligt får färre kapitel eller paragrafer än förut
+behålls i sin gamla version. **Hämta om alla lagar** bygger om även oförändrade lagar.
+
+Python-skriptet är facit för Swift-tolkaren. Testet `tools/test_swift_paritet.py` kör den byggda
+appen i kommandoradsläge och kräver att HTML och `index.json` blir identiska:
+
+```bash
+build/DerivedData/Build/Products/Debug/Lagbok.app/Contents/MacOS/Lagbok --bygg-lagar data/raw /tmp/swiftut 2026-12-18
+```
+
+Ändrar du tolkningen ska båda versionerna ändras. Bygger du om lagfilerna samma dag som en
+uppdatering har gjorts i appen, ta bort mappen i Application Support så att appen läser de nya.

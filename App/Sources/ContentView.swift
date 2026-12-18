@@ -2,13 +2,13 @@ import SwiftUI
 
 struct ContentView: View {
     @Environment(AppModel.self) private var model
-    @State private var columnVisibility = NavigationSplitViewVisibility.all
 
     var body: some View {
-        NavigationSplitView(columnVisibility: $columnVisibility) {
+        @Bindable var model = model
+        NavigationSplitView(columnVisibility: $model.columnVisibility) {
             LawList()
                 .navigationSplitViewColumnWidth(min: 160, ideal: 200, max: 260)
-                .toolbar(removing: .sidebarToggle) // finns kvar i menyn Innehåll (⌃⌘S)
+                .toolbar(removing: .sidebarToggle) // ersatt av "Visa lagar" i menyn Innehåll (⌃⌘S)
         } content: {
             Group {
                 if let law = model.selectedLaw {
@@ -23,6 +23,7 @@ struct ContentView: View {
         }
         .foregroundStyle(Theme.ink)
         .background(BookWindowStyle())
+        .hidingToolbarTitle()
         .alert(
             "Lagen finns inte i Lagbok",
             isPresented: Binding(
@@ -73,6 +74,7 @@ private struct LawList: View {
         .listStyle(.sidebar)
         .scrollContentBackground(.hidden)
         .background(Theme.sidebarPaper)
+        .safeAreaInset(edge: .bottom, spacing: 0) { UpdateFooter() }
         .overlay {
             if let error = model.loadError {
                 ContentUnavailableView("Inga lagar", systemImage: "exclamationmark.triangle", description: Text(error))
@@ -95,6 +97,56 @@ private struct LawRow: View {
                 .foregroundStyle(Theme.muted)
         }
         .padding(.vertical, 3)
+    }
+}
+
+/// Längst ned i lagkolumnen: när lagarna senast byggdes och knappen för att uppdatera.
+private struct UpdateFooter: View {
+    @Environment(AppModel.self) private var model
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Rectangle().fill(Theme.rule).frame(height: 0.5)
+            switch model.updateState {
+            case .idle:
+                if let date = model.lawsGenerated {
+                    Text("Lagtext per \(date)")
+                        .font(Theme.serifItalic(11.5))
+                        .foregroundStyle(Theme.muted)
+                }
+            case .running(let message):
+                HStack(spacing: 6) {
+                    Image(systemName: "hourglass")
+                        .font(.system(size: 10, weight: .light))
+                        .foregroundStyle(Theme.muted)
+                    Text(message)
+                        .font(Theme.serifItalic(11.5))
+                        .foregroundStyle(Theme.muted)
+                }
+            case .done(let message), .failed(let message):
+                // Kort text: en hög fot i den smala kolumnen trycker upp hela fönstrets innehåll.
+                Text(message.text)
+                    .font(Theme.serifItalic(11.5))
+                    .foregroundStyle(Theme.ink)
+                    .lineLimit(2)
+                    .onTapGesture { model.dismissUpdateMessage() }
+                    .help(message.detail + "\n\nKlicka för att dölja.")
+            }
+            Button {
+                model.updateLaws()
+            } label: {
+                Label("Uppdatera lagar", systemImage: "arrow.clockwise")
+                    .font(Theme.smallCaps(13.5))
+                    .tracking(0.4)
+                    .foregroundStyle(model.isUpdating ? Theme.muted : Theme.ink)
+            }
+            .buttonStyle(.plain)
+            .disabled(model.isUpdating)
+            .help("Hämta ändringar från Riksdagens öppna data")
+        }
+        .padding(.horizontal, 14)
+        .padding(.bottom, 12)
+        .background(Theme.sidebarPaper)
     }
 }
 
@@ -211,6 +263,7 @@ private struct LawDetail: View {
             LawWebView(
                 law: law,
                 lawsDirectory: model.lawsDirectory,
+                contentVersion: model.contentVersion,
                 scrollRequest: model.scrollRequest,
                 findRequest: model.findRequest,
                 fontSize: model.fontSize,

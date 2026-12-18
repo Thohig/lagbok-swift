@@ -1,0 +1,178 @@
+import Foundation
+
+/// Var lagfilerna finns: i appens bundle, eller i Application Support efter en uppdatering.
+enum LawStore {
+    static var bundledDirectory: URL {
+        Bundle.main.url(forResource: "Laws", withExtension: nil)
+            ?? Bundle.main.bundleURL.appending(path: "Contents/Resources/Laws")
+    }
+
+    static var updatedDirectory: URL {
+        URL.applicationSupportDirectory.appending(path: "Lagbok/Laws", directoryHint: .isDirectory)
+    }
+
+    static func index(in directory: URL) -> LawIndex? {
+        guard let data = try? Data(contentsOf: directory.appending(path: "index.json")) else { return nil }
+        return try? JSONDecoder().decode(LawIndex.self, from: data)
+    }
+
+    /// Uppdaterade filer används om de är minst lika nya som de i appen. CSS och JS kopieras
+    /// alltid från appen, så att en ny version av appen också ger ny formgivning.
+    static func activeDirectory() -> URL {
+        let bundled = bundledDirectory
+        let updated = updatedDirectory
+        guard let updatedIndex = index(in: updated) else { return bundled }
+        if let bundledIndex = index(in: bundled), bundledIndex.genererad > updatedIndex.genererad {
+            return bundled
+        }
+        try? copyAssets(to: updated)
+        return updated
+    }
+
+    static func copyAssets(to directory: URL) throws {
+        let fm = FileManager.default
+        for name in ["lagbok.css", "lagbok.js"] {
+            let target = directory.appending(path: name)
+            if fm.fileExists(atPath: target.path) { try fm.removeItem(at: target) }
+            try fm.copyItem(at: bundledDirectory.appending(path: name), to: target)
+        }
+    }
+}
+
+/// Hämtar ny lagtext från Riksdagens öppna data och bygger om HTML-filerna med Swift-tolkaren.
+enum LawUpdater {
+    struct Report {
+        var updated: [(name: String, sfs: String?)] = []
+        var unchanged: [String] = []
+        var failed: [(name: String, reason: String)] = []
+    }
+
+    enum UpdateError: LocalizedError {
+        case http(Int)
+        case badText
+        case suspicious(String)
+
+        var errorDescription: String? {
+            switch self {
+            case .http(let code): "Riksdagen svarade med felkod \(code)."
+            case .badText: "Texten kunde inte läsas."
+            case .suspicious(let why): why
+            }
+        }
+    }
+
+    private static let session: URLSession = {
+        let config = URLSessionConfiguration.ephemeral
+        config.timeoutIntervalForRequest = 60
+        config.httpAdditionalHeaders = ["User-Agent": "Lagbok (macOS)"]
+        return URLSession(configuration: config)
+    }()
+
+    private static func fetch(_ id: String, _ ext: String) async throws -> Data {
+        let url = URL(string: "https://data.riksdagen.se/dokument/\(id).\(ext)")!
+        let (data, response) = try await session.data(from: url)
+        if let http = response as? HTTPURLResponse, http.statusCode != 200 {
+            throw UpdateError.http(http.statusCode)
+        }
+        return data
+    }
+
+    /// "t.o.m. SFS 2026:1976" i dokumentets metadata, utan att hämta hela texten.
+    private static func latestAmendment(_ id: String) async throws -> String? {
+        let data = try await fetch(id, "json")
+        guard let json = try JSONSerialization.jsonObject(with: data) as? [String: Any],
+              let status = json["dokumentstatus"] as? [String: Any],
+              let dokument = status["dokument"] as? [String: Any],
+              let subtitel = dokument["subtitel"] as? String
+        else { return nil }
+        return PyRegex(#"(\d{4}:\d+)"#).search(subtitel)?.group(1)
+    }
+
+    /// Antal paragrafer i en befintlig HTML-fil, för rimlighetskontrollen.
+    private static func paragraphCount(in file: URL) -> Int {
+        guard let html = try? String(contentsOf: file, encoding: .utf8) else { return 0 }
+        return html.components(separatedBy: "<div class=\"paragraf\"").count - 1
+    }
+
+    /// Kontrollerar alla lagar i `laws` och bygger om dem som har ändrats sedan sist.
+    /// De nya filerna skrivs till en ny mapp som ersätter den gamla först när allt är klart.
+    static func run(
+        laws: [Law],
+        currentDirectory: URL,
+        force: Bool = false,
+        progress: @escaping @MainActor (String) -> Void
+    ) async throws -> Report {
+        var report = Report()
+        var built: [String: LagBygge.Resultat] = [:]
+        let today = Validity.today()
+
+        for law in laws {
+            await progress("Kontrollerar \(law.kortnamn)…")
+            do {
+                let latest = try await latestAmendment(law.id)
+                if !force, let latest, latest == law.andradTom {
+                    report.unchanged.append(law.kortnamn)
+                    continue
+                }
+                await progress("Hämtar \(law.kortnamn)…")
+                let data = try await fetch(law.id, "text")
+                guard let text = String(data: data, encoding: .utf8) else { throw UpdateError.badText }
+
+                await progress("Tolkar \(law.kortnamn)…")
+                let result = await Task.detached(priority: .userInitiated) {
+                    LagBygge.bygg(id: law.id, text: text, kortnamn: law.kortnamn, idag: today)
+                }.value
+
+                // Rimlighetskontroll: ett ändrat textformat hos Riksdagen får inte ge en trasig lag.
+                let oldParagraphs = paragraphCount(in: currentDirectory.appending(path: law.fil))
+                if result.antalKapitel < max(1, law.kapitel.count * 9 / 10) {
+                    throw UpdateError.suspicious("Bara \(result.antalKapitel) kapitel hittades (förut \(law.kapitel.count)).")
+                }
+                if result.antalParagrafer < oldParagraphs * 9 / 10 {
+                    throw UpdateError.suspicious("Bara \(result.antalParagrafer) paragrafer hittades (förut \(oldParagraphs)).")
+                }
+                built[law.id] = result
+                report.updated.append((law.kortnamn, result.ändradTom))
+            } catch {
+                report.failed.append((law.kortnamn, error.localizedDescription))
+            }
+        }
+
+        if !built.isEmpty {
+            await progress("Sparar…")
+            try install(built, laws: laws, from: currentDirectory, today: today)
+        }
+        return report
+    }
+
+    private static func install(_ built: [String: LagBygge.Resultat], laws: [Law], from current: URL, today: String) throws {
+        let fm = FileManager.default
+        let target = LawStore.updatedDirectory
+        let staging = target.deletingLastPathComponent().appending(path: "Laws-ny", directoryHint: .isDirectory)
+        if fm.fileExists(atPath: staging.path) { try fm.removeItem(at: staging) }
+        try fm.createDirectory(at: staging, withIntermediateDirectories: true)
+
+        try LawStore.copyAssets(to: staging)
+
+        // index.json: oförändrade lagar behåller sina poster.
+        let currentIndex = try JSONSerialization.jsonObject(with: Data(contentsOf: current.appending(path: "index.json"))) as? [String: Any]
+        let oldPosts = (currentIndex?["lagar"] as? [[String: Any]]) ?? []
+        var posts: [[String: Any]] = []
+        for law in laws {
+            if let result = built[law.id] {
+                try result.html.write(to: staging.appending(path: law.fil), atomically: true, encoding: .utf8)
+                posts.append(result.indexPost)
+            } else {
+                try fm.copyItem(at: current.appending(path: law.fil), to: staging.appending(path: law.fil))
+                if let old = oldPosts.first(where: { $0["id"] as? String == law.id }) { posts.append(old) }
+            }
+        }
+        try LagBygge.indexJSON(genererad: today, poster: posts).write(to: staging.appending(path: "index.json"))
+
+        if fm.fileExists(atPath: target.path) {
+            _ = try fm.replaceItemAt(target, withItemAt: staging)
+        } else {
+            try fm.moveItem(at: staging, to: target)
+        }
+    }
+}

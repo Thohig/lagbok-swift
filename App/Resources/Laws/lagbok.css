@@ -311,3 +311,5 @@ details.kapitelinnehall > summary {
   .lopande { position: static; }
   details.lydelse:not([open]) { display: none; }
 }
+
+[hidden] { display: none !important; }
