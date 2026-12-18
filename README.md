@@ -46,6 +46,24 @@ Tolkaren klarar även:
   hämtat ur `Lag (…)`-hänvisningarna och övergångsbestämmelserna i texten. En sammanfattning
   i sak finns inte i Riksdagens data.
 
+## Rättsfall (NJA)
+
+Rättsfallssamlingen innehåller Högsta domstolens straffrättsliga referat i NJA från 2011 och
+framåt: B-mål, och avgöranden med lagrum i appens straff- och processlagar eller i
+rättegångsbalkens brottmålskapitel (19–31 och 45–51 kap.). Källan är Domstolsverkets söktjänst
+för rättspraxis (`rattspraxis.etjanst.domstol.se/api/v1`). API:et är inte dokumenterat utan är
+det som söksidan själv använder, så det kan ändras.
+
+    python tools/rattsfall.py --refresh   # hämta om och bygg
+
+- Rådatan sparas i `data/raw/rattsfall/nja.json`.
+- Varje årgång blir `nja-ÅÅÅÅ.html` och visas sist i lagkolumnen (`rattsfall.json`).
+- `rattsfall.js` säger vilka avgöranden som hör till vilken paragraf; `lagbok.js` lägger in
+  noterna ("Rättsfall: NJA 2019 s. 1041 · …") under paragraferna när lagen visas. Ett lagrum
+  med ett SFS-nummer som inte finns i appen (t.ex. den upphävda vapenlagen 1996:67) kopplas inte.
+- **Uppdatera lagar** hämtar också om de två senaste årgångarna (`Rattsfall.swift`, samma logik
+  som skriptet). Äldre årgångar och deras noter behålls.
+
 ## Appikonen
 
 Ikonen "Sigillet" ligger i `App/Sources/AppIcon.icon` (Icon Composer-format) och ritas av

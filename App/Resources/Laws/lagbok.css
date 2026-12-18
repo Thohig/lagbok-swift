@@ -375,3 +375,65 @@ h3.bilaga-rubrik { margin-top: 2.2em; }
 }
 
 [hidden] { display: none !important; }
+
+/* ---------------------------------------------------------------------------
+   Rättsfall: NJA-årgångar och noter i lagtexten
+   --------------------------------------------------------------------------- */
+
+p.rf-not {
+  margin: 0.45em 0 0;
+  font-size: 0.82em;
+  line-height: 1.45;
+  color: var(--muted);
+  text-align: left;
+  hyphens: none;
+}
+.rf-etikett { font-variant: small-caps; letter-spacing: 0.04em; }
+.rf-fler { font-style: italic; }
+.kapitel > p.rf-not, .artikel > p.rf-not { text-align: center; margin-bottom: 1em; }
+
+section.rattsfall {
+  margin: 3.2em 0 0;
+  padding-top: 1.6em;
+  border-top: 0.5px solid var(--rule);
+}
+section.rattsfall:first-of-type { border-top: none; padding-top: 0; }
+.rf-huvud { text-align: center; margin-bottom: 1.1em; }
+.rf-huvud h2 {
+  font-family: var(--rubrik-font);
+  font-variant: small-caps;
+  letter-spacing: 0.06em;
+  font-weight: normal;
+  font-size: 1.25em;
+  margin: 0;
+  color: var(--accent);
+}
+.rf-namn { font-style: italic; font-size: 1.1em; margin: 0.25em 0 0.2em; }
+.rf-huvud .meta { margin: 0; }
+p.rf-sammanfattning { font-style: italic; text-indent: 0; margin: 0 0 1em; }
+dl.rf-fakta {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.2em 1em;
+  margin: 0 0 1.4em;
+  padding: 0.6em 0;
+  border-top: 0.5px solid var(--rule);
+  border-bottom: 0.5px solid var(--rule);
+  font-size: 0.86em;
+}
+dl.rf-fakta dt { font-variant: small-caps; letter-spacing: 0.04em; color: var(--muted); }
+dl.rf-fakta dd { margin: 0; }
+.rf-referat h3 {
+  font-family: var(--rubrik-font);
+  font-variant: small-caps;
+  letter-spacing: 0.05em;
+  font-weight: normal;
+  font-size: 1.05em;
+  text-align: center;
+  margin: 1.8em 0 0.6em;
+}
+.rf-referat h4, .rf-referat h5 { font-style: italic; font-weight: normal; font-size: 1em; margin: 1.2em 0 0.4em; }
+.rf-referat p { margin: 0 0 0.6em; }
+.rf-referat p.indrag { margin-left: 2em; }
+.rf-referat table { border-collapse: collapse; margin: 0.6em 0; font-size: 0.9em; }
+.rf-referat td, .rf-referat th { border: 0.5px solid var(--rule); padding: 0.2em 0.5em; vertical-align: top; }

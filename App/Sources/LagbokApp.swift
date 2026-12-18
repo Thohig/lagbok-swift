@@ -13,6 +13,40 @@ struct LagbokApp: App {
                                       ut: URL(fileURLWithPath: args[i + 2]),
                                       idag: args[i + 3]))
         }
+        // Lagbok --bygg-rattsfall <nja.json> <lagkatalog> <utmapp> <datum>, jämförs med tools/rattsfall.py.
+        if let i = args.firstIndex(of: "--bygg-rattsfall"), args.count > i + 4 {
+            exit(Rattsfall.kommandorad(raw: URL(fileURLWithPath: args[i + 1]),
+                                       lagkatalog: URL(fileURLWithPath: args[i + 2]),
+                                       ut: URL(fileURLWithPath: args[i + 3]),
+                                       idag: args[i + 4]))
+        }
+        // Lagbok --uppdatera-rattsfall <katalog> <datum>: som "Uppdatera lagar", men bara rättsfallen
+        // och direkt i <katalog>. För test.
+        if let i = args.firstIndex(of: "--uppdatera-rattsfall"), args.count > i + 2 {
+            let katalog = URL(fileURLWithPath: args[i + 1]), idag = args[i + 2]
+            let klar = DispatchSemaphore(value: 0)
+            var kod: Int32 = 0
+            Task.detached {
+                do {
+                    if let u = try await Rattsfall.uppdatera(katalog: katalog, lagkatalog: katalog, idag: idag) {
+                        for (namn, html) in u.årsfiler {
+                            try html.write(to: katalog.appending(path: namn), atomically: true, encoding: .utf8)
+                        }
+                        try u.index.write(to: katalog.appending(path: "rattsfall.json"))
+                        try u.noterJS.write(to: katalog.appending(path: "rattsfall.js"), atomically: true, encoding: .utf8)
+                        print("\(u.nya) nya avgöranden; byggde om \(u.årsfiler.keys.sorted().joined(separator: ", "))")
+                    } else {
+                        print("inga nya avgöranden")
+                    }
+                } catch {
+                    FileHandle.standardError.write(Data("Fel: \(error)\n".utf8))
+                    kod = 1
+                }
+                klar.signal()
+            }
+            klar.wait()
+            exit(kod)
+        }
     }
 
     var body: some Scene {

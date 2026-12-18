@@ -122,7 +122,7 @@ private struct LawRow: View {
                 .font(Theme.serif(15))
                 .foregroundStyle(law.arUpphavd ? Theme.muted : Theme.ink)
                 .strikethrough(law.arUpphavd, color: Theme.muted)
-            Text("SFS \(law.sfsNr)")
+            Text(law.referensrad)
                 .font(Theme.serifItalic(11.5))
                 .foregroundStyle(Theme.muted)
             if law.upphavd != nil {
@@ -202,7 +202,7 @@ private struct ChapterList: View {
                         Text(law.kortnamn)
                             .font(Theme.display(19))
                             .foregroundStyle(Theme.ink)
-                        Text(law.andradTom.map { "SFS \(law.sfsNr) · ändrad t.o.m. \($0)" } ?? "SFS \(law.sfsNr)")
+                        Text(law.andradTom.map { "\(law.referensrad) · ändrad t.o.m. \($0)" } ?? law.referensrad)
                             .font(Theme.serifItalic(11.5))
                             .foregroundStyle(Theme.muted)
                         if let upphavande = law.upphavandeText {
@@ -334,6 +334,7 @@ private struct LawDetail: View {
                     .allowsHitTesting(model.canGoBack)
                 }
                 .bookToolbarItem()
+                if !law.arRattsfall {
                 ToolbarItem(placement: .primaryAction) {
                     InkButton(systemImage: "clock.arrow.circlepath", label: "Senaste ändringar",
                               help: "Senaste ändringar i \(law.kortnamn)") {
@@ -347,6 +348,7 @@ private struct LawDetail: View {
                     }
                 }
                 .bookToolbarItem()
+                }
                 ToolbarItem(placement: .primaryAction) {
                     InkButton(systemImage: "magnifyingglass", label: "Sök", help: "Sök i \(law.kortnamn) (⌘F)") {
                         model.showFind()

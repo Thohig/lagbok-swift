@@ -46,6 +46,9 @@ enum LawUpdater {
         var unchanged: [String] = []
         var failed: [(name: String, reason: String)] = []
         var repealed: [(name: String, text: String)] = []
+        /// Antal nya NJA-avgöranden, och felet om rättsfallen inte kunde hämtas.
+        var nyaRattsfall = 0
+        var rattsfallFel: String?
     }
 
     enum UpdateError: LocalizedError {
@@ -146,9 +149,18 @@ enum LawUpdater {
             }
         }
 
-        if !built.isEmpty || !repealed.isEmpty {
+        await progress("Hämtar rättsfall från Domstolsverket…")
+        var rattsfall: Rattsfall.Uppdatering?
+        do {
+            rattsfall = try await Rattsfall.uppdatera(katalog: currentDirectory, lagkatalog: currentDirectory, idag: today)
+            report.nyaRattsfall = rattsfall?.nya ?? 0
+        } catch {
+            report.rattsfallFel = error.localizedDescription
+        }
+
+        if !built.isEmpty || !repealed.isEmpty || rattsfall != nil {
             await progress("Sparar…")
-            try install(built, repealed: repealed, laws: laws, from: currentDirectory, today: today)
+            try install(built, repealed: repealed, rattsfall: rattsfall, laws: laws, from: currentDirectory, today: today)
         }
         return report
     }
@@ -156,6 +168,7 @@ enum LawUpdater {
     private static func install(
         _ built: [String: LagBygge.Resultat],
         repealed: [String: LagBygge.Metadata],
+        rattsfall: Rattsfall.Uppdatering?,
         laws: [Law],
         from current: URL,
         today: String
@@ -188,6 +201,22 @@ enum LawUpdater {
             }
         }
         try LagBygge.indexJSON(genererad: today, poster: posts).write(to: staging.appending(path: "index.json"))
+
+        // Rättsfallen: nya årgångar och register, övriga filer som de var.
+        let rattsfallsfiler = (try fm.contentsOfDirectory(atPath: current.path)).filter {
+            ($0.hasPrefix("nja-") && $0.hasSuffix(".html")) || $0 == "rattsfall.json" || $0 == "rattsfall.js"
+        }
+        for namn in rattsfallsfiler where rattsfall?.årsfiler[namn] == nil {
+            if rattsfall != nil, namn == "rattsfall.json" || namn == "rattsfall.js" { continue }
+            try fm.copyItem(at: current.appending(path: namn), to: staging.appending(path: namn))
+        }
+        if let rattsfall {
+            for (namn, html) in rattsfall.årsfiler {
+                try html.write(to: staging.appending(path: namn), atomically: true, encoding: .utf8)
+            }
+            try rattsfall.index.write(to: staging.appending(path: "rattsfall.json"))
+            try rattsfall.noterJS.write(to: staging.appending(path: "rattsfall.js"), atomically: true, encoding: .utf8)
+        }
 
         if fm.fileExists(atPath: target.path) {
             _ = try fm.replaceItemAt(target, withItemAt: staging)

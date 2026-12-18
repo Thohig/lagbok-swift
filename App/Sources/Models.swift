@@ -22,6 +22,14 @@ struct Law: Decodable, Identifiable, Hashable {
     let upphavdGenom: String?
     /// De senaste ändrings-SFS:erna, nyast först.
     let andringar: [Amendment]
+    /// Raden under namnet i stället för "SFS …", t.ex. "38 avgöranden" för en NJA-årgång.
+    let undertitel: String?
+
+    /// En årgång av rättsfallssamlingen (rattsfall.json), inte en lag.
+    var arRattsfall: Bool { id.hasPrefix("nja-") }
+
+    /// "SFS 1962:700" för en lag, "38 avgöranden" för en NJA-årgång.
+    var referensrad: String { undertitel ?? "SFS \(sfsNr)" }
 
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
@@ -37,10 +45,11 @@ struct Law: Decodable, Identifiable, Hashable {
         upphavd = try c.decodeIfPresent(String.self, forKey: .upphavd)
         upphavdGenom = try c.decodeIfPresent(String.self, forKey: .upphavdGenom)
         andringar = try c.decodeIfPresent([Amendment].self, forKey: .andringar) ?? []
+        undertitel = try c.decodeIfPresent(String.self, forKey: .undertitel)
     }
 
     enum CodingKeys: String, CodingKey {
-        case id, titel, kortnamn, sfsNr, fil, kapitel, grupp, byggOm
+        case id, titel, kortnamn, sfsNr, fil, kapitel, grupp, byggOm, undertitel
         case andringar = "ändringar"
         case andradTom = "ändradTom"
         case upphavd = "upphävd"

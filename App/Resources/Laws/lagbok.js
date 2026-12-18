@@ -153,12 +153,13 @@
 
   function mät() {
     poster = [];
-    var els = document.querySelectorAll(".paragraf");
+    var els = document.querySelectorAll(".paragraf, section.rattsfall");
     var y = window.scrollY;
     for (var i = 0; i < els.length; i++) {
       var r = els[i].getBoundingClientRect();
       if (r.height === 0) continue; // ligger i en stängd <details>
-      poster.push({ top: r.top + y, bottom: r.bottom + y, kap: els[i].dataset.kap, p: els[i].dataset.p });
+      poster.push({ top: r.top + y, bottom: r.bottom + y, kap: els[i].dataset.kap, p: els[i].dataset.p,
+                    sida: els[i].dataset.sida });
     }
     uppdatera();
   }
@@ -175,6 +176,9 @@
 
   function text(a, b) {
     if (!a) return "";
+    if (a.sida) { // rättsfall: "s. 83" eller "s. 83–120"
+      return a === b ? "s. " + a.sida : "s. " + a.sida + "–" + b.sida;
+    }
     if (!a.kap && !b.kap) { // lag utan kapitel
       return a === b ? a.p + " §" : a.p + "–" + b.p + " §§";
     }
@@ -206,7 +210,59 @@
     mätTimer = setTimeout(mät, 60);
   }
 
+  // Rättsfall till paragraferna: rattsfall.js (från tools/rattsfall.py) sätter
+  // window.LAGBOK_RATTSFALL = {lag-id: {ankare: [[referat, dokument, fall-id, namn], …]}}.
+  var MAX_NOTER = 6;
+
+  function rättsfallsnot(lista) {
+    var p = el("p", "rf-not");
+    p.appendChild(el("span", "rf-etikett", "Rättsfall: "));
+    lista.forEach(function (f, i) {
+      if (i === MAX_NOTER) {
+        var fler = el("span", "rf-fler", " och " + (lista.length - MAX_NOTER) + " till");
+        fler.title = lista.slice(MAX_NOTER).map(function (x) { return x[0]; }).join(", ");
+        p.appendChild(fler);
+        return;
+      }
+      if (i > MAX_NOTER) return;
+      if (i > 0) p.appendChild(document.createTextNode(" · "));
+      var a = el("a", "extern", f[0]);
+      a.href = "lagbok://" + f[1] + "#" + f[2];
+      if (f[3]) a.title = f[3];
+      p.appendChild(a);
+    });
+    return p;
+  }
+
+  function läggTillRättsfall() {
+    var lag = document.body.dataset.lag;
+    var noter = (window.LAGBOK_RATTSFALL || {})[lag];
+    if (!noter) return;
+    Object.keys(noter).forEach(function (id) {
+      var mål = document.getElementById(id);
+      if (!mål) return;
+      var not = rättsfallsnot(noter[id]);
+      if (mål.classList.contains("paragraf")) {
+        mål.appendChild(not);
+      } else { // kapitel eller artikel: under rubriken
+        var rubrik = mål.querySelector("h2, h3");
+        if (rubrik) rubrik.insertAdjacentElement("afterend", not); else mål.insertBefore(not, mål.firstChild);
+      }
+    });
+    mätSnart();
+  }
+
+  function laddaRättsfall() {
+    var lag = document.body.dataset.lag || "";
+    if (lag.indexOf("sfs-") !== 0) return;
+    var s = document.createElement("script");
+    s.src = "rattsfall.js";
+    s.onload = läggTillRättsfall;
+    document.head.appendChild(s);
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
+    laddaRättsfall();
     ref = document.querySelector(".lop-ref");
     tillämpaDatum(window.lagbokIdag || lokaltDatum(new Date()));
     mät();

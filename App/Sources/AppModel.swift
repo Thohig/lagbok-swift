@@ -84,7 +84,10 @@ final class AppModel {
         do {
             let data = try Data(contentsOf: lawsDirectory.appending(path: "index.json"))
             let index = try JSONDecoder().decode(LawIndex.self, from: data)
-            laws = index.lagar
+            // Rättsfallssamlingen (rattsfall.json) läggs efter lagarna i lagkolumnen.
+            let rattsfall = (try? Data(contentsOf: lawsDirectory.appending(path: "rattsfall.json")))
+                .flatMap { try? JSONDecoder().decode(LawIndex.self, from: $0) }
+            laws = index.lagar + (rattsfall?.lagar ?? [])
             lawsGenerated = index.genererad
             loadError = nil
         } catch {
@@ -99,14 +102,14 @@ final class AppModel {
     func updateLaws(force: Bool = false) {
         guard !isUpdating else { return }
         updateState = .running("Ansluter till Riksdagen…")
-        let laws = self.laws
+        let laws = self.laws.filter { !$0.arRattsfall }
         let current = lawsDirectory
         Task {
             do {
                 let report = try await LawUpdater.run(laws: laws, currentDirectory: current, force: force) { [weak self] message in
                     self?.updateState = .running(message)
                 }
-                if !report.updated.isEmpty || !report.repealed.isEmpty { reloadAfterUpdate() }
+                if !report.updated.isEmpty || !report.repealed.isEmpty || report.nyaRattsfall > 0 { reloadAfterUpdate() }
                 updateState = Self.summary(report)
             } catch {
                 updateState = .failed(UpdateMessage(text: "Uppdateringen misslyckades.", detail: error.localizedDescription))
@@ -133,7 +136,13 @@ final class AppModel {
         details += r.updated.map { u in u.sfs.map { "\(u.name): uppdaterad t.o.m. SFS \($0)" } ?? "\(u.name): uppdaterad" }
         details += r.unchanged.map { "\($0): oförändrad" }
         details += r.failed.map { "\($0.name): \($0.reason)" }
+        if let fel = r.rattsfallFel {
+            details.append("Rättsfall: kunde inte hämtas (\(fel))")
+        } else {
+            details.append(r.nyaRattsfall == 0 ? "Rättsfall: inga nya" : "Rättsfall: \(r.nyaRattsfall) nya i NJA")
+        }
         let detail = details.joined(separator: "\n")
+        let nyaFall = r.nyaRattsfall == 0 ? "" : (r.nyaRattsfall == 1 ? " 1 nytt rättsfall." : " \(r.nyaRattsfall) nya rättsfall.")
         if !r.failed.isEmpty {
             return .failed(UpdateMessage(text: "\(antal(r.failed.count)) kunde inte uppdateras.", detail: detail))
         }
@@ -143,9 +152,9 @@ final class AppModel {
             return .done(UpdateMessage(text: text, detail: detail))
         }
         if r.updated.isEmpty {
-            return .done(UpdateMessage(text: "Alla lagar är aktuella.", detail: detail))
+            return .done(UpdateMessage(text: "Alla lagar är aktuella." + nyaFall, detail: detail))
         }
-        return .done(UpdateMessage(text: "\(antal(r.updated.count)) uppdaterade.", detail: detail))
+        return .done(UpdateMessage(text: "\(antal(r.updated.count)) uppdaterade." + nyaFall, detail: detail))
     }
 
     func dismissUpdateMessage() {
