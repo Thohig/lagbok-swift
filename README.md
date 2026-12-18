@@ -49,8 +49,8 @@ Tolkaren klarar även:
 ## Appikonen
 
 Ikonen "Sigillet" ligger i `App/Sources/AppIcon.icon` (Icon Composer-format) och ritas av
-`swift tools/ikon.swift App/Sources/AppIcon.icon`. Den har ett ljust lager (kopparsigill med
-präglat §) och ett mörkt lager (ringar och § i koppar) för macOS mörka ikonläge. Tonat läge
+`swift tools/ikon.swift App/Sources/AppIcon.icon`. Den har ett ljust lager (kopparskiva med
+präglat §) och ett mörkt lager (bara § i koppar) för macOS mörka ikonläge. Tonat läge
 härleder systemet själv. Äldre macOS får en förrenderad `AppIcon.icns` från samma fil.
 
 ## Bygga appen

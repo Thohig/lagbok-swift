@@ -3,8 +3,8 @@
 //   swift tools/ikon.swift App/Sources/AppIcon.icon
 //
 // Ikonen består av en bakgrundsfärg och två lager i 1024 × 1024:
-//   sigill.png       – kopparsigill med präglat §, för ljust och standardläge
-//   sigill-mork.png  – bara ringar och § i koppar, för macOS mörka ikonläge
+//   sigill.png       – kopparskiva med präglat §, för ljust och standardläge
+//   sigill-mork.png  – bara § i koppar, för macOS mörka ikonläge
 // macOS lägger själv på formen, skuggan och glaseffekten. I tonat och genomskinligt
 // läge färgar systemet om lagren.
 
@@ -27,27 +27,13 @@ func rita(_ ctx: CGContext, mörk: Bool) {
     let koppar = färg(mörk ? 0xD8894F : 0xC47A48)
 
     if !mörk {
-        // Skivan med en mörkare yttre rand.
-        ctx.setFillColor(färg(0x9C5D35))
-        ctx.fillEllipse(in: cirkel(ctx, r: 338))
+        // Skivan, utan ringar.
         ctx.setFillColor(koppar)
-        ctx.fillEllipse(in: cirkel(ctx, r: 326))
-    } else {
-        ctx.setStrokeColor(koppar)
-        ctx.setLineWidth(10)
-        ctx.strokeEllipse(in: cirkel(ctx, r: 330))
-    }
-
-    // Två präglade ringar.
-    let ringfärg = mörk ? koppar : färg(0x7A4426)
-    for (r, bredd) in [(283.0, 12.0), (256.0, 4.5)] {
-        ctx.setStrokeColor(ringfärg)
-        ctx.setLineWidth(bredd)
-        ctx.strokeEllipse(in: cirkel(ctx, r: r))
+        ctx.fillEllipse(in: cirkel(ctx, r: 338))
     }
 
     // Paragraftecknet, centrerat i sigillet.
-    let typsnitt = CTFontCreateWithName("BigCaslon-Medium" as CFString, 410, nil)
+    let typsnitt = CTFontCreateWithName("BigCaslon-Medium" as CFString, mörk ? 560 : 410, nil)
     let text = NSAttributedString(string: "§", attributes: [
         .font: typsnitt,
         .foregroundColor: mörk ? koppar : färg(0x2A170C),
