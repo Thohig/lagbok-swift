@@ -167,6 +167,19 @@ struct SettingsView: View {
                     .font(.caption)
                     .foregroundStyle(.secondary)
             }
+            Section {
+                Picker("Uppdatera automatiskt", selection: $model.autoUppdatering) {
+                    ForEach(AutoUppdatering.allCases) { Text($0.namn).tag($0) }
+                }
+                Toggle("Visa notis om nyheter", isOn: $model.visaNotis)
+                    .disabled(model.autoUppdatering == .av)
+            } footer: {
+                Text("Lagbok kontrollerar själv om lagar har ändrats och om nya rättsfall har publicerats, "
+                    + "en stund efter start och sedan med valt intervall, men inte via mobil hotspot eller i "
+                    + "Lågdataläge. Nya rättsfall och ändrade lagar märks tills du har öppnat dem.")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+            }
         }
         .formStyle(.grouped)
         .frame(width: 440)

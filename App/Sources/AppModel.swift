@@ -1,7 +1,30 @@
 import AppKit
 import Foundation
+import Network
 import Observation
 import SwiftUI
+import UserNotifications
+
+/// Hur ofta lagar och rättsfall kontrolleras automatiskt.
+enum AutoUppdatering: String, CaseIterable, Identifiable {
+    case av, dagligen, veckovis
+
+    var id: String { rawValue }
+    var namn: String {
+        switch self {
+        case .av: "Av"
+        case .dagligen: "Dagligen"
+        case .veckovis: "Varje vecka"
+        }
+    }
+    var intervall: TimeInterval? {
+        switch self {
+        case .av: nil
+        case .dagligen: 24 * 3600
+        case .veckovis: 7 * 24 * 3600
+        }
+    }
+}
 
 @MainActor
 @Observable
@@ -69,7 +92,29 @@ final class AppModel {
         }
     }
 
+    // Automatisk uppdatering och märkning av nyheter
+    var autoUppdatering: AutoUppdatering {
+        didSet { UserDefaults.standard.set(autoUppdatering.rawValue, forKey: "autoUppdatering") }
+    }
+    var visaNotis: Bool {
+        didSet {
+            UserDefaults.standard.set(visaNotis, forKey: "visaNotis")
+            if visaNotis { UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound]) { _, _ in } }
+        }
+    }
+    /// Rättsfall och lagar som tillkommit eller ändrats vid en uppdatering och inte öppnats än.
+    private(set) var nyaFall: Set<String> {
+        didSet { UserDefaults.standard.set(Array(nyaFall), forKey: "nyaFall") }
+    }
+    private(set) var ändradeLagar: Set<String> {
+        didSet { UserDefaults.standard.set(Array(ändradeLagar), forKey: "ändradeLagar") }
+    }
+
     init() {
+        autoUppdatering = AutoUppdatering(rawValue: UserDefaults.standard.string(forKey: "autoUppdatering") ?? "") ?? .dagligen
+        visaNotis = UserDefaults.standard.bool(forKey: "visaNotis")
+        nyaFall = Set(UserDefaults.standard.stringArray(forKey: "nyaFall") ?? [])
+        ändradeLagar = Set(UserDefaults.standard.stringArray(forKey: "ändradeLagar") ?? [])
         let stored = UserDefaults.standard.double(forKey: "fontSize")
         fontSize = stored > 0 ? stored : Self.defaultFontSize
         let schema = Färgschema(rawValue: UserDefaults.standard.string(forKey: "färgschema") ?? "") ?? .klassisk
@@ -111,10 +156,59 @@ final class AppModel {
         set { UserDefaults.standard.set(newValue, forKey: "senastUppdaterad") }
     }
 
-    /// Hämtar ändrade lagar från Riksdagens öppna data och bygger om dem i appen.
-    func updateLaws(force: Bool = false) {
+    // MARK: Automatisk uppdatering
+
+    private let nät = NWPathMonitor()
+    /// Nätet är uppe och varken dyrt (mobil hotspot) eller begränsat (Lågdataläge).
+    private var nätOK = true
+    private var automatikStartad = false
+
+    /// Startas när huvudfönstret visas. Efter en slumpmässig fördröjning, och sedan en gång i
+    /// timmen, kontrolleras om det är dags enligt inställningen "Uppdatera automatiskt".
+    func startaAutomatik() {
+        guard !automatikStartad else { return }
+        automatikStartad = true
+        nät.pathUpdateHandler = { [weak self] path in
+            let ok = path.status == .satisfied && !path.isExpensive && !path.isConstrained
+            Task { @MainActor in self?.nätOK = ok }
+        }
+        nät.start(queue: .main)
+        // Slumpmässig fördröjning, så att inte alla appar frågar tjänsterna samtidigt.
+        // Startargumentet -autoFördröjning <sekunder> ger en fast fördröjning (för test).
+        let fast = UserDefaults.standard.double(forKey: "autoFördröjning")
+        let fördröjning = fast > 0 ? fast : Double.random(in: 30...180)
+        Task { [weak self] in
+            try? await Task.sleep(for: .seconds(fördröjning))
+            while true {
+                self?.automatiskKontroll()
+                try? await Task.sleep(for: .seconds(3600))
+            }
+        }
+    }
+
+    private func automatiskKontroll() {
+        guard let intervall = autoUppdatering.intervall, nätOK, !isUpdating else { return }
+        if let senast = senastUppdaterad, Date().timeIntervalSince(senast) < intervall { return }
+        updateLaws(automatisk: true)
+    }
+
+    private func notis(_ text: String) {
+        guard visaNotis else { return }
+        let innehåll = UNMutableNotificationContent()
+        innehåll.title = "Lagbok"
+        innehåll.body = text
+        let förfrågan = UNNotificationRequest(identifier: UUID().uuidString, content: innehåll, trigger: nil)
+        UNUserNotificationCenter.current().add(förfrågan)
+    }
+
+    // MARK: Uppdatering
+
+    /// Hämtar ändrade lagar från Riksdagens öppna data och nya rättsfall från Domstolsverket,
+    /// och bygger om dem i appen. `automatisk` = startad av den automatiska kontrollen.
+    func updateLaws(force: Bool = false, automatisk: Bool = false) {
         guard !isUpdating else { return }
         if let senast = senastUppdaterad, Date().timeIntervalSince(senast) < Self.spärrtid {
+            if automatisk { return }
             let gått = Int(Date().timeIntervalSince(senast) / 60)
             let kvar = max(1, Int((Self.spärrtid - Date().timeIntervalSince(senast)) / 60))
             let när = gått < 1 ? "nyss" : (gått == 1 ? "för 1 minut sedan" : "för \(gått) minuter sedan")
@@ -133,7 +227,21 @@ final class AppModel {
                     self?.updateState = .running(message)
                 }
                 senastUppdaterad = Date()
+                let föreFall = Set(rattsfallsår.flatMap { $0.kapitel.map(\.id) })
                 if !report.updated.isEmpty || !report.repealed.isEmpty || report.nyaRattsfall > 0 { reloadAfterUpdate() }
+                // Märk det som är nytt tills det har öppnats.
+                let tillkomna = Set(rattsfallsår.flatMap { $0.kapitel.map(\.id) }).subtracting(föreFall)
+                nyaFall.formUnion(tillkomna)
+                ändradeLagar.formUnion(report.updated.map(\.id))
+                if automatisk {
+                    var delar: [String] = []
+                    delar += report.updated.map { "\($0.name) ändrad" }
+                    delar += report.repealed.map { "\($0.name) \($0.text)" }
+                    if !tillkomna.isEmpty {
+                        delar.append(tillkomna.count == 1 ? "1 nytt rättsfall i NJA" : "\(tillkomna.count) nya rättsfall i NJA")
+                    }
+                    if !delar.isEmpty { notis(delar.joined(separator: " · ")) }
+                }
                 updateState = Self.summary(report)
             } catch {
                 updateState = .failed(UpdateMessage(text: "Uppdateringen misslyckades.", detail: error.localizedDescription))
@@ -212,12 +320,14 @@ final class AppModel {
         guard !visarRattsfall, let år = rattsfallsår.first else { return }
         selectedLawID = år.id
         selectedChapterID = år.kapitel.last?.id  // det senaste, överst i listan
+        if let fall = selectedChapterID { nyaFall.remove(fall) }
         scrollRequest = ScrollRequest(lawID: år.id, anchor: selectedChapterID)
     }
 
     /// Ett avgörande valt i rättsfallslistan, t.ex. "nja-2019-s1041".
     func selectCase(_ id: Chapter.ID?) {
         guard let id, let år = rattsfallsår.first(where: { id.hasPrefix($0.id + "-") }) else { return }
+        nyaFall.remove(id)
         selectedLawID = år.id
         selectedChapterID = id
         scrollRequest = ScrollRequest(lawID: år.id, anchor: id)
@@ -232,6 +342,7 @@ final class AppModel {
     /// Användaren valde en lag i sidopanelen.
     func selectLaw(_ id: Law.ID?) {
         guard let id, id != selectedLawID else { return }
+        ändradeLagar.remove(id)
         selectedLawID = id
         selectedChapterID = nil
         scrollRequest = ScrollRequest(lawID: id, anchor: nil)
@@ -277,6 +388,7 @@ final class AppModel {
         }
         selectedLawID = law.id
         selectedChapterID = anchor.flatMap { law.chapterID(forAnchor: $0) }
+        if law.arRattsfall { if let fall = selectedChapterID { nyaFall.remove(fall) } } else { ändradeLagar.remove(law.id) }
         scrollRequest = ScrollRequest(lawID: law.id, anchor: anchor)
     }
 

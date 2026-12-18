@@ -26,6 +26,7 @@ struct ContentView: View {
         }
         .foregroundStyle(Theme.ink)
         .background(BookWindowStyle(schema: model.färgschema))
+        .task { model.startaAutomatik() }
         .hidingToolbarTitle()
         .alert(
             "Lagen finns inte i Lagbok",
@@ -86,14 +87,15 @@ private struct LawList: View {
             }
             if !model.rattsfallsår.isEmpty {
                 Section {
-                    RattsfallRow(antal: model.rattsfallsår.reduce(0) { $0 + $1.kapitel.count })
+                    RattsfallRow(antal: model.rattsfallsår.reduce(0) { $0 + $1.kapitel.count },
+                                 nya: model.nyaFall.count)
                         .tag(Self.rattsfallTag)
                 }
             }
             ForEach(lawGroups, id: \.title) { group in
                 Section {
                     ForEach(group.laws) { law in
-                        LawRow(law: law)
+                        LawRow(law: law, ändrad: model.ändradeLagar.contains(law.id))
                             .tag(law.id)
                     }
                 } header: {
@@ -129,6 +131,7 @@ private struct LawList: View {
 /// Knappen Rättsfall överst i lagkolumnen.
 private struct RattsfallRow: View {
     let antal: Int
+    let nya: Int
 
     var body: some View {
         HStack(spacing: 8) {
@@ -142,6 +145,11 @@ private struct RattsfallRow: View {
                 Text("NJA · \(antal) avgöranden")
                     .font(Theme.serifItalic(11.5))
                     .foregroundStyle(Theme.muted)
+                if nya > 0 {
+                    Text(nya == 1 ? "1 nytt" : "\(nya) nya")
+                        .font(Theme.serifItalic(11.5))
+                        .foregroundStyle(Theme.accent)
+                }
             }
         }
         .help(Rattsfall.urval)
@@ -151,6 +159,7 @@ private struct RattsfallRow: View {
 
 private struct LawRow: View {
     let law: Law
+    var ändrad = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 1) {
@@ -161,6 +170,12 @@ private struct LawRow: View {
             Text(law.referensrad)
                 .font(Theme.serifItalic(11.5))
                 .foregroundStyle(Theme.muted)
+            if ändrad {
+                Text("Ändrad")
+                    .font(Theme.serifItalic(11.5))
+                    .foregroundStyle(Theme.accent)
+                    .help("Lagen har ändrats vid den senaste uppdateringen")
+            }
             if law.upphavd != nil {
                 Text(law.arUpphavd ? "† Upphävd" : "† Upphävs \(law.upphavd ?? "")")
                     .font(Theme.serifItalic(11.5))
@@ -299,6 +314,7 @@ private struct ChapterList: View {
 
 private struct ChapterRow: View {
     let chapter: Chapter
+    var ny = false
 
     var body: some View {
         let ink = Theme.ink
@@ -315,6 +331,11 @@ private struct ChapterRow: View {
                     .font(Theme.serif(14.5))
                     .lineLimit(2)
                     .foregroundStyle(chapter.status == .kommande ? muted : ink)
+                if ny {
+                    Text("Nytt")
+                        .font(Theme.serifItalic(11.5))
+                        .foregroundStyle(Theme.accent)
+                }
                 switch chapter.status {
                 case .kommande:
                     Text("† Kommande lydelse")
@@ -353,7 +374,7 @@ private struct RattsfallList: View {
                     ForEach(årgångar, id: \.law.id) { år in
                         Section {
                             ForEach(år.fall) { fall in
-                                ChapterRow(chapter: fall)
+                                ChapterRow(chapter: fall, ny: model.nyaFall.contains(fall.id))
                                     .tag(fall.id)
                                     .id(fall.id)
                                     .listRowSeparatorTint(Theme.rule)

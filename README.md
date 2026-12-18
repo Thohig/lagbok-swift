@@ -70,6 +70,14 @@ det som söksidan själv använder, så det kan ändras.
   nya NJA-avgöranden hämtas de berörda årgångarna i sin helhet och byggs om. Äldre årgångar och
   deras noter behålls.
 
+**Automatisk uppdatering:** appen gör samma kontroll själv, 30–180 sekunder efter start
+(slumpmässigt, så att inte alla appar frågar samtidigt) och sedan varje timme om det är dags enligt
+inställningen *Uppdatera automatiskt* (Av, Dagligen eller Varje vecka; förval Dagligen). Den hoppar
+över kontrollen utan nät, via mobil hotspot och i Lågdataläge. Nya rättsfall och ändrade lagar märks
+("Nytt", "Ändrad", "3 nya" på knappen Rättsfall) tills de har öppnats, och en macOS-notis om
+nyheter kan slås på i Inställningar. Startargumentet `-autoFördröjning <sekunder>` ger en fast
+fördröjning, för test.
+
 Hänsyn till tjänsterna: lagar och rättsfall hämtas högst en gång per 30 minuter (ett nytt tryck
 inom spärrtiden visar bara när det senast kontrollerades), anropen görs ett i taget med en kort
 paus emellan (0,2 s mot Riksdagen, 0,3 s mot Domstolsverket), och appen anger

@@ -42,7 +42,7 @@ enum LawStore {
 /// Hämtar ny lagtext från Riksdagens öppna data och bygger om HTML-filerna med Swift-tolkaren.
 enum LawUpdater {
     struct Report {
-        var updated: [(name: String, sfs: String?)] = []
+        var updated: [(id: String, name: String, sfs: String?)] = []
         var unchanged: [String] = []
         var failed: [(name: String, reason: String)] = []
         var repealed: [(name: String, text: String)] = []
@@ -145,7 +145,7 @@ enum LawUpdater {
                     throw UpdateError.suspicious("Bara \(result.antalParagrafer) paragrafer hittades (förut \(oldParagraphs)).")
                 }
                 built[law.id] = result
-                report.updated.append((law.kortnamn, result.ändradTom))
+                report.updated.append((law.id, law.kortnamn, result.ändradTom))
             } catch {
                 report.failed.append((law.kortnamn, error.localizedDescription))
             }
