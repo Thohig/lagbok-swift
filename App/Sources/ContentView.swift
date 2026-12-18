@@ -481,7 +481,8 @@ private struct RattsfallList: View {
     private var filtrerade: [(law: Law, fall: [Chapter])] {
         let ord = model.rattsfallSök.split(whereSeparator: \.isWhitespace).map(String.init)
         return model.rattsfallsår.compactMap { år in
-            let fall = år.kapitel.filter { fall in
+            // Senaste avgörandet (högsta sidnumret) överst inom varje årgång.
+            let fall = år.kapitel.reversed().filter { fall in
                 if let lag = model.rattsfallLag, !fall.lagar.contains(lag) { return false }
                 let text = fall.söktext ?? fall.rubrik
                 return ord.allSatisfy { text.range(of: $0, options: .caseInsensitive) != nil }

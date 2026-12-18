@@ -102,9 +102,28 @@ final class AppModel {
 
     // MARK: - Uppdatering
 
+    /// Lagar och rättsfall hämtas högst en gång per spärrtid, så att upprepade tryck
+    /// inte belastar Riksdagens och Domstolsverkets tjänster i onödan.
+    static let spärrtid: TimeInterval = 30 * 60
+
+    private var senastUppdaterad: Date? {
+        get { UserDefaults.standard.object(forKey: "senastUppdaterad") as? Date }
+        set { UserDefaults.standard.set(newValue, forKey: "senastUppdaterad") }
+    }
+
     /// Hämtar ändrade lagar från Riksdagens öppna data och bygger om dem i appen.
     func updateLaws(force: Bool = false) {
         guard !isUpdating else { return }
+        if let senast = senastUppdaterad, Date().timeIntervalSince(senast) < Self.spärrtid {
+            let gått = Int(Date().timeIntervalSince(senast) / 60)
+            let kvar = max(1, Int((Self.spärrtid - Date().timeIntervalSince(senast)) / 60))
+            let när = gått < 1 ? "nyss" : (gått == 1 ? "för 1 minut sedan" : "för \(gått) minuter sedan")
+            updateState = .done(UpdateMessage(
+                text: "Kontrollerades \(när).",
+                detail: "Lagar och rättsfall hämtas högst en gång per 30 minuter, för att inte belasta "
+                    + "Riksdagens och Domstolsverkets tjänster. Nästa kontroll kan göras om \(kvar) min."))
+            return
+        }
         updateState = .running("Ansluter till Riksdagen…")
         let laws = self.laws.filter { !$0.arRattsfall }
         let current = lawsDirectory
@@ -113,6 +132,7 @@ final class AppModel {
                 let report = try await LawUpdater.run(laws: laws, currentDirectory: current, force: force) { [weak self] message in
                     self?.updateState = .running(message)
                 }
+                senastUppdaterad = Date()
                 if !report.updated.isEmpty || !report.repealed.isEmpty || report.nyaRattsfall > 0 { reloadAfterUpdate() }
                 updateState = Self.summary(report)
             } catch {
@@ -191,7 +211,7 @@ final class AppModel {
     func visaRattsfall() {
         guard !visarRattsfall, let år = rattsfallsår.first else { return }
         selectedLawID = år.id
-        selectedChapterID = år.kapitel.first?.id
+        selectedChapterID = år.kapitel.last?.id  // det senaste, överst i listan
         scrollRequest = ScrollRequest(lawID: år.id, anchor: selectedChapterID)
     }
 

@@ -64,8 +64,16 @@ det som söksidan själv använder, så det kan ändras.
 - `rattsfall.js` säger vilka avgöranden som hör till vilken paragraf; `lagbok.js` lägger in
   noterna ("Rättsfall: NJA 2019 s. 1041 · …") under paragraferna när lagen visas. Ett lagrum
   med ett SFS-nummer som inte finns i appen (t.ex. den upphävda vapenlagen 1996:67) kopplas inte.
-- **Uppdatera lagar och rättsfall** hämtar också om de två senaste årgångarna (`Rattsfall.swift`, samma logik
-  som skriptet). Äldre årgångar och deras noter behålls.
+- **Uppdatera lagar och rättsfall** söker också nya avgöranden (`Rattsfall.swift`, samma logik
+  som skriptet). Först hämtas bara det HD publicerat sedan `senastPublicerad` i `rattsfall.json`
+  (minus 14 dagar), sorterat på publiceringstid; oftast är det ett enda anrop. Bara om det finns
+  nya NJA-avgöranden hämtas de berörda årgångarna i sin helhet och byggs om. Äldre årgångar och
+  deras noter behålls.
+
+Hänsyn till tjänsterna: lagar och rättsfall hämtas högst en gång per 30 minuter (ett nytt tryck
+inom spärrtiden visar bara när det senast kontrollerades), anropen görs ett i taget med en kort
+paus emellan (0,2 s mot Riksdagen, 0,3 s mot Domstolsverket), och appen anger
+`User-Agent: Lagbok (macOS)`.
 
 ## Appikonen
 

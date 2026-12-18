@@ -375,9 +375,14 @@ enum Rattsfall {
         return "window.LAGBOK_RATTSFALL = " + String(decoding: json, as: UTF8.self) + ";\n"
     }
 
-    static func indexJSON(genererad: String, poster: [[String: Any]]) throws -> Data {
-        try JSONSerialization.data(withJSONObject: ["genererad": genererad, "lagar": poster] as [String: Any],
-                                   options: [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes])
+    static func indexJSON(genererad: String, senastPublicerad: String, poster: [[String: Any]]) throws -> Data {
+        let index: [String: Any] = ["genererad": genererad, "senastPublicerad": senastPublicerad, "lagar": poster]
+        return try JSONSerialization.data(withJSONObject: index, options: [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes])
+    }
+
+    /// Den senaste publiceringstiden bland avgörandena, t.ex. "2026-12-11T09:00:00".
+    static func senastPublicerad(_ fall: [Publicering]) -> String {
+        fall.map { str($0, "publiceringstid") }.max() ?? ""
     }
 
     struct Bygge {
@@ -408,8 +413,9 @@ enum Rattsfall {
         return URLSession(configuration: config)
     }()
 
-    /// Högsta domstolens publiceringar, nyast först, tills avgörandedatum är före `från`.
-    static func hämta(från: String) async throws -> [Publicering] {
+    /// Högsta domstolens publiceringar, nyast först efter `fält` ("avgorandedatum" eller
+    /// "publiceringstid"), tills fältet är före `från`.
+    static func hämta(från: String, fält: String = "avgorandedatum") async throws -> [Publicering] {
         var ut: [Publicering] = []
         var sida = 0
         while true {
@@ -418,7 +424,7 @@ enum Rattsfall {
             req.setValue("application/json", forHTTPHeaderField: "Content-Type")
             req.setValue("application/json", forHTTPHeaderField: "Accept")
             let body: [String: Any] = [
-                "antalPerSida": 100, "asc": false, "sidIndex": sida, "sortorder": "avgorandedatum",
+                "antalPerSida": 100, "asc": false, "sidIndex": sida, "sortorder": fält,
                 "filter": ["domstolKodLista": ["HDO"], "datumFran": "", "datumTill": ""],
             ]
             req.httpBody = try JSONSerialization.data(withJSONObject: body)
@@ -428,8 +434,8 @@ enum Rattsfall {
             }
             let svar = try JSONSerialization.jsonObject(with: data) as? [String: Any]
             let lista = svar?["publiceringLista"] as? [Publicering] ?? []
-            ut += lista.filter { str($0, "avgorandedatum") >= från }
-            if lista.isEmpty || str(lista.last!, "avgorandedatum") < från { return ut }
+            ut += lista.filter { str($0, fält) >= från }
+            if lista.isEmpty || str(lista.last!, fält) < från { return ut }
             sida += 1
             try await Task.sleep(for: .milliseconds(300))
         }
@@ -444,16 +450,35 @@ enum Rattsfall {
         var noterJS: String
     }
 
-    /// Hämtar om de två senaste årgångarna och lägger ihop dem med de äldre i `katalog`.
-    /// Returnerar nil om inget har ändrats.
+    /// Marginal bakåt från den senaste kända publiceringen när nya avgöranden söks.
+    static let marginalDagar = 14
+
+    /// Söker nya avgöranden och bygger om de årgångar de hör till; äldre årgångar i `katalog`
+    /// behålls. Returnerar nil om inget nytt har publicerats.
+    ///
+    /// Steg 1 hämtar bara det som publicerats sedan den senaste kända publiceringen (minus
+    /// marginalen), sorterat på publiceringstid, oftast en enda sida. Först om det finns nya
+    /// NJA-avgöranden hämtas de berörda årgångarna i sin helhet (steg 2), eftersom en årgång
+    /// byggs om från alla sina avgöranden.
     static func uppdatera(katalog: URL, lagkatalog: URL, idag: String) async throws -> Uppdatering? {
-        let årNu = Int(idag.prefix(4)) ?? 2026
-        let gräns = "\(årNu - 1)-01-01"
-        let fall = urval(try await hämta(från: gräns), från: gräns)
         let gamla = (try? Data(contentsOf: katalog.appending(path: "rattsfall.json")))
             .flatMap { try? JSONSerialization.jsonObject(with: $0) as? [String: Any] }
         let gamlaPoster = gamla?["lagar"] as? [[String: Any]] ?? []
         let gamlaFall = Set(gamlaPoster.flatMap { ($0["kapitel"] as? [[String: Any]] ?? []).compactMap { $0["id"] as? String } })
+        let gammalSenast = gamla?["senastPublicerad"] as? String ?? ""
+
+        // Steg 1: vad har publicerats sedan sist?
+        let årNu = Int(idag.prefix(4)) ?? 2026
+        let sökFrån = sökgräns(senastPublicerad: gammalSenast) ?? "\(årNu - 1)-01-01"
+        let nyligen = urval(try await hämta(från: sökFrån, fält: "publiceringstid"))
+        let nyaÅr = Set(nyligen.filter { !gamlaFall.contains(fallID($0)) }.map { njaNummer($0)!.0 })
+        guard let förstaÅr = nyaÅr.min() else { return nil }
+
+        // Steg 2: hela årgångarna från det äldsta år som har ett nytt avgörande. NJA-året är
+        // nästan alltid avgörandets år; med en månads marginal kommer även undantagen med.
+        try await Task.sleep(for: .milliseconds(300))
+        let fall = urval(try await hämta(från: "\(förstaÅr - 1)-12-01"))
+            .filter { njaNummer($0)!.0 >= förstaÅr }
         let nyaFall = fall.map(fallID)
         let antalNya = Set(nyaFall).subtracting(gamlaFall).count
         if antalNya == 0 { return nil }
@@ -495,9 +520,21 @@ enum Rattsfall {
         return Uppdatering(
             nya: antalNya,
             årsfiler: Dictionary(uniqueKeysWithValues: b.årsfiler.map { ("nja-\($0.key).html", $0.value) }),
-            index: try indexJSON(genererad: idag, poster: poster),
+            index: try indexJSON(genererad: idag, senastPublicerad: max(gammalSenast, senastPublicerad(fall)), poster: poster),
             noterJS: try noterJS(noter)
         )
+    }
+
+    /// "2026-12-11T09:00:00" minus marginalen → "2026-11-27". nil om datumet saknas.
+    static func sökgräns(senastPublicerad: String) -> String? {
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_US_POSIX")
+        f.timeZone = TimeZone(identifier: "Europe/Stockholm")
+        f.dateFormat = "yyyy-MM-dd"
+        guard senastPublicerad.count >= 10, let datum = f.date(from: String(senastPublicerad.prefix(10))),
+              let gräns = Calendar(identifier: .gregorian).date(byAdding: .day, value: -marginalDagar, to: datum)
+        else { return nil }
+        return f.string(from: gräns)
     }
 
     private static func nyckel(_ not: Not) -> (Int, Int) {
@@ -525,7 +562,8 @@ enum Rattsfall {
                 try html.write(to: ut.appending(path: "nja-\(år).html"), atomically: true, encoding: .utf8)
             }
             let poster = b.poster.keys.sorted(by: >).map { b.poster[$0]! }
-            try indexJSON(genererad: idag, poster: poster).write(to: ut.appending(path: "rattsfall.json"))
+            try indexJSON(genererad: idag, senastPublicerad: senastPublicerad(fall), poster: poster)
+                .write(to: ut.appending(path: "rattsfall.json"))
             try noterJS(b.noter).write(to: ut.appending(path: "rattsfall.js"), atomically: true, encoding: .utf8)
             print("\(fall.count) avgöranden i \(b.årsfiler.count) årgångar")
             return 0

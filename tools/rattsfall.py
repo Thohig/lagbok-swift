@@ -427,7 +427,9 @@ def bygg(publiceringar: list[dict], katalog: Path, genererad: str) -> dict[str, 
     for år in sorted(per_år, reverse=True):
         filer[f"nja-{år}.html"] = år_html(år, per_år[år], lagar, finns, genererad)
         poster.append(år_post(år, per_år[år], lagar))
-    filer["rattsfall.json"] = json.dumps({"genererad": genererad, "lagar": poster},
+    # senastPublicerad: appens uppdatering hämtar bara det som publicerats efter detta (med marginal).
+    senast = max((p.get("publiceringstid") or "" for p in fall), default="")
+    filer["rattsfall.json"] = json.dumps({"genererad": genererad, "senastPublicerad": senast, "lagar": poster},
                                          ensure_ascii=False, indent=1) + "\n"
     filer["rattsfall.js"] = ("window.LAGBOK_RATTSFALL = "
                              + json.dumps(noter(fall, lagar), ensure_ascii=False, separators=(",", ":"))

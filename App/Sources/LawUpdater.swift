@@ -105,7 +105,9 @@ enum LawUpdater {
         var repealed: [String: LagBygge.Metadata] = [:]
         let today = Validity.today()
 
-        for law in laws {
+        for (nr, law) in laws.enumerated() {
+            // En kort paus mellan anropen, som i tools/lagbok.py, för att inte belasta Riksdagen.
+            if nr > 0 { try await Task.sleep(for: .milliseconds(200)) }
             await progress("Kontrollerar \(law.kortnamn)…")
             do {
                 let meta = try await metadata(law.id)
